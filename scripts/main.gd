@@ -10,6 +10,8 @@ var world: District
 var background := false
 
 func _ready() -> void:
+	if OS.has_feature("android"):
+		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 	prefs.read()
 	audio.process_mode = PROCESS_MODE_PAUSABLE
 	add_child(audio)
@@ -51,7 +53,7 @@ func transition(state: Session.State) -> void:
 			Input.action_release(action)
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED if play and not ui.deck.show_pad else Input.MOUSE_MODE_VISIBLE
 	match state:
-		Session.State.MAIN_MENU: ui.display("menu",not slot.load_slot().is_empty())
+		Session.State.MAIN_MENU: ui.display("menu",not slot.resume_slot().is_empty())
 		Session.State.PLAYING: ui.display("")
 		Session.State.LOADING: ui.display("loading")
 		Session.State.PAUSED: ui.display("paused",not slot.load_slot().is_empty())
@@ -68,8 +70,8 @@ func adjust(key: String, dir: int) -> void:
 	var ok := Storage.write_json(prefs.file,prefs.values)
 	ui.display("settings",false,"" if ok else "prefs_error")
 
-func launch(saved: bool) -> void:
-	var data := slot.load_slot() if saved else {}
+func launch(saved: bool, resume := false) -> void:
+	var data := (slot.resume_slot() if resume else slot.load_slot()) if saved else {}
 	if saved and data.is_empty():
 		ui.display(ui.page,false,"bad_slot")
 		return
@@ -96,8 +98,11 @@ func pause(page := "paused") -> void:
 		ui.display(page)
 
 func back() -> void:
-	if ui.page in ["settings","credits"]:
-		ui.display("paused" if get_tree().paused else "menu",not slot.load_slot().is_empty())
+	if ui.page in ["settings","credits","confirm"]:
+		if get_tree().paused:
+			ui.display("paused",not slot.load_slot().is_empty())
+		else:
+			ui.display("menu",not slot.resume_slot().is_empty())
 	elif flow.state==Session.State.PAUSED:
 		flow.enter(Session.State.PLAYING)
 	elif flow.state==Session.State.PLAYING:
@@ -110,7 +115,13 @@ func command(key: String) -> void:
 	match key:
 		"exit": shutdown()
 		"back","resume": back()
-		"new","load","continue": launch(key!="new")
+		"new":
+			if slot.resume_slot().is_empty():
+				launch(false)
+			else:
+				ui.display("confirm")
+		"restart": launch(false)
+		"load","continue": launch(true,key=="continue")
 		"save":
 			var ok := slot.save(world)
 			ui.display("paused",not slot.load_slot().is_empty(),"saved" if ok else "failed")
@@ -138,11 +149,15 @@ func _notification(what: int) -> void:
 		return
 	match what:
 		NOTIFICATION_APPLICATION_PAUSED,NOTIFICATION_APPLICATION_FOCUS_OUT:
+			if what==NOTIFICATION_APPLICATION_PAUSED and flow.state in [Session.State.PLAYING,Session.State.PAUSED]:
+				if not slot.save(world,true):
+					print("[NBZ] No safe suspend checkpoint, retaining previous slot")
 			background = true
 			pause()
 			ui.deck.reset()
 		NOTIFICATION_APPLICATION_RESUMED,NOTIFICATION_APPLICATION_FOCUS_IN:
 			background = false
+			ui.call_deferred("insets")
 		NOTIFICATION_WM_GO_BACK_REQUEST: back()
 
 func _process(dt: float) -> void:

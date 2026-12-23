@@ -55,3 +55,14 @@ save("floor", band(t, 126, 87)*(np.exp(-15*t)+.36*np.exp(-35*abs(t-.14))) +
 t = time(.18)
 for name, f in [("click", 970), ("torch", 470), ("switch", 1730)]:
     save(name, (band(t, f, 580)+tone(t, f/2))*(np.exp(-80*t)+.5*np.exp(-82*abs(t-.075))))
+
+# Timber footfall, a radiator cooling and a distant swing pivot.
+t = time(.48)
+save("wood", (band(t, 230, 120) + .5*tone(t, 153))*np.exp(-17*t)
+     + .33*band(t, 470, 48)*np.exp(-14*abs(t-.15)))
+t = time(.65)
+save("pipe", (tone(t, 625)+.33*tone(t, 1450))*np.exp(-19*t)
+     + .28*band(t, 260, 100)*np.exp(-10*abs(t-.22)))
+t = time(1.6)
+save("pivot", np.sin(np.pi*t/1.6)**3 * (band(t, 630, 31)
+     + tone(t, 480 + 10*tone(t, .7)) + .3*band(t, 1810, 130)))

@@ -1,6 +1,6 @@
-# Android ARM64 · 0.1.0
+# Android ARM64 · 0.1.1
 
-Пакет com.nowhere.belowzero, код 1. Landscape, Godot Mobile, Vulkan, запуск без сети. Сборка без Gradle. Для неё достаточно готовых шаблонов движка. Для пересборки native-кода понадобятся также NDK и CMake по [документации Godot 4.8](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html).
+Пакет com.nowhere.belowzero, код 2. Landscape, Godot Mobile, Vulkan, запуск без сети. Сборка без Gradle. Для неё достаточно готовых шаблонов движка. Для пересборки native-кода понадобятся также NDK и CMake по [документации Godot 4.8](https://docs.godotengine.org/en/4.8/tutorials/export/exporting_for_android.html).
 
 ## Локальная сборка
 1. Установите Linux x86_64 Godot 4.8-stable, Python 3.12 с PyYAML 6.0.2, OpenJDK 17 (в облаке проверен также 21), OpenSSL, unzip. Установите export templates **4.8.stable** через управление шаблонами Godot. Сверьте архив с SHA512-SUMS.txt релиза.

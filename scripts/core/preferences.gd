@@ -2,7 +2,7 @@ class_name Preferences
 extends RefCounted
 
 const CATEGORIES := {
-	"graphics":["profile","scale","shadows","snow","aa","limit","fps"],
+	"graphics":["profile","scale","brightness","shadows","snow","aa","limit","fps"],
 	"controls":["touch","mouse","invert","fov","bob","size","opacity"],
 	"audio":["Master","Ambience","SFX","UI","Music","Voice"],
 	"language":["locale"]}
@@ -10,9 +10,9 @@ const CHOICES := {
 	"profile":["low","medium","high"],"shadows":["off","sun","beam"],
 	"snow":["off","low","medium","high"],"limit":[30,45,60,90,120],
 	"locale":["Русский","English"]}
-const RANGES := {"scale":[55,100,5],"touch":[20,250,10],"mouse":[20,250,10],
+const RANGES := {"brightness":[75,125,5],"scale":[55,100,5],"touch":[20,250,10],"mouse":[20,250,10],
 	"fov":[60,95,5],"size":[75,120,5],"opacity":[25,100,5]}
-const DEFAULTS := {"profile":1,"scale":85,"shadows":1,"snow":2,"aa":false,
+const DEFAULTS := {"brightness":100,"profile":1,"scale":85,"shadows":1,"snow":2,"aa":false,
 	"limit":2,"fps":false,"touch":100,"mouse":100,"invert":false,"fov":75,
 	"bob":true,"size":100,"opacity":75,"Master":85,"Ambience":85,"SFX":85,
 	"Music":60,"UI":80,"Voice":90,"locale":0}
@@ -49,6 +49,7 @@ func cycle(key: String, direction: int) -> void:
 	if key=="profile":
 		var idx: int = values.profile
 		values.scale = [65,85,100][idx]
+		values.limit = 0 if idx == 0 else 2
 		values.shadows = idx
 		values.snow = [0,2,3][idx]
 		values.aa = idx==2

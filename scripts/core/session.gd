@@ -4,7 +4,7 @@ extends RefCounted
 enum State { BOOT, MAIN_MENU, LOADING, PLAYING, PAUSED }
 enum Layer { SILENCE, MEMORY, NOWHERE }
 const DISTRICT := "SEVERNY_17_TEST_DISTRICT"
-const VERSION := "0.1.0"
+const VERSION := "0.1.1"
 const TRANSITIONS := {
 	State.BOOT: [State.MAIN_MENU],
 	State.MAIN_MENU: [State.LOADING],
