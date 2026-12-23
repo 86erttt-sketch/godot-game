@@ -3,9 +3,10 @@ extends RefCounted
 
 var k: DistrictKit
 
-func _init(kit: DistrictKit) -> void:
+func _init(kit: DistrictKit, landing: Node3D, furniture: Node3D) -> void:
 	k = kit
 	door("entry",0,0,"enamel")
+	k.zone(landing)
 	door("flat",0.84,-6.5,"veneer")
 	for s in [-1,1]:
 		k.box("plaster",s*2.7,1.9,-3.3,0.2,3.8,6.6,true)
@@ -53,6 +54,7 @@ func _init(kit: DistrictKit) -> void:
 	k.label3("ОБЪЯВЛЕНИЯ",Vector3(1.43,1.93,0.14),0.072,Color("d8cbb2"))
 	k.lamp(Vector3(0,2.86,-4.5),4.6,2.1)
 	k.label3("41",Vector3(1.13,2.51,-6.34),0.25)
+	k.zone(furniture)
 	furnish()
 
 func door(id: String, floor_y: float,z: float,key: String) -> void:
@@ -126,8 +128,8 @@ func furnish() -> void:
 	k.build("iron",Vector3(1.67,1.68,-11),Vector3(0.34,0.07,0.34),false,Basis.IDENTITY,"pipe")
 	k.build("velvet",Vector3(1.67,2.39,-11),Vector3(0.54,0.29,0.54),false,Basis.IDENTITY,"shade")
 	k.build("chrome",Vector3(1.67,2.25,-11),Vector3(0.545,0.023,0.545),false,Basis.IDENTITY,"pipe")
-	lamp.effect = k.lamp(Vector3(1.56,2.12,-10.91),5.65,1.95)
-	k.build("bulb",Vector3(0.11,0.12,-0.09),Vector3(0.31,0.09,0.31),false,Basis.IDENTITY,"pipe",lamp.effect)
+	lamp.effect = k.lamp(Vector3(1.46,2.21,-10.49),5.25,1.52)
+	k.build("bulb",Vector3(0.21,0.03,-0.51),Vector3(0.31,0.09,0.31),false,Basis.IDENTITY,"pipe",lamp.effect)
 	lamp.restore(true)
 	var radio := k.item("receiver","radio",Vector3(0.42,1.906,-11.01))
 	k.build("veneer",Vector3.ZERO,Vector3(0.92,0.52,0.38),true,Basis.IDENTITY,"bevel",radio)

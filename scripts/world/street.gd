@@ -169,6 +169,7 @@ func swing() -> void:
 
 func car(p: Vector3) -> void:
 	k.frame.origin = p
+	k.contact(Vector3(0,0.013,0),3.7,6.6)
 	var paint := "enamel" if p.x>0 else "green"
 	k.build(paint,Vector3(0,0.64,0),Vector3(1.77,0.58,4.32),true,Basis.IDENTITY,"bevel")
 	k.build("glass",Vector3(0,1.16,0.12),Vector3(1.68,0.55,2.77),true,Basis.IDENTITY,"cabin")

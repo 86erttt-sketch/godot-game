@@ -47,6 +47,11 @@ func _init(parent: Node3D, explorer: Explorer) -> void:
 	root.add_child(solids)
 	solids.collision_mask = 0
 
+# Flush before changing parent so no MultiMesh straddles a closed door.
+func zone(parent: Node3D) -> void:
+	flush()
+	root = parent
+
 func material(key: String) -> StandardMaterial3D:
 	var p: Array = SURFACES[key]
 	var m := StandardMaterial3D.new()
@@ -191,7 +196,7 @@ func contact(pos: Vector3, width: float, depth: float) -> void:
 	ramp.fill_from = Vector2(0.5,0.5)
 	ramp.fill_to = Vector2(1,0.5)
 	ramp.gradient = Gradient.new()
-	ramp.gradient.colors = PackedColorArray([Color(0.03,0.02,0.02,0.68),Color.TRANSPARENT])
+	ramp.gradient.colors = PackedColorArray([Color(0.018,0.012,0.01,0.76),Color(0.018,0.012,0.01,0)])
 	shadow.texture = ramp
 	shadow.pixel_size = 1.0/ramp.width
 	shadow.rotation.x = -PI/2

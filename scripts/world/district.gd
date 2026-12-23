@@ -15,13 +15,20 @@ var tape_seen := false
 var transmission: AudioStreamPlayer3D
 var lights: Array[Node]
 var preview := true
+var exterior := Node3D.new()
+var landing := Node3D.new()
+var furniture := Node3D.new()
 
 func _ready() -> void:
-	var kit := DistrictKit.new(self,player)
+	add_child(exterior)
+	add_child(landing)
+	add_child(furniture)
+	var kit := DistrictKit.new(exterior,player)
 	Street.new(kit)
-	Apartment.new(kit)
+	Apartment.new(kit,landing,furniture)
 	kit.flush()
 	fixtures = kit.fixtures
+	update_visibility(menu_cam.position.z)
 	for f: Fixture in fixtures.values():
 		f.action.connect(did_use)
 		f.reading.connect(reading.emit)
@@ -37,8 +44,17 @@ func _ready() -> void:
 	menu_cam.make_current()
 	weather.follow(menu_cam.position)
 
+func update_visibility(z: float) -> void:
+	# Leave shared walls and the two moving door leaves visible from either side.
+	var entry_open := fixtures.entry.on or fixtures.entry.moving
+	var flat_open := fixtures.flat.on or fixtures.flat.moving
+	exterior.visible = z > -6.5 or (flat_open and entry_open)
+	landing.visible = z < 0.1 or entry_open
+	furniture.visible = z < -6.4 or (landing.visible and flat_open)
+
 func start() -> void:
 	preview = false
+	update_visibility(player.position.z)
 	player.set_physics_process(true)
 	player.eye.make_current()
 	player.reset_physics_interpolation()
@@ -62,6 +78,7 @@ func _physics_process(_dt: float) -> void:
 	if preview:
 		return
 	var p := player.position
+	update_visibility(p.z)
 	weather.follow(p)
 	audio.enter(p.z < 0,p.z < -6.94)
 	if not heard and p.z < -6.94:

@@ -127,6 +127,7 @@ func run() -> void:
 		await physics_frame
 	p.intent.reset()
 	await ticks(26)
+	expect(not game.world.landing.visible and not game.world.furniture.visible,"no hidden rooms outside")
 	expect(p.target==f.entry,"walk street and target entry at "+str(p.position))
 	f.entry.locked = true
 	f.entry.activate()
@@ -148,6 +149,7 @@ func run() -> void:
 	await ticks(110)
 	p.intent.reset()
 	await ticks(20)
+	expect(game.world.landing.visible and not game.world.furniture.visible,"closed flat hides furniture")
 	expect(p.position.y>0.79 and p.target==f.flat,"stairs and second door at "+str(p.position))
 	p.intent.press("use")
 	await ticks(6)
@@ -159,6 +161,7 @@ func run() -> void:
 	await ticks(52)
 	p.intent.reset()
 	await ticks(16)
+	expect(game.world.furniture.visible,"flat furniture visible after entering")
 	expect(game.world.heard and p.position.z < -7,"enter flat and trigger radio once at "+str(p.position))
 	var original_yaw := p.rotation.y
 	var towards: Vector3 = f.switch.global_position - p.eye.global_position
