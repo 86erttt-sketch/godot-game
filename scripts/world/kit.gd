@@ -118,13 +118,13 @@ func part(key: String, kind: String) -> Mesh:
 				mesh.radial_segments = 10
 				mesh.rings = 4
 				mesh.height = 1.0
-			"pipe","twig":
+			"pipe","twig","shade":
 				mesh = CylinderMesh.new()
 				mesh.rings = 0
 				mesh.radial_segments = 5 if kind=="twig" else 16
 				mesh.cap_top = kind!="twig"
 				mesh.cap_bottom = kind!="twig"
-				mesh.top_radius = 0.23 if key=="bark" else 0.5
+				mesh.top_radius = 0.23 if key=="bark" or kind=="shade" else 0.5
 				mesh.bottom_radius = 0.5
 				mesh.height = 1
 			_: mesh = BoxMesh.new()
@@ -172,7 +172,7 @@ func rod(key: String,a: Vector3,b: Vector3,d: float) -> void:
 	var dir := b-a
 	build(key,(a+b)/2,Vector3(d,dir.length(),d),false,Basis(Quaternion(Vector3.UP,dir.normalized())),"twig" if d<0.09 else "pipe")
 
-func label3(text: String,pos: Vector3,scale: float, color := Color("291e18")) -> void:
+func label3(text: String,pos: Vector3,scale: float, color := Color("291e18")) -> Label3D:
 	var sign := Label3D.new()
 	sign.text = text
 	sign.font = preload("res://assets/fonts/Oswald.ttf")
@@ -182,6 +182,23 @@ func label3(text: String,pos: Vector3,scale: float, color := Color("291e18")) ->
 	sign.outline_size = 0
 	root.add_child(sign)
 	sign.transform = frame * Transform3D(Basis.IDENTITY,pos)
+	return sign
+
+func contact(pos: Vector3, width: float, depth: float) -> void:
+	var shadow := Sprite3D.new()
+	var ramp := GradientTexture2D.new()
+	ramp.fill = GradientTexture2D.FILL_RADIAL
+	ramp.fill_from = Vector2(0.5,0.5)
+	ramp.fill_to = Vector2(1,0.5)
+	ramp.gradient = Gradient.new()
+	ramp.gradient.colors = PackedColorArray([Color(0.03,0.02,0.02,0.68),Color.TRANSPARENT])
+	shadow.texture = ramp
+	shadow.pixel_size = 1.0/ramp.width
+	shadow.rotation.x = -PI/2
+	shadow.scale = Vector3(width,depth,1)
+	shadow.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	shadow.position = frame * pos
+	root.add_child(shadow)
 
 func lamp(pos: Vector3, reach: float, energy: float, color := Color("ffbf7e")) -> OmniLight3D:
 	var light := OmniLight3D.new()
