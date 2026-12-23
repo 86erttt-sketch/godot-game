@@ -49,7 +49,7 @@ def main():
     for script in scripts:
         if not run(base + ["--check-only", "--script", "res://" + script.relative_to(ROOT).as_posix()]):
             return 1
-    if not run(base + ["--quit-after", "60"]):
+    if not run(base + ["--", "--verify-boot"], marker="GUDK_BOOT_READY"):
         return 1
     if not run(base + ["--script", "res://tests/smoke.gd"], marker="GUDK_SMOKE_PASS"):
         return 1

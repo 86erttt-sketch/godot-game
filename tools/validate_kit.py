@@ -24,6 +24,24 @@ def main():
     for name in required:
         if not (ROOT / name).is_file():
             errors.append(f"missing {name}")
+    preset = (ROOT / "export_presets.cfg").read_text()
+    project = (ROOT / "project.godot").read_text()
+    for setting in ['architectures/arm64-v8a=true', 'architectures/x86=false',
+                    'architectures/x86_64=false', 'architectures/armeabi-v7a=false',
+                    'package/unique_name="com.nowhere.belowzero"', 'version/code=1',
+                    'version/name="0.1.0"', 'package/signed=true']:
+        if setting not in preset.splitlines():
+            errors.append(f"Android preset missing {setting}")
+    if re.search(r"^permissions/.*=true", preset, re.M):
+        errors.append("Unexpected Android permission")
+    for setting in ['window/handheld/orientation=0', 'config/version="0.1.0"',
+                    'renderer/rendering_method.mobile="mobile"']:
+        if setting not in project.splitlines():
+            errors.append(f"Project missing {setting}")
+    for source in [ROOT / "project.godot", *(ROOT / "scenes").rglob("*.tscn")]:
+        for ref in re.findall(r'"res://([^"]+)"', source.read_text()):
+            if not (ROOT / ref).is_file():
+                errors.append(f"{source.name} missing {ref}")
     found = {p.parent.name for p in (ROOT / ".agents/skills").glob("*/SKILL.md")}
     if found != EXPECTED:
         errors.append(f"skills mismatch: missing={EXPECTED-found}; extra={found-EXPECTED}")
