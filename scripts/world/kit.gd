@@ -3,18 +3,27 @@ extends RefCounted
 
 # Tile, tint, repeat per metre, roughness, metallic.
 const SURFACES := {
+	"road":["tracks","e1e8f0",1,0.72,0],
+	"cloth":["cloth","887864",1.3,0.99,0],
+	"velvet":["cloth","755044",1.5,0.97,0],
+	"enamel":["lime","496857",0.7,0.63,0.18],
+	"veneer":["grain","97613d",0.85,0.58,0],
+	"chrome":["","91877b",1,0.42,0.54],
+	"bark":["grain","453d38",0.65,0.94,0],
+	"frost":["snow","9cb6cf",1,0.82,0],
+	"cool":["","7892af",1,0.6,0],
 	"snow":["snow","ecf4ff",0.26,0.89,0],
 	"asphalt":["stone","444955",0.5,0.81,0],
 	"concrete":["stone","b9b6b1",0.29,0.94,0],
-	"green":["paint","577264",0.5,0.78,0],
-	"plaster":["stone","f1dcbc",0.4,0.9,0],
+	"green":["lime","577264",0.5,0.78,0],
+	"plaster":["lime","f1dcbc",0.4,0.9,0],
 	"brick":["brick","995e50",0.7,0.95,0],
 	"wood":["timber","995d39",0.6,0.73,0],
 	"iron":["paint","504946",0.7,0.72,0.34],
-	"glass":["stone","44526a",0.38,0.24,0.15],
+	"glass":["lime","33485e",0.38,0.54,0.04],
 	"ice":["snow","a9bfd2",0.4,0.35,0],
 	"wallpaper":["paper","e3bc99",0.41,0.89,0],
-	"frame":["paint","c5bdb1",0.7,0.76,0],
+	"frame":["lime","c5bdb1",0.7,0.76,0],
 	"dark":["","221f20",1,0.8,0],
 	"red":["","8a3525",1,0.75,0],
 	"rug":["paper","933621",0.86,0.93,0],
@@ -49,19 +58,59 @@ func material(key: String) -> StandardMaterial3D:
 		m.albedo_texture = load(path+".png")
 		m.normal_enabled = true
 		m.normal_texture = load(path+"_normal.png")
-		m.normal_scale = 0.74
+		m.normal_scale = 0.72 if key=="road" else 0.34
 		m.uv1_triplanar = true
 		m.uv1_world_triplanar = true
 		m.uv1_scale = Vector3.ONE * p[2]
-	if key in ["bulb","lit"]:
+	if key=="road":
+		m.uv1_scale = Vector3(1.0/6.72,1,1.0/9.3)
+	if key in ["bulb","lit","cool"]:
 		m.emission_enabled = true
 		m.emission = m.albedo_color
 		m.emission_energy_multiplier = 2.4 if key == "bulb" else 0.54
 	return m
 
-func part(key: String, kind: String) -> PrimitiveMesh:
+# Round a subdivided unit box once per material, keeping a broad flat centre.
+# Cabin sections taper towards the roof like a pressed-steel saloon.
+func bevel(mat: Material, kind: String) -> ArrayMesh:
+	var source := BoxMesh.new()
+	source.subdivide_width = 5
+	source.subdivide_height = 5
+	source.subdivide_depth = 5
+	var arrays := source.get_mesh_arrays()
+	var points: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+	var normals: PackedVector3Array = arrays[Mesh.ARRAY_NORMAL]
+	var radius := 0.19 if kind=="cushion" else 0.078
+	for i in points.size():
+		var v := points[i]
+		var core := v.sign() * (0.5-radius)
+		var d := v - v.clamp(-Vector3.ONE/6,Vector3.ONE/6)
+		for axis in 3:
+			if absf(v[axis])<0.24:
+				core[axis] = v[axis]
+			elif absf(v[axis])<0.45:
+				d[axis] *= 0.52
+		var n := d.normalized()
+		v = core + n*radius
+		if kind=="cabin":
+			v.x *= 1.0 - (v.y+0.5)*0.16
+			v.z *= 1.0 - (v.y+0.5)*0.36
+			n.y += absf(n.z)*0.21 + absf(n.x)*0.08
+		points[i] = v
+		normals[i] = n.normalized()
+	arrays[Mesh.ARRAY_VERTEX] = points
+	arrays[Mesh.ARRAY_NORMAL] = normals
+	var model := ArrayMesh.new()
+	model.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
+	model.surface_set_material(0,mat)
+	return model
+
+func part(key: String, kind: String) -> Mesh:
 	var id := key + kind
 	if not parts.has(id):
+		if kind in ["bevel","cushion","cabin"]:
+			parts[id] = bevel(material(key),kind)
+			return parts[id]
 		var mesh: PrimitiveMesh
 		match kind:
 			"round":
@@ -72,10 +121,10 @@ func part(key: String, kind: String) -> PrimitiveMesh:
 			"pipe","twig":
 				mesh = CylinderMesh.new()
 				mesh.rings = 0
-				mesh.radial_segments = 5 if kind=="twig" else 10
+				mesh.radial_segments = 5 if kind=="twig" else 16
 				mesh.cap_top = kind!="twig"
 				mesh.cap_bottom = kind!="twig"
-				mesh.top_radius = 0.5
+				mesh.top_radius = 0.23 if key=="bark" else 0.5
 				mesh.bottom_radius = 0.5
 				mesh.height = 1
 			_: mesh = BoxMesh.new()
@@ -105,8 +154,8 @@ func build(key: String, pos: Vector3, size: Vector3, solid := false, rot := Basi
 		obj.transform = xf
 		return obj
 	# Separate twigs into neighbourhoods. Trunks remain at distance.
-	if kind=="twig" and key=="iron" and size.x<0.03:
-		var cell := Vector2i(floori(pos.x/12),floori(pos.z/12))
+	if kind=="twig" and key in ["iron","bark"] and size.x<0.03:
+		var cell := Vector3i(floori(pos.x/14),floori(pos.z/14),int(key=="bark"))
 		if not detail.has(cell):
 			detail[cell] = []
 		detail[cell].append(xf)
@@ -171,16 +220,16 @@ func item(id: String, type: String, pos: Vector3) -> Fixture:
 	return f
 
 func flush() -> void:
-	for mesh: PrimitiveMesh in batches:
+	for mesh: Mesh in batches:
 		batch(mesh,batches[mesh])
-	for cell: Vector2i in detail:
-		var node := batch(part("iron","twig"),detail[cell])
+	for cell: Vector3i in detail:
+		var node := batch(part("bark" if cell.z else "iron","twig"),detail[cell])
 		node.visibility_range_end = 29
 		node.visibility_range_end_margin = 2
 	batches.clear()
 	detail.clear()
 
-func batch(mesh: PrimitiveMesh, transforms: Array) -> MultiMeshInstance3D:
+func batch(mesh: Mesh, transforms: Array) -> MultiMeshInstance3D:
 	var mm := MultiMesh.new()
 	mm.transform_format = MultiMesh.TRANSFORM_3D
 	mm.mesh = mesh
