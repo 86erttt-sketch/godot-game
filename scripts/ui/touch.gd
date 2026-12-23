@@ -9,6 +9,8 @@ var radius := 42.0
 var sensitivity := 1.0
 var enabled := false
 var show_pad := false
+var can_use := false
+var ink := Color.WHITE
 
 func _ready() -> void:
 	mouse_filter = MOUSE_FILTER_IGNORE
@@ -71,22 +73,23 @@ func route(event: InputEvent) -> void:
 				intent.view += event.relative * 0.004 * sensitivity
 
 func _draw() -> void:
-	draw_circle(size / 2, 4, Color(0,0,0,0.5))
-	draw_circle(size / 2, 2.6, Color("fff7df"))
+	draw_circle(size / 2, 3.2, Color(0,0,0,0.5))
+	draw_circle(size / 2, 2.0, Color("fff7df"))
 	if not show_pad:
 		return
 	for key: String in centers:
 		var p: Vector2 = centers[key]
-		var r := radius * (2.15 if key == "stick" else 1.0)
-		draw_circle(p,r,Color(0.06,0.07,0.08,0.75) if not key in fingers.values() else Color(0.6,0.65,0.7,0.55))
-		draw_arc(p,r,0,TAU,64,Color.WHITE,1.6,true)
-		draw_set_transform(p,0,Vector2.ONE * radius / 40.0)
+		var active := key in fingers.values()
+		var faint := key == "use" and not can_use and not active
+		var r := radius * (1.80 if key == "stick" else 0.83)
+		ink = Color(1,0.96,0.88,0.45 if faint else 1.0)
+		var fill := Color(0.06,0.07,0.08,0.22 if faint else 0.48)
+		draw_circle(p,r,Color(0.57,0.63,0.70,0.8) if active else fill)
+		draw_arc(p,r,0,TAU,64,ink*Color(1,1,1,1.0 if active else 0.62),1.4,true)
+		draw_set_transform(p,0,Vector2.ONE * radius / 46.0)
 		match key:
 			"stick":
-				draw_circle(intent.stick*58,33,Color(1,1,1,0.6))
-				for i in 4:
-					draw_set_transform(p,i*PI/2,Vector2.ONE * radius / 40)
-					line([-6,-70,0,-76,6,-70])
+				draw_circle(intent.stick*55,28,Color(1,1,1,0.78 if active else 0.5))
 			"pause":
 				for x in [-7,7]:
 					line([x,-14,x,14],6)
@@ -95,7 +98,7 @@ func _draw() -> void:
 			"use":
 				for i in 4:
 					line([-10+i*7,6,-10+i*7,-17+abs(i-1)*3],5)
-				draw_circle(Vector2(0,7),13,Color.WHITE)
+				draw_circle(Vector2(0,7),13,ink)
 				line([-18,-1,-10,11,0,18],6)
 			"torch":
 				line([-13,15,7,-5],10)
@@ -103,7 +106,7 @@ func _draw() -> void:
 				line([3,-16,16,-3],3)
 			"sprint","crouch":
 				var run := key == "sprint"
-				draw_circle(Vector2(9,-16 if run else -10),6,Color.WHITE)
+				draw_circle(Vector2(9,-16 if run else -10),6,ink)
 				if run:
 					line([-18,13,-8,14,3,-7,14,1,20,-6])
 					line([-16,-3,-9,-10,4,-7,-4,4,9,10,7,21])
@@ -116,4 +119,4 @@ func line(points: Array, width := 5.0) -> void:
 	var path := PackedVector2Array()
 	for i in range(0,points.size(),2):
 		path.append(Vector2(points[i],points[i+1]))
-	draw_polyline(path,Color.WHITE,width,true)
+	draw_polyline(path,ink,width,true)

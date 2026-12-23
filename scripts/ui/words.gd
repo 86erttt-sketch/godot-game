@@ -13,6 +13,7 @@ const TEXT := {
 	"graphics":["Графика","Graphics"],"controls":["Управление","Controls"],
 	"audio":["Звук","Audio"],"language":["Язык","Language"],
 	"locale":["Язык интерфейса","Language"],"profile":["Качество графики","Graphics preset"],
+	"brightness":["Яркость","Brightness"],
 	"scale":["Масштаб 3D","3D resolution"],"shadows":["Тени","Shadows"],
 	"snow":["Снегопад","Snowfall"],"aa":["Сглаживание 2×","MSAA 2×"],
 	"limit":["Лимит FPS","FPS limit"],"fps":["Счётчик FPS","FPS counter"],

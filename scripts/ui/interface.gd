@@ -157,15 +157,20 @@ func display(id: String, available := false, feedback := "") -> void:
 		var col := stack(center,18)
 		label(word(id),40,col)
 		col.add_child(HSeparator.new())
-		var body := label(word(id+"_body"),26,col)
-		body.custom_minimum_size.x = 700
+		var scroll := ScrollContainer.new()
+		scroll.custom_minimum_size = Vector2(740,354)
+		scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+		col.add_child(scroll)
+		var body := label(word(id+"_body"),26,scroll)
+		body.size_flags_horizontal = SIZE_EXPAND_FILL
+		body.add_theme_constant_override("line_spacing",5)
 		body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		button(word("back"),col,command.emit.bind("back"),220)
+		button(word("back"),col,command.emit.bind("back"),280).custom_minimum_size.y = 64
 	overlay.modulate.a = 0.48
 	create_tween().tween_property(overlay,"modulate:a",1.0,0.14)
 
 func options(center: Control, feedback: String) -> void:
-	var col := stack(center,5)
+	var col := stack(center,2)
 	label(word("settings").to_upper(),42,col)
 	var tabs := HBoxContainer.new()
 	col.add_child(tabs)
@@ -206,6 +211,8 @@ func select_tab(key: String) -> void:
 
 func context(key: String) -> void:
 	prompt_key = key
+	deck.can_use = not key.is_empty()
+	deck.queue_redraw()
 	prompt.text = ("" if deck.show_pad or key=="" else "[ E ]   ")+word(key)
 
 func apply() -> void:

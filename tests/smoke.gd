@@ -47,7 +47,10 @@ func run() -> void:
 			pressed = true
 			break
 	expect(pressed and game.ui.page=="settings","main menu settings button")
+	game.adjust("brightness",1)
+	expect(is_equal_approx(game.world.weather.env.tonemap_exposure,1.05),"exposure applied")
 	game.adjust("profile",-1)
+	expect(Engine.max_fps==30,"low profile frame cap")
 	expect(not game.world.weather.snow.emitting and not game.world.weather.moon.shadow_enabled,"low profile disables snow and shadows")
 	game.adjust("profile",-1)
 	expect(root.msaa_3d==Viewport.MSAA_2X and game.world.player.beam.shadow_enabled,"high profile")
@@ -167,6 +170,7 @@ func run() -> void:
 	p.eye.rotation.x = 0
 	f.switch.activate()
 	expect(not f.switch.effect.visible,"switch off")
+	expect(game.audio.apartment and game.audio.inside,"apartment acoustics")
 	f.receiver.activate()
 	expect(f.receiver.on and f.receiver.sound.playing,"radio on")
 	f.receiver.activate()
@@ -219,6 +223,7 @@ func run() -> void:
 		returning.intent.stick = Vector2.UP
 		await ticks(210)
 		returning.intent.reset()
+		expect(not game.audio.inside and not game.audio.apartment,"back to snow footsteps")
 		expect(returning.position.z>1 and returning.position.y<0.1,"return downstairs to street")
 		game.pause()
 		game.command("menu")

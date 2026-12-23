@@ -68,6 +68,7 @@ func _ready() -> void:
 	add_child(snow)
 
 func apply(settings: Dictionary) -> void:
+	env.tonemap_exposure = settings.brightness * 0.01
 	moon.shadow_enabled = settings.shadows > 0
 	moon.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS if settings.shadows==1 else DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
 	moon.directional_shadow_max_distance = 25 if settings.shadows == 1 else 48

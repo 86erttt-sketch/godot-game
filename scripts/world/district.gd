@@ -62,7 +62,7 @@ func _physics_process(_dt: float) -> void:
 		return
 	var p := player.position
 	weather.follow(p)
-	audio.enter(p.z < 0)
+	audio.enter(p.z < 0,p.z < -6.94)
 	if not heard and p.z < -6.94:
 		heard = true
 		if not fixtures.receiver.on:
