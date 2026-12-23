@@ -23,6 +23,7 @@ func run() -> void:
 	await ticks(6)
 	var w = game.world
 	var p = w.player
+	verify_props(w)
 	var door: Fixture = w.fixtures.entry
 	var view = p.eye.get_node("FlashlightView")
 	var mesh: Mesh = view.get_node("Grip/Instrument/Housing").mesh
@@ -137,3 +138,37 @@ func run() -> void:
 	if not failures:
 		print("NBZ_PART01_PASS")
 	quit(1 if failures else 0)
+
+func verify_props(world: District) -> void:
+	var total := 0
+	var phys: PhysicsDirectSpaceState3D = world.get_world_3d().direct_space_state
+	for group in [world.exterior,world.landing]:
+		for child in group.get_children():
+			if child is WinterProp:
+				var count := 0
+				var bounds := AABB()
+				for element: MeshInstance3D in child.find_children("*","MeshInstance3D",true,false):
+					var box := element.global_transform*element.get_aabb()
+					bounds = bounds.merge(box) if count else box
+					for i in element.mesh.get_surface_count():
+						count += element.mesh.surface_get_arrays(i)[Mesh.ARRAY_INDEX].size()/3
+				print(child.asset_id," ",count," bounds=",bounds)
+				check(count>0 and bounds.has_volume() and bounds.is_finite(),child.asset_id+" bounds")
+				for shape: CollisionShape3D in child.find_children("*","CollisionShape3D",true,false):
+					var probe := PhysicsPointQueryParameters3D.new()
+					probe.collision_mask = 1
+					probe.position = shape.global_position
+					var hit := false
+					for item in phys.intersect_point(probe):
+						if item.collider==shape.get_parent():
+							hit = true
+					check(hit,str(shape.get_path()))
+					total += int(hit)
+	for mesh: MeshInstance3D in world.player.eye.find_children("*","MeshInstance3D",true,false):
+		var tris:=0
+		for i in mesh.mesh.get_surface_count():
+			tris+=mesh.mesh.surface_get_arrays(i)[Mesh.ARRAY_INDEX].size()/3
+		check(tris>0,mesh.name)
+		print(mesh.name," ",tris)
+	print("active shapes=",total," in world")
+	check(total==7,"active prop collisions")

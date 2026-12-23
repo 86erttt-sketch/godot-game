@@ -20,7 +20,12 @@ func _init(kit: DistrictKit) -> void:
 		for i in 52:
 			var p := Vector3(side*k.rng.randf_range(6,16),0,i*0.76)
 			var r := k.rng.randf_range(0.52,1.8)
-			k.build("snow",p,Vector3(r*2.7,0.13+r*0.09,r*2.22),false,Basis.IDENTITY,"round")
+			# Keep a thin bed of snow under the fallen limbs at the kerb.
+			var drift_height := 0.13+r*0.09
+			var distance := absf(p.z-(14.7 if side<0 else 22.4))
+			if absf(p.x)-r*1.35 < 5.9 and distance < 0.88+r*1.11:
+				drift_height = 0.09
+			k.build("snow",p,Vector3(r*2.7,drift_height,r*2.22),false,Basis.IDENTITY,"round")
 			if i%2 == 0:
 				for j in 5:
 					var v := Vector3(rand_range(),k.rng.randf_range(0.32,0.91),rand_range())
@@ -60,8 +65,8 @@ func _init(kit: DistrictKit) -> void:
 	k.contact(Vector3(2.32,0.018,17),3.25,6.65)
 	car(Vector3(-2.45,0,34))
 	const STICKS := preload("res://scenes/props/dry_branches_medium_01.tscn")
-	k.prop(STICKS,Vector3(-5.07,0.045,14.7),0.38)
-	k.prop(STICKS,Vector3(5.15,0.045,22.4),-1.08).scale = Vector3.ONE*0.81
+	k.prop(STICKS,Vector3(-5.07,0.042,14.7),0.38)
+	k.prop(STICKS,Vector3(5.15,0.042,22.4),-1.08).scale = Vector3.ONE*0.81
 	snowbanks()
 
 # One continuous surface per roadside, with shared vertices and continuous normals.
