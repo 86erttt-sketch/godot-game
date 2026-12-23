@@ -9,6 +9,7 @@ signal prompt_changed(key: String)
 var fixtures: Dictionary[String,Fixture]
 var audio: Soundscape
 var heard := false
+var echoed := false
 var letter_read := false
 var tape_seen := false
 var transmission: AudioStreamPlayer3D
@@ -68,6 +69,16 @@ func _physics_process(_dt: float) -> void:
 		if not fixtures.receiver.on:
 			transmission.play()
 		print("[NBZ] 03:17 / ECHO")
+	# Only while playing, after leaving the reading overlay. No flash or input lock.
+	if not echoed and letter_read and tape_seen and fixtures.receiver.on and p.z < -6.94:
+		echoed = true
+		var radio := fixtures.receiver.sound
+		var drift := create_tween().set_trans(Tween.TRANS_SINE)
+		drift.tween_property(radio,"pitch_scale",0.76,0.64)
+		drift.parallel().tween_property(radio,"volume_db",-23.0,0.82)
+		drift.tween_interval(0.27)
+		drift.tween_property(radio,"pitch_scale",1.0,0.53)
+		drift.parallel().tween_property(radio,"volume_db",-9.0,0.86)
 
 func apply(p: Dictionary) -> void:
 	weather.apply(p)

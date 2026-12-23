@@ -35,7 +35,7 @@ static func valid(data: Dictionary) -> bool:
 	if data.get("format") != 1 or data.version not in ["0.1.0",Session.VERSION] or data.get("scene") != Session.DISTRICT:
 		return false
 	if data.version == Session.VERSION:
-		for flag in ["letter","tape"]:
+		for flag in ["letter","tape","echoed"]:
 			if not data.get(flag) is bool:
 				return false
 	for key in ["torch","heard","crouched"]:
@@ -74,7 +74,8 @@ func save(world: District, checkpoint := false) -> bool:
 	var data := {"format":1,"version":Session.VERSION,"scene":Session.DISTRICT,
 		"x":p.position.x,"y":p.position.y,"z":p.position.z,"yaw":p.rotation.y,
 		"pitch":p.eye.rotation.x,"torch":p.torch,"heard":world.heard,
-		"letter":world.letter_read,"tape":world.tape_seen,"crouched":p.crouched,"objects":{}}
+		"letter":world.letter_read,"tape":world.tape_seen,"echoed":world.echoed,
+		"crouched":p.crouched,"objects":{}}
 	for key in OBJECTS:
 		var obj := world.fixtures[key]
 		if obj.moving:
@@ -95,6 +96,7 @@ func restore(world: District, data: Dictionary) -> void:
 	for key in OBJECTS:
 		world.fixtures[key].restore(data.objects[key])
 	world.heard = data.heard
+	world.echoed = data.get("echoed",false)
 	world.letter_read = data.get("letter",false)
 	world.tape_seen = data.get("tape",false)
 	p.position = Vector3(data.x,data.y,data.z)
