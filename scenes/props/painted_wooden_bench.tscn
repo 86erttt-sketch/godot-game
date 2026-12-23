@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/winter_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/painted_wooden_bench/painted_wooden_bench.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(1.14, 0.48, 0.48)
+
+[sub_resource type="BoxShape3D" id="shape1"]
+size = Vector3(1.14, 0.43, 0.09)
+
+[node name="painted_wooden_bench" type="Node3D"]
+script = ExtResource("1")
+asset_id = "painted_wooden_bench"
+reach = 39.0
+detail = 1.0
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.24, 0)
+shape = SubResource("shape0")
+
+[node name="Collision1" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.66, -0.19)
+shape = SubResource("shape1")

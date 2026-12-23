@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/winter_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/industrial_wall_lamp/industrial_wall_lamp.gltf" id="2"]
+
+[node name="industrial_wall_lamp" type="Node3D"]
+script = ExtResource("1")
+asset_id = "industrial_wall_lamp"
+reach = 46.0
+detail = 0.95
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)

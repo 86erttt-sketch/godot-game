@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/winter_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/cardboard_box_01/cardboard_box_01.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(0.38, 0.34, 0.5)
+
+[node name="cardboard_box_01" type="Node3D"]
+script = ExtResource("1")
+asset_id = "cardboard_box_01"
+reach = 19.0
+detail = 0.44
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.007, 0)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.17, 0.03)
+shape = SubResource("shape0")

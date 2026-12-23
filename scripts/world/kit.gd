@@ -217,7 +217,7 @@ func lamp(pos: Vector3, reach: float, energy: float, color := Color("ffbf7e")) -
 	light.distance_fade_begin = 27.0
 	return light
 
-func halo(pos: Vector3, radius: float) -> void:
+func halo(pos: Vector3, radius: float) -> Sprite3D:
 	var glow := Sprite3D.new()
 	var gradient := GradientTexture2D.new()
 	gradient.fill = GradientTexture2D.FILL_RADIAL
@@ -232,6 +232,7 @@ func halo(pos: Vector3, radius: float) -> void:
 	glow.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	glow.position = pos
 	root.add_child(glow)
+	return glow
 
 func item(id: String, type: String, pos: Vector3) -> Fixture:
 	var f := Fixture.new()
@@ -264,3 +265,10 @@ func batch(mesh: Mesh, transforms: Array) -> MultiMeshInstance3D:
 		node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	root.add_child(node)
 	return node
+
+func prop(scene: PackedScene, pos: Vector3, yaw := 0.0) -> Node3D:
+	var obj := scene.instantiate() as Node3D
+	obj.position = pos
+	obj.rotation.y = yaw
+	root.add_child(obj)
+	return obj

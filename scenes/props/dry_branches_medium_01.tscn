@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/winter_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/dry_branches_medium_01/dry_branches_medium_01.gltf" id="2"]
+
+[node name="dry_branches_medium_01" type="Node3D"]
+script = ExtResource("1")
+asset_id = "dry_branches_medium_01"
+reach = 18.0
+detail = 0.45
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.004, 0)
