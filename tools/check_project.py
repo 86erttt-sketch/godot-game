@@ -53,7 +53,13 @@ def main():
         return 1
     if not run(base + ["--script", "res://tests/smoke.gd"], marker="GUDK_SMOKE_PASS"):
         return 1
-    print("PASS: import, GDScript, boot and smoke. GPU/Android not tested.")
+    if not run([sys.executable, "tools/check_part1.py"]):
+        return 1
+    if not run(base + ["--script", "res://tests/part01_models.gd"]):
+        return 1
+    if not run(base + ["--script", "res://tests/part01_regression.gd"], marker="NBZ_PART01_PASS"):
+        return 1
+    print("PASS: import, GDScript, boot, smoke and Part 01. GPU/Android not tested.")
     return 0
 
 if __name__ == "__main__":
