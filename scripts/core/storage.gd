@@ -32,8 +32,12 @@ static func write_json(path: String, data: Dictionary) -> bool:
 static func valid(data: Dictionary) -> bool:
 	if not (data.get("format") is float or data.get("format") is int) or not data.get("scene") is String or not data.get("version") is String:
 		return false
-	if data.get("format") != 1 or data.get("version") != Session.VERSION or data.get("scene") != Session.DISTRICT:
+	if data.get("format") != 1 or data.version not in ["0.1.0",Session.VERSION] or data.get("scene") != Session.DISTRICT:
 		return false
+	if data.version == Session.VERSION:
+		for flag in ["letter","tape"]:
+			if not data.get(flag) is bool:
+				return false
 	for key in ["torch","heard","crouched"]:
 		if not data.get(key) is bool:
 			return false
@@ -61,24 +65,38 @@ func load_slot() -> Dictionary:
 	var data := read_json(file)
 	return data if valid(data) else {}
 
-func save(world: District) -> bool:
+func resume_slot() -> Dictionary:
+	var checkpoint := read_json(file+".resume")
+	return checkpoint if valid(checkpoint) else load_slot()
+
+func save(world: District, checkpoint := false) -> bool:
 	var p := world.player
 	var data := {"format":1,"version":Session.VERSION,"scene":Session.DISTRICT,
 		"x":p.position.x,"y":p.position.y,"z":p.position.z,"yaw":p.rotation.y,
 		"pitch":p.eye.rotation.x,"torch":p.torch,"heard":world.heard,
-		"crouched":p.crouched,"objects":{}}
+		"letter":world.letter_read,"tape":world.tape_seen,"crouched":p.crouched,"objects":{}}
 	for key in OBJECTS:
 		var obj := world.fixtures[key]
 		if obj.moving:
 			return false
 		data.objects[key] = obj.on
-	return valid(data) and write_json(file,data)
+	if not valid(data):
+		return false
+	if checkpoint:
+		return p.is_on_floor() and write_json(file+".resume",data)
+	if not write_json(file,data):
+		return false
+	if FileAccess.file_exists(file+".resume"):
+		DirAccess.remove_absolute(file+".resume")
+	return true
 
 func restore(world: District, data: Dictionary) -> void:
 	var p := world.player
 	for key in OBJECTS:
 		world.fixtures[key].restore(data.objects[key])
 	world.heard = data.heard
+	world.letter_read = data.get("letter",false)
+	world.tape_seen = data.get("tape",false)
 	p.position = Vector3(data.x,data.y,data.z)
 	p.rotation.y = data.yaw
 	p.eye.rotation.x = data.pitch

@@ -41,13 +41,13 @@ func _init(kit: DistrictKit) -> void:
 	furnish()
 
 func door(id: String, floor_y: float,z: float,key: String) -> void:
-	var f := k.item(id,"door",Vector3(-0.75,floor_y,z))
-	k.build(key,Vector3(0.75,1.09,0),Vector3(1.48,2.18,0.09),true,Basis.IDENTITY,"box",f)
+	var f := k.item(id,"door",Vector3(-0.55,floor_y,z))
+	k.build(key,Vector3(0.55,1.09,0),Vector3(1.09,2.18,0.09),true,Basis.IDENTITY,"box",f)
 	for s in [-1,1]:
-		k.box("iron",s*0.77,1.1+floor_y,z,0.04,2.2,0.37)
-		k.build("iron",Vector3(1.32,1,0.093*s),Vector3(0.22,0.052,0.09),false,Basis.IDENTITY,"box",f)
+		k.box("iron",s*0.65,1.1+floor_y,z,0.2,2.2,0.37,true)
+		k.build("iron",Vector3(0.92,1,0.093*s),Vector3(0.22,0.052,0.09),false,Basis.IDENTITY,"box",f)
 		for y in [0.19,1.95]:
-			k.build("iron",Vector3(0.74,y,0.05*s),Vector3(1.38,0.04,0.02),false,Basis.IDENTITY,"box",f)
+			k.build("iron",Vector3(0.55,y,0.05*s),Vector3(1.04,0.04,0.02),false,Basis.IDENTITY,"box",f)
 
 func furnish() -> void:
 	k.box("glass",0,2.46,-12.96,2.25,1.69,0.085)

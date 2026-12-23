@@ -9,6 +9,8 @@ signal prompt_changed(key: String)
 var fixtures: Dictionary[String,Fixture]
 var audio: Soundscape
 var heard := false
+var letter_read := false
+var tape_seen := false
 var transmission: AudioStreamPlayer3D
 var lights: Array[Node]
 var preview := true
@@ -44,11 +46,16 @@ func focus(obj: Fixture) -> void:
 	prompt_changed.emit(obj.prompt() if obj else "")
 
 func did_use(f: Fixture) -> void:
+	if f.id == "letter":
+		letter_read = true
+	if f.id == "tape":
+		tape_seen = true
 	if f.kind != "radio":
 		f.sound.play()
 	else:
 		audio.cue("click")
-	focus(f)
+	if f==player.target:
+		focus(f)
 
 func _physics_process(_dt: float) -> void:
 	if preview:

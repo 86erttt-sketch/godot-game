@@ -130,7 +130,11 @@ func run() -> void:
 	expect(not f.entry.on,"locked door")
 	f.entry.locked = false
 	p.intent.press("use")
-	await ticks(48)
+	await ticks(6)
+	var swinging: Fixture = f.entry if f.entry.moving else f.flat
+	swinging.activate()
+	expect(swinging.on and swinging.moving and not game.slot.save(game.world),"mid-swing input and unsafe save")
+	await ticks(42)
 	expect(f.entry.on and not f.entry.moving and p.target==null,"open entry")
 	f.entry.activate()
 	await ticks(48)
@@ -143,7 +147,11 @@ func run() -> void:
 	await ticks(20)
 	expect(p.position.y>0.79 and p.target==f.flat,"stairs and second door at "+str(p.position))
 	p.intent.press("use")
-	await ticks(48)
+	await ticks(6)
+	swinging = f.entry if f.entry.moving else f.flat
+	swinging.activate()
+	expect(swinging.on and swinging.moving and not game.slot.save(game.world),"mid-swing input and unsafe save")
+	await ticks(42)
 	p.intent.stick = Vector2.UP
 	await ticks(52)
 	p.intent.reset()
@@ -181,6 +189,8 @@ func run() -> void:
 	f.tape.activate()
 	expect(game.ui.page=="tape","inspect tape")
 	game.back()
+	expect(game.world.letter_read and game.world.tape_seen,"both items recorded")
+	f.receiver.activate()
 	game.pause()
 	game.command("save")
 	game.command("save")
@@ -193,6 +203,32 @@ func run() -> void:
 		await ticks(3)
 		expect(old.distance_to(game.world.player.position)<0.12 and game.world.player.torch,"restore player")
 		expect(game.world.heard and game.world.fixtures.entry.on and not game.world.fixtures.switch.on,"restore objects and event")
+		expect(game.world.letter_read and game.world.tape_seen and game.world.fixtures.receiver.on,"restore clues and radio")
+		var legacy := data.duplicate(true)
+		legacy.version = "0.1.0"
+		legacy.erase("letter")
+		legacy.erase("tape")
+		expect(Storage.valid(legacy),"accept 0.1.0 slot")
+		game.notification(Node.NOTIFICATION_APPLICATION_PAUSED)
+		game.notification(Node.NOTIFICATION_APPLICATION_RESUMED)
+		expect(paused and FileAccess.file_exists(game.slot.file+".resume"),"suspend checkpoint")
+		game.back()
+		var returning: Explorer = game.world.player
+		returning.rotation.y = PI
+		returning.eye.rotation.x = 0
+		returning.intent.stick = Vector2.UP
+		await ticks(210)
+		returning.intent.reset()
+		expect(returning.position.z>1 and returning.position.y<0.1,"return downstairs to street")
+		game.pause()
+		game.command("menu")
+		game.command("new")
+		expect(game.ui.page=="confirm","new game confirmation")
+		game.back()
+		await game.launch(true,true)
+		await ticks(5)
+		expect(game.world.player.position.z < -7,"continue from suspended position")
+		DirAccess.remove_absolute(game.slot.file+".resume")
 		data.scene = "res://untrusted"
 		expect(not Storage.valid(data),"unknown scene")
 		data.scene = Session.DISTRICT

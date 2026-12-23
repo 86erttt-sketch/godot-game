@@ -9,7 +9,7 @@ var on := false
 var locked := false
 var moving := false
 var player: Explorer
-var panel_width := 1.5
+var panel_width := 1.1
 var effect: Node3D
 var sound: AudioStreamPlayer3D
 
@@ -51,7 +51,7 @@ func activate() -> void:
 func blocked() -> bool:
 	# Keep the entire swept sector clear, including the player's radius.
 	var p := player.position - position
-	return p.x > -0.36 and p.z < 0.36 and Vector2(p.x,p.z).length() < panel_width + 0.36
+	return p.x > -0.38 and p.z < 0.34 and Vector2(p.x,p.z).length() < panel_width + 0.38
 
 func _physics_process(dt: float) -> void:
 	if blocked():

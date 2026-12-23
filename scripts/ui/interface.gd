@@ -142,8 +142,13 @@ func display(id: String, available := false, feedback := "") -> void:
 		message.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		message.custom_minimum_size = Vector2(316,62)
 		if id=="menu":
-			var version := label("v0.1.0",18,overlay,MUTED)
+			var version := label("v0.1.1",18,overlay,MUTED)
 			version.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT,Control.PRESET_MODE_MINSIZE,28)
+	elif id=="confirm":
+		var col := stack(center,14)
+		label(word("confirm"),26,col)
+		button(word("back"),col,command.emit.bind("back"),300)
+		button(word("new"),col,command.emit.bind("restart"),300)
 	elif id=="loading":
 		label(word("loading"),36,center)
 	elif id=="settings":

@@ -32,6 +32,12 @@ func run() -> void:
 	await game.launch(false)
 	var p: Explorer = game.world.player
 	await capture("02-street")
+	p.position = Vector3(-1,0.04,20.8)
+	p.rotation.y = -0.75
+	p.eye.rotation.x = -0.19
+	p.reset_physics_interpolation()
+	await capture("02b-car")
+	p.eye.rotation.x = 0
 	p.position = Vector3(1,.04,11)
 	p.rotation.y = -0.42
 	p.reset_physics_interpolation()
@@ -51,6 +57,9 @@ func run() -> void:
 	p.eye.rotation.x = -0.42
 	p.reset_physics_interpolation()
 	await capture("07-radio")
+	game.world.fixtures.letter.activate()
+	await capture("07b-letter")
+	game.back()
 	game.world.fixtures.switch.restore(false)
 	p.torch = true
 	await capture("08-beam")
