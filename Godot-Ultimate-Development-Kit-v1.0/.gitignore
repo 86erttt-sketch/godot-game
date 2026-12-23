@@ -1,0 +1,13 @@
+.godot/
+.import/
+build/
+dist/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+.env
+.env.*
+__pycache__/
+*.pyc
