@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/player/motor_config.gd" id="2"]
+
+[sub_resource type="Resource" id="Motor"]
+script = ExtResource("2")
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+floor_snap_length = 0.32
+floor_constant_speed = true
+script = ExtResource("1")
+cfg = SubResource("Motor")
+
+[node name="Capsule" type="CollisionShape3D" parent="."]
+
+[node name="Eye" type="Camera3D" parent="."]
+near = 0.045
+
+[node name="Beam" type="SpotLight3D" parent="Eye"]
+position = Vector3(0.13, -0.10, -0.08)
+light_color = Color(1, 0.94, 0.83, 1)
+light_energy = 0
+spot_attenuation = 0.72
+spot_angle_attenuation = 1.6
+
+[node name="Sight" type="RayCast3D" parent="Eye"]
+collision_mask = 5
