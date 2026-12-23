@@ -3,6 +3,8 @@
 [ext_resource type="Script" path="res://scripts/player/player.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/player/motor_config.gd" id="2"]
 
+[ext_resource type="PackedScene" path="res://scenes/player/flashlight.tscn" id="3"]
+
 [sub_resource type="Resource" id="Motor"]
 script = ExtResource("2")
 
@@ -23,8 +25,14 @@ near = 0.045
 position = Vector3(0.13, -0.10, -0.08)
 light_color = Color(1, 0.94, 0.83, 1)
 light_energy = 0
+light_cull_mask = 1
+light_specular = 0.34
+shadow_bias = 0.045
+shadow_normal_bias = 0.75
 spot_attenuation = 0.72
 spot_angle_attenuation = 1.6
 
 [node name="Sight" type="RayCast3D" parent="Eye"]
 collision_mask = 5
+
+[node name="FlashlightView" parent="Eye" instance=ExtResource("3")]

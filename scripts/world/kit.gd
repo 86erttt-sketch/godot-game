@@ -190,17 +190,11 @@ func label3(text: String,pos: Vector3,scale: float, color := Color("291e18")) ->
 	return sign
 
 func contact(pos: Vector3, width: float, depth: float) -> void:
-	var shadow := Sprite3D.new()
-	var ramp := GradientTexture2D.new()
-	ramp.fill = GradientTexture2D.FILL_RADIAL
-	ramp.fill_from = Vector2(0.5,0.5)
-	ramp.fill_to = Vector2(1,0.5)
-	ramp.gradient = Gradient.new()
-	ramp.gradient.colors = PackedColorArray([Color(0.018,0.012,0.01,0.76),Color(0.018,0.012,0.01,0)])
-	shadow.texture = ramp
-	shadow.pixel_size = 1.0/ramp.width
-	shadow.rotation.x = -PI/2
-	shadow.scale = Vector3(width,depth,1)
+	var shadow := MeshInstance3D.new()
+	var plane := PlaneMesh.new()
+	plane.size = Vector2(width,depth)
+	plane.material = preload("res://assets/materials/ground_contact.tres")
+	shadow.mesh = plane
 	shadow.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	shadow.position = frame * pos
 	root.add_child(shadow)

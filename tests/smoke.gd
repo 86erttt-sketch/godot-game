@@ -220,6 +220,8 @@ func run() -> void:
 		await ticks(12)
 		expect(game.world.echoed and game.world.fixtures.receiver.sound.pitch_scale==1.0,"do not replay after loading")
 		var legacy := data.duplicate(true)
+		legacy.version = "0.1.1"
+		expect(Storage.valid(legacy),"accept 0.1.1 slot with progress")
 		legacy.version = "0.1.0"
 		legacy.erase("letter")
 		legacy.erase("tape")

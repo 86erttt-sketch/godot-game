@@ -32,9 +32,9 @@ static func write_json(path: String, data: Dictionary) -> bool:
 static func valid(data: Dictionary) -> bool:
 	if not (data.get("format") is float or data.get("format") is int) or not data.get("scene") is String or not data.get("version") is String:
 		return false
-	if data.get("format") != 1 or data.version not in ["0.1.0",Session.VERSION] or data.get("scene") != Session.DISTRICT:
+	if data.get("format") != 1 or data.version not in ["0.1.0","0.1.1",Session.VERSION] or data.get("scene") != Session.DISTRICT:
 		return false
-	if data.version == Session.VERSION:
+	if data.version != "0.1.0":
 		for flag in ["letter","tape","echoed"]:
 			if not data.get(flag) is bool:
 				return false

@@ -46,22 +46,22 @@ func _init(kit: DistrictKit) -> void:
 	k.build("red",Vector3(-3.45,2.25,25),Vector3(0.68,0.065,0.68),false,Basis(Vector3.RIGHT,PI/2),"pipe")
 	k.box("note",-3.45,2.25,25.04,0.53,0.14,0.02)
 	k.prop(preload("res://scenes/props/metal_trash_can.tscn"),Vector3(-6.47,0,4),-0.18)
-	k.contact(Vector3(-6.47,0.006,4),1.25,1.18)
+	k.contact(Vector3(-6.47,0.006,4),0.98,0.96)
 	for i in 14:
 		var a := i*1.42
 		var b := a+1.42
 		k.rod("dark",Vector3(a-10,7.2-1.4*sin(i*PI/14),8),Vector3(b-10,7.2-1.4*sin((i+1)*PI/14),8),0.024)
-	var bench_pos := Vector3(-4.6,0,0.9)
+	var bench_pos := Vector3(-4.6,0.034,0.9)
 	k.prop(preload("res://scenes/props/painted_wooden_bench.tscn"),bench_pos,-0.13)
-	k.contact(bench_pos+Vector3.UP*0.006,2.1,1.23)
+	k.contact(bench_pos+Vector3.UP*0.006,1.85,1.02)
 	bench(Vector3(8,0,12))
 	swing()
 	k.prop(preload("res://scenes/props/covered_car.tscn"),Vector3(2.32,0,17),-0.045)
-	k.contact(Vector3(2.32,0.014,17),3.7,6.6)
+	k.contact(Vector3(2.32,0.018,17),3.25,6.65)
 	car(Vector3(-2.45,0,34))
 	const STICKS := preload("res://scenes/props/dry_branches_medium_01.tscn")
-	k.prop(STICKS,Vector3(-5.53,0.04,14.7),0.38)
-	k.prop(STICKS,Vector3(5.56,0.04,22.4),-1.08).scale = Vector3.ONE*0.81
+	k.prop(STICKS,Vector3(-5.07,0.045,14.7),0.38)
+	k.prop(STICKS,Vector3(5.15,0.045,22.4),-1.08).scale = Vector3.ONE*0.81
 	snowbanks()
 
 # One continuous surface per roadside, with shared vertices and continuous normals.

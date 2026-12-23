@@ -73,7 +73,7 @@ func finish(source: StandardMaterial3D, part: String) -> Material:
 		mat.emission = Color("ffc47a")
 		if kind.ends_with("_glass"):
 			mat.emission_texture = mat.albedo_texture
-			mat.emission_energy_multiplier = 2.8
+			mat.emission_energy_multiplier = 1.65
 	elif kind == "wooden_broom_bristles":
 		# RGB JPEG with no alpha. The mesh itself supplies the silhouette.
 		mat.roughness = 0.94

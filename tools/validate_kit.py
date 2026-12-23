@@ -28,13 +28,13 @@ def main():
     project = (ROOT / "project.godot").read_text()
     for setting in ['architectures/arm64-v8a=true', 'architectures/x86=false',
                     'architectures/x86_64=false', 'architectures/armeabi-v7a=false',
-                    'package/unique_name="com.nowhere.belowzero"', 'version/code=2',
-                    'version/name="0.1.1"', 'package/signed=true']:
+                    'package/unique_name="com.nowhere.belowzero"', 'version/code=3',
+                    'version/name="0.1.2"', 'package/signed=true']:
         if setting not in preset.splitlines():
             errors.append(f"Android preset missing {setting}")
     if re.search(r"^permissions/.*=true", preset, re.M):
         errors.append("Unexpected Android permission")
-    for setting in ['window/handheld/orientation=0', 'config/version="0.1.1"',
+    for setting in ['window/handheld/orientation=0', 'config/version="0.1.2"',
                     'renderer/rendering_method.mobile="mobile"']:
         if setting not in project.splitlines():
             errors.append(f"Project missing {setting}")

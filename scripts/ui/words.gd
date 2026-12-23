@@ -27,6 +27,7 @@ const TEXT := {
 	"Music":["Музыка","Music"],"Ambience":["Окружение","Ambience"],"SFX":["Эффекты","Effects"],
 	"UI":["Интерфейс","Interface"],"Voice":["Голос","Voice"],
 	"open":["Открыть дверь","Open door"],"close":["Закрыть дверь","Close door"],
+	"stand_clear":["Отойдите от двери","Step away from the door"],
 	"locked":["Заперто","Locked"],"lamp_on":["Включить свет","Turn light on"],
 	"lamp_off":["Погасить свет","Turn light off"],"radio_on":["Включить радио","Turn radio on"],
 	"radio_off":["Выключить радио","Turn radio off"],"read":["Прочесть","Read"],
@@ -38,5 +39,5 @@ const TEXT := {
 	"letter_body":["Лёша,\n\nесли ты здесь, значит, кассета дошла. Я оставил приёмник на нашей частоте. В три семнадцать он заговорил твоим голосом. Тебе было девять.\n\nНе отвечай. Даже если услышишь меня.\n\nПапа","Alyosha,\n\nIf you’re here, the tape got through. I left the radio on our frequency. At 03:17 it spoke in your voice. You were nine.\n\nDon’t answer. Even if you hear me.\n\nDad"],
 	"tape":["Кассета МК-60","MK-60 cassette"],
 	"tape_body":["Плёнка оборвана. На этикетке почерком отца выведено «Горизонт, 1986».","The tape has snapped. Dad’s handwriting on the label reads “Horizon, 1986”."],
-	"credits_body":["НИГДЕ: НИЖЕ НУЛЯ     /     0.1.1\n\nПроект 86erttt-sketch · Разработка с Codex\nДвижок Godot 4.8 · Шрифт Oswald (SIL OFL)\nОригинальная геометрия, материалы и звук.","NOWHERE: BELOW ZERO     /     0.1.1\n\n86erttt-sketch · Developed with Codex\nGodot 4.8 · Oswald (SIL OFL)\nOriginal geometry, materials and sound."]
+	"credits_body":["НИГДЕ: НИЖЕ НУЛЯ     /     0.1.2\n\nПроект 86erttt-sketch · Разработка с Codex\nДвижок Godot 4.8 · Шрифт Oswald (SIL OFL)\nМодели Poly Haven (CC0) · Оригинальный звук.","NOWHERE: BELOW ZERO     /     0.1.2\n\n86erttt-sketch · Developed with Codex\nGodot 4.8 · Oswald (SIL OFL)\nPoly Haven models (CC0) · Original audio."]
 }
