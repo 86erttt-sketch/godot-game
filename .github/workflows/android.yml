@@ -48,7 +48,7 @@ jobs:
           if grep -E '^[[:space:]]*(SCRIPT ERROR|ERROR):' "$RUNNER_TEMP/export.log"; then exit 1; fi
           test -s dist/game-debug.apk
           "$ANDROID_HOME/build-tools/36.1.0/apksigner" verify --verbose dist/game-debug.apk
-          "$ANDROID_HOME/build-tools/36.1.0/aapt" dump badging dist/game-debug.apk > "$RUNNER_TEMP/badging.txt"
+          "$ANDROID_HOME/build-tools/36.1.0/aapt2" dump badging dist/game-debug.apk > "$RUNNER_TEMP/badging.txt"
           sed -n '1p' "$RUNNER_TEMP/badging.txt" > dist/package.txt
           printf '%s\n' "$GITHUB_SHA" > dist/commit.txt
           (cd dist && sha256sum game-debug.apk > SHA256SUMS)
