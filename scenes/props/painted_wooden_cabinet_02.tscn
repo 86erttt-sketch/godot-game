@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/painted_wooden_cabinet_02/painted_wooden_cabinet_02.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(0.91, 2.36, 0.57)
+
+[node name="painted_wooden_cabinet_02" type="Node3D"]
+script = ExtResource("1")
+asset_id = "painted_wooden_cabinet_02"
+detail = 1
+reach = 16
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.001, 0)
+scale = Vector3(0.93, 0.93, 0.93)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 1.18, 0.002)
+shape = SubResource("shape0")

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/alarm_clock_01/alarm_clock_01.gltf" id="2"]
+
+[node name="alarm_clock_01" type="Node3D"]
+script = ExtResource("1")
+asset_id = "alarm_clock_01"
+detail = 0.76
+reach = 8
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.0015, 0)
+scale = Vector3(1.18, 1.18, 1.18)

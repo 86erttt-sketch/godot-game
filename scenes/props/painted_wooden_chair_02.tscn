@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/painted_wooden_chair_02/painted_wooden_chair_02.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(0.45, 0.46, 0.445)
+
+[sub_resource type="BoxShape3D" id="shape1"]
+size = Vector3(0.445, 0.53, 0.067)
+
+[node name="painted_wooden_chair_02" type="Node3D"]
+script = ExtResource("1")
+asset_id = "painted_wooden_chair_02"
+detail = 1
+reach = 17
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(0.78, 0.78, 0.78)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.23, 0)
+shape = SubResource("shape0")
+
+[node name="Collision1" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.71, -0.21)
+shape = SubResource("shape1")

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/desk_lamp_arm_01/desk_lamp_arm_01.gltf" id="2"]
+
+[node name="desk_lamp_arm_01" type="Node3D"]
+script = ExtResource("1")
+asset_id = "desk_lamp_arm_01"
+detail = 0.48
+reach = 17
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
