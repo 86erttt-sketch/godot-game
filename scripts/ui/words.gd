@@ -39,5 +39,5 @@ const TEXT := {
 	"letter_body":["Лёша,\n\nесли ты здесь, значит, кассета дошла. Я оставил приёмник на нашей частоте. В три семнадцать он заговорил твоим голосом. Тебе было девять.\n\nНе отвечай. Даже если услышишь меня.\n\nПапа","Alyosha,\n\nIf you’re here, the tape got through. I left the radio on our frequency. At 03:17 it spoke in your voice. You were nine.\n\nDon’t answer. Even if you hear me.\n\nDad"],
 	"tape":["Кассета МК-60","MK-60 cassette"],
 	"tape_body":["Плёнка оборвана. На этикетке почерком отца выведено «Горизонт, 1986».","The tape has snapped. Dad’s handwriting on the label reads “Horizon, 1986”."],
-	"credits_body":["НИГДЕ: НИЖЕ НУЛЯ     /     0.1.2\n\nПроект 86erttt-sketch · Разработка с Codex\nДвижок Godot 4.8 · Шрифт Oswald (SIL OFL)\nМодели Poly Haven (CC0) · Оригинальный звук.","NOWHERE: BELOW ZERO     /     0.1.2\n\n86erttt-sketch · Developed with Codex\nGodot 4.8 · Oswald (SIL OFL)\nPoly Haven models (CC0) · Original audio."]
+	"credits_body":["НИГДЕ: НИЖЕ НУЛЯ     /     0.1.3\n\nПроект 86erttt-sketch · Разработка с Codex\nДвижок Godot 4.8 · Шрифт Oswald (SIL OFL)\nМодели Poly Haven (CC0) · Оригинальный звук.","NOWHERE: BELOW ZERO     /     0.1.3\n\n86erttt-sketch · Developed with Codex\nGodot 4.8 · Oswald (SIL OFL)\nPoly Haven models (CC0) · Original audio."]
 }
