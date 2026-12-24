@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/vintage_electric_kettle/vintage_electric_kettle.gltf" id="2"]
+
+[node name="vintage_electric_kettle" type="Node3D"]
+script = ExtResource("1")
+asset_id = "vintage_electric_kettle"
+detail = 0.55
+reach = 10
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(0.94, 0.94, 0.94)

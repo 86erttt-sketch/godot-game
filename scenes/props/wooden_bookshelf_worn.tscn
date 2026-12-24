@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(1.344, 2.05, 0.54)
+
+[node name="wooden_bookshelf_worn" type="Node3D"]
+script = ExtResource("1")
+asset_id = "wooden_bookshelf_worn"
+detail = 0.83
+reach = 21
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 1.025, 0)
+shape = SubResource("shape0")

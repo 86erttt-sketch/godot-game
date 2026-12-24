@@ -1,0 +1,919 @@
+{
+  "title": "NOWHERE: BELOW ZERO — 3D Model Pack v1.0",
+  "part": 2,
+  "parts": 2,
+  "provider": "Poly Haven",
+  "license_url": "https://polyhaven.com/license",
+  "asset_count": 12,
+  "godot_qa": "4.8.stable headless import and PackedScene instantiate with MeshInstance3D: passed; GPU and Android not tested",
+  "assets": [
+    {
+      "category": "03_interior",
+      "id": "alarm_clock_01",
+      "name": "Alarm Clock 01",
+      "resolution": "1k",
+      "usage_ru": "Механический будильник, винтажная деталь",
+      "authors": {
+        "Yann Kervran": "Rigging",
+        "James Ray Cock": "Modeling & Texturing"
+      },
+      "dimensions_mm": [
+        227.71471738815308,
+        168.41959953308105,
+        174.15538430213928
+      ],
+      "catalog_polycount": 13006,
+      "mesh_triangle_count": 8985,
+      "description": "Free 8K rigged model of a retro aqua twin-bell bedside alarm clock with worn metal, Roman numerals, and animatable parts.",
+      "source": "https://polyhaven.com/a/alarm_clock_01",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/alarm_clock_01/alarm_clock_01.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/alarm_clock_01/alarm_clock_01.gltf",
+          "size": 10056,
+          "md5": "8b21feb17dbc39d8dda7a9cf2b12deea",
+          "sha256": "ca16e83e334e28f8eaf2bf1fbf8ce043b7e4fe5d0e171d01a264b12f5f42a78c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/alarm_clock_01/alarm_clock_01_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/alarm_clock_01/alarm_clock_01.bin",
+          "size": 284408,
+          "md5": "276d0e4b0863c2d5ab976abaa5ea0451",
+          "sha256": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/alarm_clock_01/alarm_clock_01.bin"
+        },
+        {
+          "path": "models/03_interior/alarm_clock_01/textures/alarm_clock_01_arm_1k.jpg",
+          "size": 538163,
+          "md5": "cb2b21cf42ccda7f0c5e1f82d47b85bf",
+          "sha256": "99727eb8908dfea5aac2a2353af7ff60857e40c50b396d7efbe15df685fe4918",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/alarm_clock_01/textures/alarm_clock_01_diff_1k.jpg",
+          "size": 404998,
+          "md5": "27a85fe476bc1c0debe34b37ac824ad8",
+          "sha256": "deb82094c2c1aa8cda0a0ce7192b193a81c5376743344503764abbcd2db19ac1",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/alarm_clock_01/textures/alarm_clock_01_nor_gl_1k.jpg",
+          "size": 420026,
+          "md5": "7cd24fe02d79a68cce132650b6ede34b",
+          "sha256": "a0a7b35de5712e23d06832e49516ec0e1170aa159eb60ec9b2af0b0df2102fa4",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "ceramic_pot",
+      "name": "Ceramic Pot",
+      "resolution": "1k",
+      "usage_ru": "Керамическая ёмкость, бытовая деталь",
+      "authors": {
+        "Aron Łyczek": "All"
+      },
+      "dimensions_mm": [
+        656.2502980232239,
+        501.7523765563965,
+        371.66545377112925
+      ],
+      "catalog_polycount": 3592,
+      "mesh_triangle_count": 3592,
+      "description": "Free 4K model of a lidded ceramic pot with twin side handles, aged beige glaze, chipped rim, and rich patina, showing stains, scratches, and hand-thrown form.",
+      "source": "https://polyhaven.com/a/ceramic_pot",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/ceramic_pot/ceramic_pot.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/ceramic_pot/ceramic_pot.gltf",
+          "size": 2990,
+          "md5": "8777fd3f023e6f83371786b195ac665b",
+          "sha256": "7d8c28f171f701a422341c82322d439ea5041a6edd4443a85e3c8f88ce12ab0e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_pot/ceramic_pot_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/ceramic_pot/ceramic_pot.bin",
+          "size": 87952,
+          "md5": "dab3afea04454ad1fbb1108afe764489",
+          "sha256": "f47636aa57f9a258c0ae6874763b9fe5dc87943ea932367e9d5526cdf914ff04",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceramic_pot/ceramic_pot.bin"
+        },
+        {
+          "path": "models/03_interior/ceramic_pot/textures/ceramic_pot_arm_1k.jpg",
+          "size": 633246,
+          "md5": "e45cd9ad939172ae7b94fd455bc44c08",
+          "sha256": "b688549e4defe29de262ccba81278360cd2f42037a40b70f8f4693a96c14bc45",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/ceramic_pot/textures/ceramic_pot_diff_1k.jpg",
+          "size": 664480,
+          "md5": "85746a999ed333628143b3ad2c0b7f42",
+          "sha256": "583e49e8be2ba460700f2dcd6466ab347f5285ccc651dd9054b59ef6a78d812b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/ceramic_pot/textures/ceramic_pot_nor_gl_1k.jpg",
+          "size": 252874,
+          "md5": "a40c80e5e4f9fa107d2c2dc8983d2867",
+          "sha256": "2102b4345882c9648de7ee3b3e547bf7a2a3c9fd35db0ded322df60df16a5c57",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_pot/ceramic_pot_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "desk_lamp_arm_01",
+      "name": "Desk Lamp Arm 01",
+      "resolution": "1k",
+      "usage_ru": "Настольная лампа с шарнирами; уменьшить полигоны при нужде",
+      "authors": {
+        "Yann Kervran": "Rigging",
+        "Kuutti Siitonen": "Modeling & texturing"
+      },
+      "dimensions_mm": [
+        617.3093914985657,
+        408.02252292633057,
+        879.0190517902374
+      ],
+      "catalog_polycount": 25710,
+      "mesh_triangle_count": 24102,
+      "description": "Free 8K model of an industrial, rigged desk lamp arm - clamp-mounted, articulated with springs, vintage workshop style.",
+      "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/desk_lamp_arm_01/desk_lamp_arm_01.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/desk_lamp_arm_01/desk_lamp_arm_01.gltf",
+          "size": 4453,
+          "md5": "29b204485d30e66ee3f183ef45bf4bb3",
+          "sha256": "2ac8389afc1519449a9cfdf7efd9fa36780a2177bb47ab58f7a7dda7d247dc8c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/desk_lamp_arm_01/desk_lamp_arm_01.bin",
+          "size": 736804,
+          "md5": "29ffa5bb6bee35b066e46073124fee1a",
+          "sha256": "07f34e32abecbaa63d28b9d12d6a0eb82b775a0f50c92327655909d72ff8489b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/desk_lamp_arm_01/desk_lamp_arm_01.bin"
+        },
+        {
+          "path": "models/03_interior/desk_lamp_arm_01/textures/desk_lamp_arm_01_arm_1k.jpg",
+          "size": 780379,
+          "md5": "0b887af80f561216baa3da94d001d51a",
+          "sha256": "206404c79fb7dcf8e2c4558c13544342f87d2190526231a1750c3c9adc256fbc",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/desk_lamp_arm_01/textures/desk_lamp_arm_01_diff_1k.jpg",
+          "size": 702522,
+          "md5": "a5c1bf5465da39ca6ca9039dd4e3fd66",
+          "sha256": "159eb178aba3271bd555cbe07ca36431d8af9a006f0b8e9d8c67030cbdc9e4d3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/desk_lamp_arm_01/textures/desk_lamp_arm_01_nor_gl_1k.jpg",
+          "size": 651826,
+          "md5": "5aabbfe920ea6726d5299be7d6224551",
+          "sha256": "feefedc3835ecef3634e97a24977451671f8f57747a023f48cd14c84bc73513a",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "painted_wooden_cabinet_02",
+      "name": "Painted Wooden Cabinet 02",
+      "resolution": "1k",
+      "usage_ru": "Старый шкаф; проверить соответствие эпохе",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "dimensions_mm": [
+        996.9334602355957,
+        729.429692029953,
+        2568.572537857108
+      ],
+      "catalog_polycount": 966,
+      "mesh_triangle_count": 966,
+      "description": "Free 4K model of a painted wooden cabinet: rustic, vintage bookcase with worn blue paint, aged wood, shelves, drawer and lower cupboard.",
+      "source": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/painted_wooden_cabinet_02/painted_wooden_cabinet_02.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/painted_wooden_cabinet_02/painted_wooden_cabinet_02.gltf",
+          "size": 6085,
+          "md5": "ab85664b46355d3fc455c115a2290d3e",
+          "sha256": "a4b697adf7a24a081b8452f5a7d482765e2139cf2a6687a4cbb2a7b8bea24325",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_cabinet_02/painted_wooden_cabinet_02_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/painted_wooden_cabinet_02/painted_wooden_cabinet_02.bin",
+          "size": 39332,
+          "md5": "00b400f46d4a95cc51abfb1361b30184",
+          "sha256": "7acab853993b90cafc9c7550a7035397dfeb4bbda7f0dba8759d40a971c755ca",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_cabinet_02/painted_wooden_cabinet_02.bin"
+        },
+        {
+          "path": "models/03_interior/painted_wooden_cabinet_02/textures/painted_wooden_cabinet_02_arm_1k.jpg",
+          "size": 463616,
+          "md5": "e4e6a5138eb5b78e591cec0dc39f3e6d",
+          "sha256": "0cf309449d4b0c1ecb0a3adbc17837b6f77f36cb45c1f0ceb6013b07fac44214",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet_02/painted_wooden_cabinet_02_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/painted_wooden_cabinet_02/textures/painted_wooden_cabinet_02_diff_1k.jpg",
+          "size": 560790,
+          "md5": "2f41fe301044d30f852ca526334b77a4",
+          "sha256": "ddb2cace49bb05b8e03e6c205223a69f95e5eef84ec66e97e5d0e49d2a1af09e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet_02/painted_wooden_cabinet_02_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/painted_wooden_cabinet_02/textures/painted_wooden_cabinet_02_nor_gl_1k.jpg",
+          "size": 526407,
+          "md5": "0af50294d21a0686a4bdfd4ef82da5c1",
+          "sha256": "46e8df6be06eca30a05d0e90f12e8799e6e11c73ab7c910cc3541b0833ee0103",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet_02/painted_wooden_cabinet_02_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "painted_wooden_chair_02",
+      "name": "Painted Wooden Chair 02",
+      "resolution": "1k",
+      "usage_ru": "Окрашенный деревянный стул",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "dimensions_mm": [
+        639.3895149230957,
+        662.097692489624,
+        1263.7710904044432
+      ],
+      "catalog_polycount": 1246,
+      "mesh_triangle_count": 1246,
+      "description": "Free 4K model of a painted wooden dining chair with distressed vintage farmhouse charm, worn paint and realistic wood grain - ideal for antique interiors.",
+      "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/painted_wooden_chair_02/painted_wooden_chair_02.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/painted_wooden_chair_02/painted_wooden_chair_02.gltf",
+          "size": 2972,
+          "md5": "dde7a74f645ed9d71dbdee8d75984da9",
+          "sha256": "e69f4558d236e0fcc9d31a85ab75117e75d224d21e04836aa438821ccf1fd2c1",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_02/painted_wooden_chair_02_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/painted_wooden_chair_02/painted_wooden_chair_02.bin",
+          "size": 39028,
+          "md5": "4902f84dc60b9515a0cfde6a0b860a0e",
+          "sha256": "6125c4ac10e1b53803bf468eb21769fd43a3669564bfc8885a9346c8302e121f",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_chair_02/painted_wooden_chair_02.bin"
+        },
+        {
+          "path": "models/03_interior/painted_wooden_chair_02/textures/painted_wooden_chair_02_arm_1k.jpg",
+          "size": 718531,
+          "md5": "f3f2482f1674556ba1541cc478d5d30b",
+          "sha256": "7b0b2254ab2ea3dae685207b8b591bbb10cca47d0157ce8e515f03ff61ccb5d9",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/painted_wooden_chair_02/textures/painted_wooden_chair_02_diff_1k.jpg",
+          "size": 662120,
+          "md5": "79fd20a344e8f5ddfa9142e9dfb0fd8a",
+          "sha256": "bc944fc83f440198658199080d761b19c3e2f42daa793062aa283563683a732b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/painted_wooden_chair_02/textures/painted_wooden_chair_02_nor_gl_1k.jpg",
+          "size": 973745,
+          "md5": "0e5264fe0c722d667222fca3c5f54fb9",
+          "sha256": "2c2c2f92e4aebadf06c7c675a3c903c1a647dde6f875ac55aa4945d47e053d9a",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_02/painted_wooden_chair_02_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "sofa_02",
+      "name": "Sofa 02",
+      "resolution": "1k",
+      "usage_ru": "Винтажный кожаный диван; не специфически советский, использовать только после согласования",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "dimensions_mm": [
+        1807.1673512458801,
+        817.7513778209686,
+        709.4888985157013
+      ],
+      "catalog_polycount": 2728,
+      "mesh_triangle_count": 2728,
+      "description": "Free 4K model of a tufted leather sofa with carved wood frame - elegant vintage couch/prop with realistic leather and fabric cushions.",
+      "source": "https://polyhaven.com/a/sofa_02",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/sofa_02/sofa_02.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/sofa_02/sofa_02.gltf",
+          "size": 4183,
+          "md5": "ec2590dc8433a523d0fe9e507766c16f",
+          "sha256": "5df114209f9b956ccd4831eaeef469a81339ab371d0056eb6d5d29eee08eb431",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sofa_02/sofa_02_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/sofa_02/sofa_02.bin",
+          "size": 74864,
+          "md5": "024d6f57a7c2ee7915430cd6e1c2651e",
+          "sha256": "cb337e03211be0309afa1ded2b6cbb2d402c0f794aaf8828fba559d27a42d3f5",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/sofa_02/sofa_02.bin"
+        },
+        {
+          "path": "models/03_interior/sofa_02/textures/sofa_02_arm_1k.jpg",
+          "size": 121752,
+          "md5": "78799d978a1117ba83dbffed9af0fa33",
+          "sha256": "f2813f32cd9ec42a9080590d0953ac9e272d9baa0b22fdb5910bf325157393c6",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/sofa_02/textures/sofa_02_diff_1k.jpg",
+          "size": 86514,
+          "md5": "0452c7d8dd3ef414d5ed3055085028a1",
+          "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/sofa_02/textures/sofa_02_nor_gl_1k.jpg",
+          "size": 139858,
+          "md5": "968528a369bced172d34275dba5aebf1",
+          "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "vintage_electric_kettle",
+      "name": "Vintage Electric Kettle",
+      "resolution": "1k",
+      "usage_ru": "Винтажный чайник, опциональный бытовой декор",
+      "authors": {
+        "SV Garip": "All"
+      },
+      "dimensions_mm": [
+        320.89072465896606,
+        248.55303764343262,
+        304.7400116920471
+      ],
+      "catalog_polycount": 14838,
+      "mesh_triangle_count": 14838,
+      "description": "Free 4K vintage electric kettle with worn metal body, gooseneck spout, wood handle, and front thermometer gauge, detailed patina, dents, and brass fittings.",
+      "source": "https://polyhaven.com/a/vintage_electric_kettle",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/vintage_electric_kettle/vintage_electric_kettle.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/vintage_electric_kettle/vintage_electric_kettle.gltf",
+          "size": 4801,
+          "md5": "2b916b831d913ba1785a8b08ab2f0f61",
+          "sha256": "c03d2ef0e9f46eb06a1ccef6ff78d7baf83e76808e31d7016505e3ee0a416859",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_electric_kettle/vintage_electric_kettle_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/vintage_electric_kettle/textures/vintage_electric_kettle_arm_1k.jpg",
+          "size": 756927,
+          "md5": "3b2f4b53442fa5d3fac05da5c529aeb8",
+          "sha256": "ff683e24348d6319edf7bd5a14659a846d3008ae614bf966d4db23fc156b5e0c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/vintage_electric_kettle/textures/vintage_electric_kettle_diff_1k.jpg",
+          "size": 584337,
+          "md5": "758b520b36cd419442d06fa5ea2b4924",
+          "sha256": "eee3052a610f24055f7b25749cfaf64016a5621afcff931fe513ab62c0a829f3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/vintage_electric_kettle/textures/vintage_electric_kettle_nor_gl_1k.jpg",
+          "size": 624432,
+          "md5": "a8d86ddd33e47a4781105f66582e4b7c",
+          "sha256": "7723e22b77b73c6cc20d2593849d56cc64ee5c8e54bacf3bf8b2f4dd4f2ffaf0",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/vintage_electric_kettle/vintage_electric_kettle.bin",
+          "size": 416612,
+          "md5": "3e817b9bd20bad65c016e5464ee03bc3",
+          "sha256": "6be39ebc1893feaef3aa05bec6d2bf069af65fec0c1500422aaedf14357dab59",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_electric_kettle/vintage_electric_kettle.bin"
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "wooden_bookshelf_worn",
+      "name": "Wooden Bookshelf Worn",
+      "resolution": "1k",
+      "usage_ru": "Старая книжная полка",
+      "authors": {
+        "Ulan Cabanilla": "All"
+      },
+      "dimensions_mm": [
+        1373.95179271698,
+        581.3020169734955,
+        2063.442051410675
+      ],
+      "catalog_polycount": 10106,
+      "mesh_triangle_count": 10106,
+      "description": "Free 4K model of a worn wooden bookshelf with multiple shelves, distressed weathered grain, layered plywood edges, visible nail holes and rustic vintage finish.",
+      "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf",
+          "size": 2849,
+          "md5": "f8bb25dfb3c646e5c4f420d800276928",
+          "sha256": "a1c5b3f1e71ae0b5eb73047e8097bceaa5f17e5d2d0d7ae1b8053d5ec0878fc6",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_arm_1k.jpg",
+          "size": 713979,
+          "md5": "7252efe4bd18f6dfdc014a9f4ccdf065",
+          "sha256": "41b3aca38fb55cb300d971016a597c80425da3744a6d33d82fe78f9dbe609eaa",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg",
+          "size": 799126,
+          "md5": "8f92c92e6473010e7df9b11f32d1234a",
+          "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_nor_gl_1k.jpg",
+          "size": 993276,
+          "md5": "0e6f33c00eec432dd17178a4e5feb4f2",
+          "sha256": "90ffb1b3f7bb638d5a7e1a2b244a260d623e314a6010a6b8c23c57203e510ac9",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_bookshelf_worn/wooden_bookshelf_worn.bin",
+          "size": 267964,
+          "md5": "3842de1943f58cdafb3a25d384b2400f",
+          "sha256": "170758113b50132380ab46943f6eab18f2714460dead065aae37241a94abf0f9",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_bookshelf_worn/wooden_bookshelf_worn.bin"
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "wooden_cutting_board",
+      "name": "Wooden Cutting Board",
+      "resolution": "1k",
+      "usage_ru": "Старая разделочная доска, бытовая деталь",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "dimensions_mm": [
+        449.8896151781082,
+        246.6525286436081,
+        41.25304119224893
+      ],
+      "catalog_polycount": 3520,
+      "mesh_triangle_count": 3520,
+      "description": "Free 8K wooden cutting board model: thick, worn hardwood planks with scratched surface, juice groove, rounded edges and realistic weathered patina.",
+      "source": "https://polyhaven.com/a/wooden_cutting_board",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/wooden_cutting_board/wooden_cutting_board.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/wooden_cutting_board/wooden_cutting_board.gltf",
+          "size": 2852,
+          "md5": "557750a30841a91f5d9a8f734bd9ee20",
+          "sha256": "89fa89f6987c5087c0c7a8ac8ccbe451cfa8976ae46377d83a423e658cff9de4",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_cutting_board/wooden_cutting_board_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/wooden_cutting_board/textures/wooden_cutting_board_arm_1k.jpg",
+          "size": 401619,
+          "md5": "b391b4029d163e0bde43096d7b39013d",
+          "sha256": "f35dec51ff94e279a9d43a4ee64b75235cc3d6701107ae22a1eea797e3d236d3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_cutting_board/textures/wooden_cutting_board_diff_1k.jpg",
+          "size": 788732,
+          "md5": "11be431e04b3a108eb74d3dd0559a9a4",
+          "sha256": "79274fb86cc7f62363e4448b4597f06933d640a79c746ff6f823d2e4e27ad143",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_cutting_board/textures/wooden_cutting_board_nor_gl_1k.jpg",
+          "size": 677881,
+          "md5": "c57c50618d604c9a742847f4333f3058",
+          "sha256": "b123d7ca0d0be01a31686240c925e85a1d2499172586f119482924b06b0b0c93",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_cutting_board/wooden_cutting_board_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_cutting_board/wooden_cutting_board.bin",
+          "size": 94688,
+          "md5": "ce582ea49488bb7def153bdf37082016",
+          "sha256": "d7fa7549afcae99eb4739dfb13039f1e56f03327c2936cb021bfd05c3afad839",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_cutting_board/wooden_cutting_board.bin"
+        }
+      ]
+    },
+    {
+      "category": "03_interior",
+      "id": "wooden_table_02",
+      "name": "Wooden Table 02",
+      "resolution": "1k",
+      "usage_ru": "Простой деревянный стол",
+      "authors": {
+        "Serhii Khromov": "All"
+      },
+      "dimensions_mm": [
+        1134.41663980484,
+        706.0248255729675,
+        799.5428870490286
+      ],
+      "catalog_polycount": 196,
+      "mesh_triangle_count": 196,
+      "description": "Free 4K model. Simple wooden table with warm brown grain, worn edges, light scuffs and varnished sheen - rectangular top on four straight legs.",
+      "source": "https://polyhaven.com/a/wooden_table_02",
+      "license": "CC0-1.0",
+      "entry": "models/03_interior/wooden_table_02/wooden_table_02.gltf",
+      "files": [
+        {
+          "path": "models/03_interior/wooden_table_02/wooden_table_02.gltf",
+          "size": 2687,
+          "md5": "957c5d94784eed976cb4c6f0256a85e7",
+          "sha256": "bb38e301840cb629d72c43c83fdb7fb308518efe2d0bc01e1ed0e9a9e43ed9d3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_table_02/wooden_table_02_1k.gltf"
+        },
+        {
+          "path": "models/03_interior/wooden_table_02/textures/wooden_table_02_arm_1k.jpg",
+          "size": 174545,
+          "md5": "8ee06c71a226e7f53b2ba53da79a55be",
+          "sha256": "b970a81e4b03f3b8a341c9eb639f112fff1782d681c846255ebc9073cd803ced",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_table_02/textures/wooden_table_02_diff_1k.jpg",
+          "size": 178379,
+          "md5": "07075a87918208594260c86c727e4396",
+          "sha256": "2334ac3e23d69222322515d9bad066b4e90d7d81989fe231b8fb12f39179ad9e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_table_02/textures/wooden_table_02_nor_gl_1k.jpg",
+          "size": 122129,
+          "md5": "63ac7819b624149e77ae9459472ded6d",
+          "sha256": "9470e08e5dab4ab6a7cafab2a488a50fb54fa8f38890e9032c39dcbf7f5846d2",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/03_interior/wooden_table_02/wooden_table_02.bin",
+          "size": 7576,
+          "md5": "a17c24e5366a0f7ad5522b88a4a9ea85",
+          "sha256": "52ed7cc67b3aa403375cf9bd18050e8cc21bcced6532a0183c1a733f0965df6d",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin"
+        }
+      ]
+    },
+    {
+      "category": "04_story",
+      "id": "cassette_player",
+      "name": "Cassette Player",
+      "resolution": "2k",
+      "usage_ru": "Кассетный плеер с кассетой; дополнительная деталь, не менять сюжетный радиоприёмник и надпись Горизонт",
+      "authors": {
+        "Oday Abuzaeed": "All"
+      },
+      "dimensions_mm": [
+        129.46044653654099,
+        48.87990656585117,
+        236.81782186031342
+      ],
+      "catalog_polycount": 4830,
+      "mesh_triangle_count": 4830,
+      "description": "Free 4K model of a vintage cassette player, with brushed metal case, front speaker grille, tactile transport buttons, built-in mic and labeled tape.",
+      "source": "https://polyhaven.com/a/cassette_player",
+      "license": "CC0-1.0",
+      "entry": "models/04_story/cassette_player/cassette_player.gltf",
+      "files": [
+        {
+          "path": "models/04_story/cassette_player/cassette_player.gltf",
+          "size": 7549,
+          "md5": "71f76175a10afb210b4c84d4b02107bf",
+          "sha256": "cdcf14188143c2b8f95447dcf020b32f5f1821218e3e7d4038e344ca6a9d71f9",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cassette_player/cassette_player_2k.gltf"
+        },
+        {
+          "path": "models/04_story/cassette_player/cassette_player.bin",
+          "size": 147476,
+          "md5": "5b2fa2037108b755477666b6c1f1b4d6",
+          "sha256": "5ebf8d2361d54fa9640b50c28f38a516135a39e0030e513a8cd3fd3096b335f8",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cassette_player/cassette_player.bin"
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_body_arm_2k.jpg",
+          "size": 594696,
+          "md5": "b0404905fa8168694e0aec89979854a0",
+          "sha256": "fdb8bfff859c022f0f7ececb0a676a2101c0dfdda459d70ffce199a6288cb826",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_arm_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_body_diff_2k.jpg",
+          "size": 371331,
+          "md5": "620e99df3a2e5497f415230af39b6ffb",
+          "sha256": "fcbc01c9e943cf213b07716dfa4d02ac8a1f5184ed47a6ec8a55930305f70767",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_diff_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_body_nor_gl_2k.jpg",
+          "size": 399091,
+          "md5": "df7cadeb39a24b0a4cb66e21579d5cd7",
+          "sha256": "f0800b44ba1db32d4ee38cbfd860d6f9568780ca8ee7f82c6c2ee0d546739705",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_nor_gl_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_tape_arm_2k.jpg",
+          "size": 308284,
+          "md5": "1d992133f4c096382fa0adb2370ce355",
+          "sha256": "af86af4ccc3bed8586d2cfbc0f2ec9dda6c248bb10e2d9db59e56ca060c9c97d",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_arm_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_tape_nor_gl_2k.jpg",
+          "size": 331736,
+          "md5": "ad784197ddd66e6391a6d803fd8bc8db",
+          "sha256": "0fa2b242b65d994cdd94c11692843f2902d35139540f01b5e622c972b8975b11",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_nor_gl_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/cassette_player/textures/cassette_player_tape_orangeblue_diff_2k.jpg",
+          "size": 436178,
+          "md5": "5a9d6bf19f228585d648ddc40b11062d",
+          "sha256": "f2b84e0a056662975e0c5abb0ef081a0f9a3391da91f6c2ad1d62b62e50d8388",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_orangeblue_diff_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    },
+    {
+      "category": "04_story",
+      "id": "vintage_radio_transceiver",
+      "name": "Vintage Radio Transceiver",
+      "resolution": "1k",
+      "usage_ru": "Винтажная военная радиостанция; опциональный объект, не подменять основной радио без согласования",
+      "authors": {
+        "Mateusz Sadek": "All"
+      },
+      "dimensions_mm": [
+        618.1803643703461,
+        417.8741127252579,
+        434.39279100857675
+      ],
+      "catalog_polycount": 42350,
+      "mesh_triangle_count": 42350,
+      "description": "Free 4K model of a vintage military radio transceiver with weathered olive-drab case, frequency dial, cables, whip antenna, desk mic and Morse key.",
+      "source": "https://polyhaven.com/a/vintage_radio_transceiver",
+      "license": "CC0-1.0",
+      "entry": "models/04_story/vintage_radio_transceiver/vintage_radio_transceiver.gltf",
+      "files": [
+        {
+          "path": "models/04_story/vintage_radio_transceiver/vintage_radio_transceiver.gltf",
+          "size": 25848,
+          "md5": "abe85407660ef17f41faab948c7833ac",
+          "sha256": "556b668305968576b00d9f809070cb6b193b62d30c39e46b8c05cc34911757c3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_radio_transceiver/vintage_radio_transceiver_1k.gltf"
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_arm_1k.jpg",
+          "size": 932225,
+          "md5": "1951d58a87ae545213f642a0f4b30148",
+          "sha256": "c3aa2b5f4bfe0fbc7409556b400b2159edb14d6b77cd14e501c6b875144db362",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_diff_1k.jpg",
+          "size": 739039,
+          "md5": "858f7c7cf0c1ab38457b4dc70abbd82b",
+          "sha256": "54b544c6fd2e478ae75e1e5ac0361d95c423b6be393819e6df8965e119d53c3a",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_accessories_nor_gl_1k.jpg",
+          "size": 591038,
+          "md5": "f61ff0918376a7f7a0b40ab3ccbc20ef",
+          "sha256": "0d64ee0718c78f49ad5ef9a13c4eddb92afa9a9dd0f52da1c5bd5778e1367d6b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_accessories_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_arm_1k.jpg",
+          "size": 943816,
+          "md5": "0bd1286f0c4cebbea0f3498e4453f72e",
+          "sha256": "86e404440f9ccea0d6d554810bb5d98d4d7c6052271a97c82180238f1d0b6450",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_diff_1k.jpg",
+          "size": 754292,
+          "md5": "368967f76872933710e77959659bda95",
+          "sha256": "a730d1fa041bdead966ed04d501638de839ebde0163a64becac2132d9268bfe6",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/textures/vintage_radio_transceiver_nor_gl_1k.jpg",
+          "size": 575198,
+          "md5": "854e6576a2f1e61ca311071baa89a435",
+          "sha256": "2f8136500d3a82cdab92efb12f6871656b4f6f920aa85f639156ba22c97b2ce4",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_radio_transceiver/vintage_radio_transceiver_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/04_story/vintage_radio_transceiver/vintage_radio_transceiver.bin",
+          "size": 1740024,
+          "md5": "81b1c00a7fe0254f6d507bb80111368f",
+          "sha256": "392976de8f78517141a42c8a4685463c8db508d3ce4ac04e7235d6a5374c0de1",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_radio_transceiver/vintage_radio_transceiver.bin"
+        }
+      ]
+    }
+  ]
+}

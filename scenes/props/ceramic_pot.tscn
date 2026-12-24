@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/ceramic_pot/ceramic_pot.gltf" id="2"]
+
+[node name="ceramic_pot" type="Node3D"]
+script = ExtResource("1")
+asset_id = "ceramic_pot"
+detail = 0.55
+reach = 9
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.0005, 0)
+scale = Vector3(0.5, 0.5, 0.5)

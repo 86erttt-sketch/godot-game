@@ -26,7 +26,7 @@ func _init(kit: DistrictKit, landing: Node3D, furniture: Node3D) -> void:
 		k.box("green",s*1.775,1.47,-6.36,2.05,1.28,0.06)
 		k.box("wallpaper",s*2.7,2.34,-9.85,0.2,3,6.7,true)
 	k.box("concrete",0,3.13,-3.31,5.4,0.14,6.38,true)
-	k.box("plaster",0,3.25,-6.5,5.6,0.5,0.28,true)
+	k.box("plaster",0,3.30,-6.5,1.50,0.60,0.24,true)
 	k.box("wood",0,0.72,-9.85,5.6,0.24,6.8,true)
 	k.box("plaster",0,3.71,-9.85,5.6,0.23,6.8,true)
 	k.box("wallpaper",0,2.18,-13.1,5.6,3.1,0.2,true)
@@ -61,6 +61,10 @@ func _init(kit: DistrictKit, landing: Node3D, furniture: Node3D) -> void:
 	k.rod("iron",Vector3(1.94,2.54,-6.24),Vector3(1.94,3.05,-6.24),0.053)
 	k.lamp(Vector3(0,2.86,-4.5),4.6,2.1)
 	k.label3("41",Vector3(1.13,2.51,-6.34),0.25)
+	# One folded service notice tucked under the existing fuse panel.
+	k.box("note",1.79,2.18,-6.163,0.185,0.215,0.004)
+	for i in 5:
+		k.box("iron",1.79,2.24-i*0.026,-6.16,0.13-0.012*(i%3),0.007,0.001)
 	k.zone(furniture)
 	furnish()
 
@@ -102,41 +106,52 @@ func furnish() -> void:
 	k.box("frame",0,1.605,-12.76,2.43,0.084,0.43,true)
 	k.rod("wood",Vector3(-1.85,3.42,-12.58),Vector3(1.85,3.42,-12.58),0.047)
 	k.lamp(Vector3(0,2.34,-12.44),4,0.95,Color("79aaff"))
+	# Timber joints stop under the skirting. No additional floor collisions.
+	for i in 21:
+		var x := -2.49+i*0.248
+		k.box("dark",x,0.841,-9.82,0.004,0.001,6.32)
+		for j in 2:
+			k.box("dark",x+0.124,0.841,-7.64-2.65*j-fmod(i*0.97,1.92),0.242,0.001,0.004)
+	for x in [-1,1]:
+		k.box("wood",x*1.675,0.915,-6.64,1.84,0.15,0.045)
+		k.rod("frame",Vector3(x*.92,1.43,-12.81),Vector3(x*1.21,1.43,-12.81),.044)
+		k.rod("frame",Vector3(x*1.21,1.43,-12.81),Vector3(x*1.21,.85,-12.81),.044)
+		k.build("iron",Vector3(x*1.05,1.47,-12.81),Vector3(.09,.065,.09),false,Basis.IDENTITY,"pipe")
 	k.box("rug",-0.44,0.844,-9.88,3.32,0.008,4.52)
 	for x in [-2,1.12]:
 		k.box("wood",x,0.85,-9.88,0.047,0.006,4.42)
+	for z in [-12.08,-7.68]:
+		k.box("velvet",-0.44,.85,z,3.24,.003,.054)
+		for i in 33:
+			k.box("cloth",-2+i*.097,.851,z,.055,.004,.032)
 	k.contact(Vector3(-2,0.858,-10.13),1.88,3.44)
 	k.build("cloth",Vector3(-2.01,1.06,-10.13),Vector3(1.12,0.42,2.52),true,Basis.IDENTITY,"bevel")
 	for z in [-9.03,-11.23]:
 		k.build("cloth",Vector3(-1.94,1.37,z),Vector3(1.07,0.56,0.33),true,Basis.IDENTITY,"cushion")
 	for i in 3:
 		var z := -9.48-i*0.65
-		k.build("cloth",Vector3(-1.86,1.342,z),Vector3(0.94,0.24,0.66),false,Basis.IDENTITY,"cushion")
+		k.build("cloth",Vector3(-1.86,1.342+0.009*sin(2.1*i),z),Vector3(0.94,0.24,0.66),false,Basis.IDENTITY,"cushion")
 		k.build("cloth",Vector3(-2.37,1.59,z),Vector3(0.32,0.86,0.68),true,Basis(Vector3.FORWARD,-0.13),"cushion")
 		k.rod("velvet",Vector3(-1.39,1.35,z-0.26),Vector3(-1.39,1.35,z+0.26),0.012)
+		k.rod("velvet",Vector3(-2.14,1.94,z-.28),Vector3(-2.14,1.94,z+.28),.013)
 	k.build("velvet",Vector3(-2.02,1.65,-9.52),Vector3(0.24,0.51,0.49),false,Basis(Vector3.FORWARD,-0.44),"cushion")
-	k.contact(Vector3(0.85,0.86,-10.94),3.1,1.95)
-	k.box("wood",2.3,1.81,-8.32,0.57,1.94,1.93,true)
-	for i in 19:
-		k.box(["red","iron","green","wood"][i%4],2.16,1.93,-7.51-i*0.09,0.38,0.29+0.045*(i%3),0.079)
-	for y in [1.71,2.14,2.7]:
-		k.box("wood",2.16,y,-8.32,0.48,0.09,1.96)
-	k.build("wood",Vector3(0.85,1.6,-10.94),Vector3(2.16,0.09,0.99),true,Basis.IDENTITY,"bevel")
-	k.box("veneer",0.85,1.497,-10.54,2.03,0.134,0.056)
-	k.contact(Vector3(0.42,1.646,-11),1.45,0.84)
-	for x in [-0.12,1.82]:
-		for z in [-10.54,-11.34]:
-			k.box("wood",x,1.21,z,0.09,0.74,0.09,true)
+	shelving()
+	k.prop(preload("res://scenes/props/painted_wooden_chair_02.tscn"),Vector3(1.89,.84,-9.86),-2.55)
+	k.contact(Vector3(1.89,.848,-9.86),.88,.91)
+	k.prop(preload("res://scenes/props/wooden_table_02.tscn"),Vector3(.85,.846,-10.94))
+	k.contact(Vector3(.85,.856,-10.94),3.08,1.79)
+	k.contact(Vector3(.42,1.647,-11),1.45,.84)
 	var lamp := k.item("switch","lamp",Vector3(1.03,2.17,-6.65))
 	k.build("frame",Vector3.ZERO,Vector3(0.16,0.23,0.08),false,Basis.IDENTITY,"box",lamp)
 	k.collider(lamp,Transform3D.IDENTITY,Vector3(0.32,0.4,0.15))
 	k.box("dark",1.03,2.17,-6.7,0.08,0.14,0.04)
-	k.rod("iron",Vector3(1.67,1.66,-11),Vector3(1.67,2.37,-11),0.047)
-	k.build("iron",Vector3(1.67,1.68,-11),Vector3(0.34,0.07,0.34),false,Basis.IDENTITY,"pipe")
-	k.build("velvet",Vector3(1.67,2.39,-11),Vector3(0.54,0.29,0.54),false,Basis.IDENTITY,"shade")
-	k.build("chrome",Vector3(1.67,2.25,-11),Vector3(0.545,0.023,0.545),false,Basis.IDENTITY,"pipe")
-	lamp.effect = k.lamp(Vector3(1.46,2.21,-10.49),5.25,1.52)
-	k.build("bulb",Vector3(0.21,0.03,-0.51),Vector3(0.31,0.09,0.31),false,Basis.IDENTITY,"pipe",lamp.effect)
+	# A thin wooden lip accepts the 18 mm vise. The thick top stops at x=1.93.
+	k.box("wood",1.964,1.636,-11.06,.068,.018,.17)
+	k.box("iron",1.936,1.606,-11.06,.012,.042,.12)
+	var desk := k.prop(preload("res://scenes/props/desk_lamp_arm_01.tscn"),Vector3(1.98,1.646,-11.06),PI/2) as InteriorProp
+	var light := k.lamp(Vector3(1.738,2.276,-11.055),4.8,1.38,Color("ffc283"))
+	lamp.effect = light
+	desk.bind_switch(light)
 	lamp.restore(true)
 	var radio := k.item("receiver","radio",Vector3(0.42,1.906,-11.01))
 	k.build("veneer",Vector3.ZERO,Vector3(0.92,0.52,0.38),true,Basis.IDENTITY,"bevel",radio)
@@ -157,13 +172,18 @@ func furnish() -> void:
 	radio.effect = k.build("bulb",Vector3(0.25,0.09,0.25),Vector3(0.009,0.116,0.01),false,Basis.IDENTITY,"box",radio)
 	radio.effect.hide()
 	var note := k.item("letter","note",Vector3(1.14,1.652,-10.71))
-	k.build("note",Vector3.ZERO,Vector3(0.294,0.009,0.416),false,Basis.IDENTITY,"box",note)
+	var sheet := k.build("note",Vector3.ZERO,Vector3(0.294,0.009,0.416),false,Basis.IDENTITY,"box",note) as MeshInstance3D
+	var paper := k.material("note")
+	paper.albedo_color = Color("c7bca1")
+	paper.metallic_specular = .15
+	paper.roughness = .94
+	sheet.material_override = paper
 	k.collider(note,Transform3D.IDENTITY,Vector3(0.41,0.085,0.49))
 	var heading := k.label3("23.11.04",Vector3(1.205,1.659,-10.872),0.023)
 	heading.rotation.x = -PI/2
 	for i in 9:
 		for j in 4:
-			k.box("iron",1.045+j*0.059,1.658,-10.81+i*0.028,0.05-0.008*((i+j)%3),0.002,0.003)
+			k.box("dark",1.045+j*0.059,1.658,-10.81+i*0.028,0.05-0.008*((i+j)%3),0.002,0.003)
 	var tape := k.item("tape","inspect",Vector3(0.16,1.67,-10.62))
 	k.build("dark",Vector3.ZERO,Vector3(0.21,0.04,0.13),true,Basis.IDENTITY,"box",tape)
 	k.box("frame",0.16,1.693,-10.62,0.18,0.008,0.081)
@@ -187,3 +207,32 @@ func furnish() -> void:
 		var h := 1.82 if i==1 else 1.89
 		k.build("iron",Vector3(x,h,-12.687),Vector3(0.06,0.07,0.01),false,Basis.IDENTITY,"round")
 		k.build("iron",Vector3(x,h-0.092,-12.687),Vector3(0.088,0.127,0.01),false,Basis.IDENTITY,"round")
+
+func shelving() -> void:
+	# Shelf top heights measured from the imported boards, in metres.
+	k.prop(preload("res://scenes/props/wooden_bookshelf_worn.tscn"),Vector3(2.277,.84,-8.32),-PI/2)
+	k.contact(Vector3(2.27,.849,-8.32),1.04,1.98)
+	k.prop(preload("res://scenes/props/alarm_clock_01.tscn"),Vector3(2.105,2.117,-8.21),-PI/2-.09)
+	for row in 5:
+		var top: float = [.392,.672,.961,1.277,1.664][row]+.84
+		var z := -8.9+0.035*(row%2)
+		var count: int = [8,13,6,5,10][row]
+		for i in count:
+			var w := .045+.036*absf(sin(i*3.76+row))
+			var h := .168+.011*row+.046*absf(cos(i*1.25+row))
+			var front := 2.08+.035*sin(i+row*2.43)
+			var tone: String = ["red","iron","green","wood","veneer","velvet"][(i*7+row*5)%6]
+			k.box(tone,front+.118,top+h/2,z+w/2,.236,h,w-.003)
+			k.box("cloth",front-.002,top+h*.74,z+w/2,.004,.023,w*.69)
+			z += w
+	for i in 3:
+		k.box("green" if i==1 else "veneer",2.2,1.828+i*.054,-7.963,.255,.053,.34)
+	# The cupboard faces into the room, clear of the door's swept arc.
+	k.prop(preload("res://scenes/props/painted_wooden_cabinet_02.tscn"),Vector3(-1.82,.84,-6.98),PI)
+	k.contact(Vector3(-1.82,.851,-7),1.48,1.02)
+	var counter := .841+.93*1.166055
+	k.prop(preload("res://scenes/props/wooden_cutting_board.tscn"),Vector3(-1.97,counter,-7.067),.08)
+	k.prop(preload("res://scenes/props/vintage_electric_kettle.tscn"),Vector3(-1.97,counter+.0332,-7.064),PI-.21)
+	k.prop(preload("res://scenes/props/ceramic_pot.tscn"),Vector3(-1.581,counter,-6.971),PI+.08)
+	for i in 4:
+		k.box("wood" if i%2 else "red",-1.62,2.334+.047*i,-6.848,.313,.046,.209)

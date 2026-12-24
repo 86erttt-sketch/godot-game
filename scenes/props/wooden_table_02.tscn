@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/wooden_table_02/wooden_table_02.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(2.155, 0.067, 0.986)
+
+[sub_resource type="BoxShape3D" id="shape1"]
+size = Vector3(0.077, 0.738, 0.078)
+
+[sub_resource type="BoxShape3D" id="shape2"]
+size = Vector3(0.077, 0.738, 0.078)
+
+[sub_resource type="BoxShape3D" id="shape3"]
+size = Vector3(0.077, 0.738, 0.078)
+
+[sub_resource type="BoxShape3D" id="shape4"]
+size = Vector3(0.077, 0.738, 0.078)
+
+[node name="wooden_table_02" type="Node3D"]
+script = ExtResource("1")
+asset_id = "wooden_table_02"
+detail = 1
+reach = 24
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.766, 0)
+shape = SubResource("shape0")
+
+[node name="Collision1" type="CollisionShape3D" parent="Body"]
+position = Vector3(-0.99, 0.369, -0.398)
+shape = SubResource("shape1")
+
+[node name="Collision2" type="CollisionShape3D" parent="Body"]
+position = Vector3(-0.99, 0.369, 0.398)
+shape = SubResource("shape2")
+
+[node name="Collision3" type="CollisionShape3D" parent="Body"]
+position = Vector3(0.99, 0.369, -0.398)
+shape = SubResource("shape3")
+
+[node name="Collision4" type="CollisionShape3D" parent="Body"]
+position = Vector3(0.99, 0.369, 0.398)
+shape = SubResource("shape4")

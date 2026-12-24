@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/interior_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/wooden_cutting_board/wooden_cutting_board.gltf" id="2"]
+
+[node name="wooden_cutting_board" type="Node3D"]
+script = ExtResource("1")
+asset_id = "wooden_cutting_board"
+detail = 0.5
+reach = 9
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0, 0)
+scale = Vector3(0.8, 0.8, 0.8)
