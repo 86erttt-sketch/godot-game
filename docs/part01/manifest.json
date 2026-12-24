@@ -1,0 +1,729 @@
+{
+  "title": "NOWHERE: BELOW ZERO — 3D Model Pack v1.0",
+  "part": 1,
+  "parts": 2,
+  "provider": "Poly Haven",
+  "license_url": "https://polyhaven.com/license",
+  "asset_count": 9,
+  "godot_qa": "4.8.stable headless import and PackedScene instantiate with MeshInstance3D: passed; GPU and Android not tested",
+  "assets": [
+    {
+      "category": "01_exterior",
+      "id": "covered_car",
+      "name": "Covered Car",
+      "resolution": "1k",
+      "usage_ru": "Машина под тканевым чехлом; добавить снег на чехол; не выдавать за ВАЗ",
+      "authors": {
+        "MP": "All"
+      },
+      "dimensions_mm": [
+        1788.962960243225,
+        4380.25426864624,
+        1411.1130833625793
+      ],
+      "catalog_polycount": 12592,
+      "mesh_triangle_count": 12592,
+      "description": "Free 8K model of a car under a worn, dusty fabric cover with natural folds and visible wheels- aged garage/industrial character.",
+      "source": "https://polyhaven.com/a/covered_car",
+      "license": "CC0-1.0",
+      "entry": "models/01_exterior/covered_car/covered_car.gltf",
+      "files": [
+        {
+          "path": "models/01_exterior/covered_car/covered_car.gltf",
+          "size": 9687,
+          "md5": "c38cd2ddf3fe2abe7ed8df2fd6020b84",
+          "sha256": "80b210b08673833a8085812b9ee71286213b2af92654886e5a1a368977265aa7",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf"
+        },
+        {
+          "path": "models/01_exterior/covered_car/covered_car.bin",
+          "size": 394464,
+          "md5": "38f16c2c092dff1191ac5383acaf2ca0",
+          "sha256": "dcbd7bf82d415e30d02c3e7056013b44729de7b712868b5ab9bf29f2b3b8bc57",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/covered_car/covered_car.bin"
+        },
+        {
+          "path": "models/01_exterior/covered_car/textures/covered_car_arm_1k.jpg",
+          "size": 745781,
+          "md5": "62f9a8c8719ce46ee5464462ec6ed6fc",
+          "sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/covered_car/textures/covered_car_diff_1k.jpg",
+          "size": 558004,
+          "md5": "61c107225ca1cbd523d6d6e9c1775f22",
+          "sha256": "c4616a5c7c1327e4bc127b600e59d9dcb2123f8926f1570a1ca4a068d97f4d34",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/covered_car/textures/covered_car_nor_gl_1k.jpg",
+          "size": 641340,
+          "md5": "afc43e8dd74213483a454cdb00f0f541",
+          "sha256": "6769694abe28c53e5c35ad1cefdd462b56416e7d89a6bcf5a9d9f6c922b46d05",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "01_exterior",
+      "id": "dry_branches_medium_01",
+      "name": "Dry Branches Medium 01",
+      "resolution": "1k",
+      "usage_ru": "Сухие ветки и древесный декор для зимнего двора; не заменяют полноценные деревья",
+      "authors": {
+        "Rico Cilliers": "All"
+      },
+      "dimensions_mm": [
+        1059.486210346222,
+        1299.152910709381,
+        340.9853130578995
+      ],
+      "catalog_polycount": 16803,
+      "mesh_triangle_count": 16803,
+      "description": "Free 8K photoscanned set of medium dry branches - gnarled, cracked bark, weathered texture, natural twists, knots and subtle moss.",
+      "source": "https://polyhaven.com/a/dry_branches_medium_01",
+      "license": "CC0-1.0",
+      "entry": "models/01_exterior/dry_branches_medium_01/dry_branches_medium_01.gltf",
+      "files": [
+        {
+          "path": "models/01_exterior/dry_branches_medium_01/dry_branches_medium_01.gltf",
+          "size": 5844,
+          "md5": "bd6d60dff97c59a80d770f94f23b566b",
+          "sha256": "23f328ded9be1e151ccd7994b303c70221551544c4857a71474c1c01a14b8a22",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dry_branches_medium_01/dry_branches_medium_01_1k.gltf"
+        },
+        {
+          "path": "models/01_exterior/dry_branches_medium_01/dry_branches_medium_01.bin",
+          "size": 465172,
+          "md5": "10de852c8bf38e3f3ca5fb1d6c8de9d0",
+          "sha256": "969da1e8cbb2d8201e7fa0fc0dac5b19ef354b32c3d8c62dd9faa7cb3833d8ca",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dry_branches_medium_01/dry_branches_medium_01.bin"
+        },
+        {
+          "path": "models/01_exterior/dry_branches_medium_01/textures/dry_branches_medium_01_arm_1k.jpg",
+          "size": 831180,
+          "md5": "a0c5fface8ffdf81a806fcd5cf05788f",
+          "sha256": "6d1ba6f4763d2815301a15bf62eaf68c345cecafb107e2681d12f26fbc657f5a",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/dry_branches_medium_01/textures/dry_branches_medium_01_diff_1k.jpg",
+          "size": 778799,
+          "md5": "2b01d9d1613c88496250f64828566f7c",
+          "sha256": "1fbaf810a9ca29d2faf0a179834e8dce10cf4854bafe13f63af111030b3ec660",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/dry_branches_medium_01/textures/dry_branches_medium_01_nor_gl_1k.jpg",
+          "size": 1170647,
+          "md5": "d374fbbd8c4829310104cce0de7cd826",
+          "sha256": "62f5205bfec599000bb7a430e003bbada939bc8d7976a7d3ab7709fd5893413c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dry_branches_medium_01/dry_branches_medium_01_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "01_exterior",
+      "id": "industrial_wall_lamp",
+      "name": "Industrial Wall Lamp",
+      "resolution": "1k",
+      "usage_ru": "Старинный металлический светильник подъезда",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "dimensions_mm": [
+        273.4608203172684,
+        140.37844325849136,
+        429.90660667419434
+      ],
+      "catalog_polycount": 4446,
+      "mesh_triangle_count": 4446,
+      "description": "Free 4K model, rusted metal industrial wall lamp with protective cage, frosted ribbed glass, bolted mounts and a weathered bunker/factory look.",
+      "source": "https://polyhaven.com/a/industrial_wall_lamp",
+      "license": "CC0-1.0",
+      "entry": "models/01_exterior/industrial_wall_lamp/industrial_wall_lamp.gltf",
+      "files": [
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/industrial_wall_lamp.gltf",
+          "size": 5800,
+          "md5": "3e6245e63698d5b7aef862280ec77d74",
+          "sha256": "5a2c0d8bdb52fe168727f4200818ac0c2adbded32f0b9dc09cfe224249f9e266",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_wall_lamp/industrial_wall_lamp_1k.gltf"
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/industrial_wall_lamp.bin",
+          "size": 141492,
+          "md5": "86407c4250e46ad39c5a86e1dc1034f9",
+          "sha256": "d0a6a08b5e2e83ff8d6eb61bb5daa74654b4ff8d9c634348c87f83dbda4837a2",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/industrial_wall_lamp/industrial_wall_lamp.bin"
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_arm_1k.jpg",
+          "size": 753080,
+          "md5": "10de18cfac3070f42bc4fcd79d3993f4",
+          "sha256": "70adef2921bfcf985f951f9f85fca8dbfb63dc84535613c3872684fea65ab025",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_diff_1k.jpg",
+          "size": 669629,
+          "md5": "fec1b0755dccb02b19b6a386169460cc",
+          "sha256": "e0f824b7e639fceb7ca5b7b7f67a8168bc53db184b818770126167d16d424b2e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_emissive_1k.jpg",
+          "size": 62349,
+          "md5": "32a123a424debe690c0bde4dc0ddeab0",
+          "sha256": "cf80eeeb6fec87499fb8444f554eae62e471ad79f8906d6fd693d7fde53b012f",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_emissive_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_glass_arm_1k.jpg",
+          "size": 570850,
+          "md5": "8e7922054b07fcf58beb8009f88db049",
+          "sha256": "a3ba7f76ff395ada04a804b94f4f2f506bc994336189916d2a414173e2360069",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_glass_diff_1k.jpg",
+          "size": 316099,
+          "md5": "3b92d16c0f316b2648e2c4dbd0ed4776",
+          "sha256": "215457a5d41ae5d999e94f4ea0f424ff769940e71e1449ce712f35687e33af67",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_glass_nor_gl_1k.jpg",
+          "size": 585913,
+          "md5": "05d60c2d147a240b347023e01df7129f",
+          "sha256": "73ce4f34d90aee29db9a5e301934c0642bf89136353d7e400f63db1c2f99f345",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_glass_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/industrial_wall_lamp/textures/industrial_wall_lamp_nor_gl_1k.jpg",
+          "size": 673018,
+          "md5": "e1b1f9f223e26c4631418a338f1fe08f",
+          "sha256": "427bafa2f14d9f81a5949507d5d6915bfb4b70a8e5e5076a3a18c7de49b3d78b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_wall_lamp/industrial_wall_lamp_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "01_exterior",
+      "id": "metal_trash_can",
+      "name": "Metal Trash Can",
+      "resolution": "1k",
+      "usage_ru": "Металлическая урна или бак; проверить размер",
+      "authors": {
+        "GurJas Studios": "All"
+      },
+      "dimensions_mm": [
+        1846.9352722167969,
+        556.2898814678192,
+        906.1697272554738
+      ],
+      "catalog_polycount": 13960,
+      "mesh_triangle_count": 13960,
+      "description": "Free 8K model of a weathered metal trash can with removable lid, ribbed cylindrical body, dents, heavy rust, grime and realistic industrial wear.",
+      "source": "https://polyhaven.com/a/metal_trash_can",
+      "license": "CC0-1.0",
+      "entry": "models/01_exterior/metal_trash_can/metal_trash_can.gltf",
+      "files": [
+        {
+          "path": "models/01_exterior/metal_trash_can/metal_trash_can.gltf",
+          "size": 15481,
+          "md5": "c322802832a61ad7b17711dfbbc52e6b",
+          "sha256": "ccdc55ecfe43db2174c9257891e92551882a874564bb9a7908cafc5268b46c0c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_trash_can/metal_trash_can_1k.gltf"
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/metal_trash_can.bin",
+          "size": 378288,
+          "md5": "fbde1679a66ea644223b97ebc8336a77",
+          "sha256": "a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_trash_can/metal_trash_can.bin"
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_arm_1k.jpg",
+          "size": 731776,
+          "md5": "af676572c13fae2bb584538f03175efc",
+          "sha256": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_diff_1k.jpg",
+          "size": 551939,
+          "md5": "55d375d8d51b268b6ed8a4308155959c",
+          "sha256": "920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_nor_gl_1k.jpg",
+          "size": 842945,
+          "md5": "fa6db04e021f6335ae2d9ad501120cae",
+          "sha256": "b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_rust_arm_1k.jpg",
+          "size": 620549,
+          "md5": "ed9f635917cde411f235d4585c90b310",
+          "sha256": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_rust_diff_1k.jpg",
+          "size": 768161,
+          "md5": "8b90447d250cb790ca537748a2b16691",
+          "sha256": "51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/metal_trash_can/textures/metal_trash_can_rust_nor_gl_1k.jpg",
+          "size": 1085844,
+          "md5": "25187818d1236815d4a34fd743cadc29",
+          "sha256": "a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "01_exterior",
+      "id": "painted_wooden_bench",
+      "name": "Painted Wooden Bench",
+      "resolution": "1k",
+      "usage_ru": "Старая окрашенная лавка; при необходимости приглушить цвет",
+      "authors": {
+        "Kirill Sannikov": "All"
+      },
+      "dimensions_mm": [
+        1164.9435758590698,
+        496.5430945158005,
+        889.2914750613272
+      ],
+      "catalog_polycount": 630,
+      "mesh_triangle_count": 630,
+      "description": "Free 4K painted wooden bench model with worn, antique red finish, rustic farmhouse charm, compact seating and lower shelf - great aged prop for interiors.",
+      "source": "https://polyhaven.com/a/painted_wooden_bench",
+      "license": "CC0-1.0",
+      "entry": "models/01_exterior/painted_wooden_bench/painted_wooden_bench.gltf",
+      "files": [
+        {
+          "path": "models/01_exterior/painted_wooden_bench/painted_wooden_bench.gltf",
+          "size": 2835,
+          "md5": "784a49250144aa5299a93c1f3b6968d7",
+          "sha256": "2289ab82f3fe3045bf18f7b9541743d2c65b9f071cb34bbe424d2bc998f3e507",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf"
+        },
+        {
+          "path": "models/01_exterior/painted_wooden_bench/painted_wooden_bench.bin",
+          "size": 25444,
+          "md5": "ed331b50f955852f007313c1a75c2e2d",
+          "sha256": "5799bcb20924105cccd6424de8cdb8e67eb57fddc19c395befeac634a7b2e013",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_bench/painted_wooden_bench.bin"
+        },
+        {
+          "path": "models/01_exterior/painted_wooden_bench/textures/painted_wooden_bench_arm_1k.jpg",
+          "size": 586040,
+          "md5": "754ecc7f47b1e5d032e45e22334954f1",
+          "sha256": "878785565eeff706b8f1e4db7e3d794a544e9cf0e56cee424d9a271ab4ead47e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/painted_wooden_bench/textures/painted_wooden_bench_diff_1k.jpg",
+          "size": 545216,
+          "md5": "60c7d0f34f52b1003345d318e35f468d",
+          "sha256": "9bc533313091ee71eaca5fa6334b71d27935d9d75311f64df6a53c28a67c435c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/01_exterior/painted_wooden_bench/textures/painted_wooden_bench_nor_gl_1k.jpg",
+          "size": 830104,
+          "md5": "08b74bebcff262c14beae35a4f7b3405",
+          "sha256": "a0f53740d77fc61aac01de0b7e1ae6109445d1756839f739ae31fdf10c9911f2",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "02_entrance",
+      "id": "cardboard_box_01",
+      "name": "Cardboard Box 01",
+      "resolution": "1k",
+      "usage_ru": "Старая картонная коробка",
+      "authors": {
+        "Rahul Chaudhary": "All"
+      },
+      "dimensions_mm": [
+        387.02359795570374,
+        515.8704221248627,
+        341.7995423078537
+      ],
+      "catalog_polycount": 16952,
+      "mesh_triangle_count": 16952,
+      "description": "Free 4K model of a worn, creased cardboard box with torn flaps, taped seams and a weathered strap - aged, dented paper texture and realistic damage.",
+      "source": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "entry": "models/02_entrance/cardboard_box_01/cardboard_box_01.gltf",
+      "files": [
+        {
+          "path": "models/02_entrance/cardboard_box_01/cardboard_box_01.gltf",
+          "size": 2903,
+          "md5": "84572b118cc3640acdd9e978869bb3ee",
+          "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf"
+        },
+        {
+          "path": "models/02_entrance/cardboard_box_01/cardboard_box_01.bin",
+          "size": 381936,
+          "md5": "64bea3a77434981017b8a06da4ccb0df",
+          "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin"
+        },
+        {
+          "path": "models/02_entrance/cardboard_box_01/textures/cardboard_box_01_arm_1k.jpg",
+          "size": 398433,
+          "md5": "39ea452f95d71ec1362e47dff453c706",
+          "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/cardboard_box_01/textures/cardboard_box_01_diff_1k.jpg",
+          "size": 567741,
+          "md5": "a306e586325d1759ba3225d2b6ad5121",
+          "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/cardboard_box_01/textures/cardboard_box_01_nor_gl_1k.jpg",
+          "size": 817424,
+          "md5": "24768abd73f71cfdd7f5be92b18634a7",
+          "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "02_entrance",
+      "id": "metal_stool_02",
+      "name": "Metal Stool 02",
+      "resolution": "1k",
+      "usage_ru": "Табурет с металлическими ножками",
+      "authors": {
+        "Ulan Cabanilla": "All"
+      },
+      "dimensions_mm": [
+        448.09985160827637,
+        473.0903208255768,
+        458.12273025512695
+      ],
+      "catalog_polycount": 6532,
+      "mesh_triangle_count": 6532,
+      "description": "Free 4k model. Small industrial stool with a worn round wooden seat, rusted tubular metal legs, circular foot ring and rubber caps.",
+      "source": "https://polyhaven.com/a/metal_stool_02",
+      "license": "CC0-1.0",
+      "entry": "models/02_entrance/metal_stool_02/metal_stool_02.gltf",
+      "files": [
+        {
+          "path": "models/02_entrance/metal_stool_02/metal_stool_02.gltf",
+          "size": 2897,
+          "md5": "52bc62d1b46276ef64133151d2388385",
+          "sha256": "de8d603993443294b8a0aed48ea631ac38f2b15872491ea929551f72be726fcb",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_stool_02/metal_stool_02_1k.gltf"
+        },
+        {
+          "path": "models/02_entrance/metal_stool_02/metal_stool_02.bin",
+          "size": 182872,
+          "md5": "e2e2cc4b51e8311ac936430e5f51afc2",
+          "sha256": "17127317d391eb90ce3446739463b1067cc490210db821769b7a46bd1ff02e1c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_stool_02/metal_stool_02.bin"
+        },
+        {
+          "path": "models/02_entrance/metal_stool_02/textures/metal_stool_02_arm_1k.jpg",
+          "size": 854331,
+          "md5": "dc4ddb00b46b843a8236f7488d5117e0",
+          "sha256": "dff17b725379af449dae2af9f5224d8b3e863d2dbd645f13d5f4c8b2c9aa1999",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_02/metal_stool_02_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/metal_stool_02/textures/metal_stool_02_diff_1k.jpg",
+          "size": 776056,
+          "md5": "b470e8320de149ba7e6561c173efbeae",
+          "sha256": "6dd23ca9932da71c37eb537e7d996e1cc7fc8752c566cec0f7e18690c06f07af",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_02/metal_stool_02_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/metal_stool_02/textures/metal_stool_02_nor_gl_1k.jpg",
+          "size": 724830,
+          "md5": "7871114c94f3b795bc08346e3a57c9f6",
+          "sha256": "65d0a8be725f094222ca5badf388042d76f24e374398fc0cfb579bc03a29a8c6",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_stool_02/metal_stool_02_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "category": "02_entrance",
+      "id": "wooden_broom",
+      "name": "Wooden Broom",
+      "resolution": "1k",
+      "usage_ru": "Метла у входа; не мешает проходу",
+      "authors": {
+        "Balen": "All"
+      },
+      "dimensions_mm": [
+        490.23744463920593,
+        112.51410469412804,
+        1453.56784760952
+      ],
+      "catalog_polycount": 14258,
+      "mesh_triangle_count": 14258,
+      "description": "Free 4K model of a weathered wooden broom with stiff straw bristles, rusted metal supports, cracked wood grain, and authentic wear.",
+      "source": "https://polyhaven.com/a/wooden_broom",
+      "license": "CC0-1.0",
+      "entry": "models/02_entrance/wooden_broom/wooden_broom.gltf",
+      "files": [
+        {
+          "path": "models/02_entrance/wooden_broom/wooden_broom.gltf",
+          "size": 7588,
+          "md5": "11da4c522ca1a479ec65b17866f2e7be",
+          "sha256": "0849b601ff9b967b8d891edcee64fd39cf1e192161d989720ca6a93caf242d70",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_broom/wooden_broom_1k.gltf"
+        },
+        {
+          "path": "models/02_entrance/wooden_broom/textures/wooden_broom_arm_1k.jpg",
+          "size": 885939,
+          "md5": "5877e946e33ec34b2d344bbda0946ac6",
+          "sha256": "43692c6109afa9a3a694a4295c69051e21edcbe30d8750ba434cc1674bb9db0c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_arm_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/wooden_broom/textures/wooden_broom_bristles_diff_1k.jpg",
+          "size": 388640,
+          "md5": "463e5bd2311720359f4e5cd19720601c",
+          "sha256": "deebfae62affe0007c73bc57b5afcd216d920ec69c2f67d8399a5aab6a9088a8",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_bristles_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/wooden_broom/textures/wooden_broom_diff_1k.jpg",
+          "size": 759771,
+          "md5": "ff42e9a9b701b859e232d19474e62618",
+          "sha256": "525f5ba0cb4669b4e0c9d1ea0ca45471bcc28d3e061e0e1e5ab72a3c0c8edb81",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_diff_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/wooden_broom/textures/wooden_broom_nor_gl_1k.jpg",
+          "size": 873442,
+          "md5": "20fee130def21a2365679b78bb4e2cbb",
+          "sha256": "6ecda3297647a6b8b36b6a2d96240fa6c3ba973e4c795d307a5e8829e661b1be",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_nor_gl_1k.jpg",
+          "image_size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "path": "models/02_entrance/wooden_broom/wooden_broom.bin",
+          "size": 508940,
+          "md5": "88cabae1cd73ba54ae7ef0155ed3d3ef",
+          "sha256": "35007174a2e19607154914d21f21116aaac67adf152f3f1c4e91163f43d4443e",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_broom/wooden_broom.bin"
+        }
+      ]
+    },
+    {
+      "category": "04_story",
+      "id": "signal_flashlight",
+      "name": "Signal Flashlight",
+      "resolution": "2k",
+      "usage_ru": "Ручной сигнальный фонарь; модель для viewmodel, рука и анимация отдельно; убрать чужие логотипы",
+      "authors": {
+        "Jiří Ptáček": "All"
+      },
+      "dimensions_mm": [
+        70.99152728915215,
+        44.537635520100594,
+        149.9275267124176
+      ],
+      "catalog_polycount": 9730,
+      "mesh_triangle_count": 9730,
+      "description": "Free 4K model of a vintage 3 colour signal flashlight with worn green metal body, embossed DAYMON, three slider toggles, big dulled reflector, and cracked leather loop.",
+      "source": "https://polyhaven.com/a/signal_flashlight",
+      "license": "CC0-1.0",
+      "entry": "models/04_story/signal_flashlight/signal_flashlight.gltf",
+      "files": [
+        {
+          "path": "models/04_story/signal_flashlight/signal_flashlight.gltf",
+          "size": 17980,
+          "md5": "fe461d336aa2736f5bb5c837eb24c438",
+          "sha256": "2cf19ba2586b823b288626774e35af508636605f6b1e988b0d8a04ec3eec3e03",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/signal_flashlight/signal_flashlight_2k.gltf"
+        },
+        {
+          "path": "models/04_story/signal_flashlight/signal_flashlight.bin",
+          "size": 255500,
+          "md5": "8229e86c24b25e55076022b3906222ab",
+          "sha256": "cff3da15d7f0e33457a481e8f0bf76b87a130c4b59c24c0744f8352cca3b86d3",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/signal_flashlight/signal_flashlight.bin"
+        },
+        {
+          "path": "models/04_story/signal_flashlight/textures/signal_flashlight_arm_2k.jpg",
+          "size": 3107551,
+          "md5": "1b5d33f623095f98319ba8d478842996",
+          "sha256": "1024ba603bba9d062afa65650c135051820ef640a09a97c7942b4dd455f25e62",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/signal_flashlight/signal_flashlight_arm_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/signal_flashlight/textures/signal_flashlight_diff_2k.jpg",
+          "size": 2080703,
+          "md5": "94a7001e43e57af30ff33499a8466a93",
+          "sha256": "2d64620cc0e1f215894738daae59a4f2fa617a1cc4090c28298387bec384279c",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/signal_flashlight/signal_flashlight_diff_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "path": "models/04_story/signal_flashlight/textures/signal_flashlight_nor_gl_2k.jpg",
+          "size": 1891538,
+          "md5": "371a6384d5b38ddaea602f195275e280",
+          "sha256": "625df065a91a18d3cbd51b065081802526585b8caf7fe9d786bed82a47eb53a8",
+          "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/signal_flashlight/signal_flashlight_nor_gl_2k.jpg",
+          "image_size": [
+            2048,
+            2048
+          ]
+        }
+      ]
+    }
+  ]
+}

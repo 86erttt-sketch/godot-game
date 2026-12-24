@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/winter_prop.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/covered_car/covered_car.gltf" id="2"]
+
+[sub_resource type="BoxShape3D" id="shape0"]
+size = Vector3(1.71, 1, 4.23)
+
+[sub_resource type="BoxShape3D" id="shape1"]
+size = Vector3(1.48, 0.41, 2.46)
+
+[node name="covered_car" type="Node3D"]
+script = ExtResource("1")
+asset_id = "covered_car"
+reach = 59.0
+detail = 0.82
+
+[node name="Visual" parent="." instance=ExtResource("2")]
+position = Vector3(-0.04, -0.013, -0.024)
+
+[node name="Body" type="StaticBody3D" parent="."]
+collision_mask = 0
+
+[node name="Collision0" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.53, 0)
+shape = SubResource("shape0")
+
+[node name="Collision1" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 1.17, 0)
+shape = SubResource("shape1")

@@ -190,17 +190,11 @@ func label3(text: String,pos: Vector3,scale: float, color := Color("291e18")) ->
 	return sign
 
 func contact(pos: Vector3, width: float, depth: float) -> void:
-	var shadow := Sprite3D.new()
-	var ramp := GradientTexture2D.new()
-	ramp.fill = GradientTexture2D.FILL_RADIAL
-	ramp.fill_from = Vector2(0.5,0.5)
-	ramp.fill_to = Vector2(1,0.5)
-	ramp.gradient = Gradient.new()
-	ramp.gradient.colors = PackedColorArray([Color(0.018,0.012,0.01,0.76),Color(0.018,0.012,0.01,0)])
-	shadow.texture = ramp
-	shadow.pixel_size = 1.0/ramp.width
-	shadow.rotation.x = -PI/2
-	shadow.scale = Vector3(width,depth,1)
+	var shadow := MeshInstance3D.new()
+	var plane := PlaneMesh.new()
+	plane.size = Vector2(width,depth)
+	plane.material = preload("res://assets/materials/ground_contact.tres")
+	shadow.mesh = plane
 	shadow.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	shadow.position = frame * pos
 	root.add_child(shadow)
@@ -217,7 +211,7 @@ func lamp(pos: Vector3, reach: float, energy: float, color := Color("ffbf7e")) -
 	light.distance_fade_begin = 27.0
 	return light
 
-func halo(pos: Vector3, radius: float) -> void:
+func halo(pos: Vector3, radius: float) -> Sprite3D:
 	var glow := Sprite3D.new()
 	var gradient := GradientTexture2D.new()
 	gradient.fill = GradientTexture2D.FILL_RADIAL
@@ -232,6 +226,7 @@ func halo(pos: Vector3, radius: float) -> void:
 	glow.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	glow.position = pos
 	root.add_child(glow)
+	return glow
 
 func item(id: String, type: String, pos: Vector3) -> Fixture:
 	var f := Fixture.new()
@@ -264,3 +259,10 @@ func batch(mesh: Mesh, transforms: Array) -> MultiMeshInstance3D:
 		node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	root.add_child(node)
 	return node
+
+func prop(scene: PackedScene, pos: Vector3, yaw := 0.0) -> Node3D:
+	var obj := scene.instantiate() as Node3D
+	obj.position = pos
+	obj.rotation.y = yaw
+	root.add_child(obj)
+	return obj

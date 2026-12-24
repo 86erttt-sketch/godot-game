@@ -6,7 +6,18 @@ var k: DistrictKit
 func _init(kit: DistrictKit, landing: Node3D, furniture: Node3D) -> void:
 	k = kit
 	door("entry",0,0,"enamel")
+	# Keep the wall board in the exterior batch, even when the landing is hidden.
+	k.box("wood",1.43,1.56,0.089,0.72,0.9,0.08)
+	for i in 3:
+		k.build("note",Vector3(1.26+i*0.16,1.5+sin(i*4)*0.16,0.14+i*0.008),Vector3(0.245,0.32,0.006),false,Basis(Vector3.FORWARD,i*0.12-0.1))
+	k.label3("ОБЪЯВЛЕНИЯ",Vector3(1.43,1.93,0.14),0.072,Color("d8cbb2"))
 	k.zone(landing)
+	k.prop(preload("res://scenes/props/cardboard_box_01.tscn"),Vector3(2.18,0.005,-1.62),0.26)
+	k.prop(preload("res://scenes/props/metal_stool_02.tscn"),Vector3(1.96,0.005,-0.87),-0.4)
+	var broom := k.prop(preload("res://scenes/props/wooden_broom.tscn"),Vector3(1.38,0.016,-0.58),-2.27)
+	broom.rotate_x(0.172)
+	k.contact(Vector3(1.96,0.009,-0.87),0.93,0.81)
+	k.contact(Vector3(2.18,0.009,-1.62),0.84,0.95)
 	door("flat",0.84,-6.5,"veneer")
 	for s in [-1,1]:
 		k.box("plaster",s*2.7,1.9,-3.3,0.2,3.8,6.6,true)
@@ -48,10 +59,6 @@ func _init(kit: DistrictKit, landing: Node3D, furniture: Node3D) -> void:
 	for i in 5:
 		k.box("dark",1.94,2.45+i*0.033,-6.16,0.4,0.014,0.01)
 	k.rod("iron",Vector3(1.94,2.54,-6.24),Vector3(1.94,3.05,-6.24),0.053)
-	k.box("wood",1.43,1.56,0.089,0.72,0.9,0.08)
-	for i in 3:
-		k.build("note",Vector3(1.26+i*0.16,1.5+sin(i*4)*0.16,0.14+i*0.008),Vector3(0.245,0.32,0.006),false,Basis(Vector3.FORWARD,i*0.12-0.1))
-	k.label3("ОБЪЯВЛЕНИЯ",Vector3(1.43,1.93,0.14),0.072,Color("d8cbb2"))
 	k.lamp(Vector3(0,2.86,-4.5),4.6,2.1)
 	k.label3("41",Vector3(1.13,2.51,-6.34),0.25)
 	k.zone(furniture)

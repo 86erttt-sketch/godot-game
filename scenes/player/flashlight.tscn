@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/flashlight_view.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/third_party/polyhaven/signal_flashlight/signal_flashlight.gltf" id="2"]
+[ext_resource type="Script" path="res://scripts/player/mitten.gd" id="3"]
+
+[sub_resource type="SphereShape3D" id="Clearance"]
+radius = 0.118
+
+[node name="FlashlightView" type="Node3D"]
+script = ExtResource("1")
+physics_interpolation_mode = 2
+
+[node name="Grip" type="Node3D" parent="."]
+visible = false
+
+[node name="Instrument" parent="Grip" instance=ExtResource("2")]
+
+[node name="Glove" type="MeshInstance3D" parent="Grip"]
+script = ExtResource("3")
+layers = 2
+cast_shadow = 0
+
+[node name="Lens" type="Marker3D" parent="Grip"]
+position = Vector3(0, 0.0248, 0.018)
+
+[node name="Clearance" type="ShapeCast3D" parent="."]
+shape = SubResource("Clearance")
+target_position = Vector3(0.19, -0.13, -0.405)
+max_results = 1
+collision_mask = 1
+enabled = false

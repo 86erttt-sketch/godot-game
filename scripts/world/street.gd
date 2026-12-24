@@ -20,7 +20,12 @@ func _init(kit: DistrictKit) -> void:
 		for i in 52:
 			var p := Vector3(side*k.rng.randf_range(6,16),0,i*0.76)
 			var r := k.rng.randf_range(0.52,1.8)
-			k.build("snow",p,Vector3(r*2.7,0.13+r*0.09,r*2.22),false,Basis.IDENTITY,"round")
+			# Keep a thin bed of snow under the fallen limbs at the kerb.
+			var drift_height := 0.13+r*0.09
+			var distance := absf(p.z-(14.7 if side<0 else 22.4))
+			if absf(p.x)-r*1.35 < 5.9 and distance < 0.88+r*1.11:
+				drift_height = 0.09
+			k.build("snow",p,Vector3(r*2.7,drift_height,r*2.22),false,Basis.IDENTITY,"round")
 			if i%2 == 0:
 				for j in 5:
 					var v := Vector3(rand_range(),k.rng.randf_range(0.32,0.91),rand_range())
@@ -45,23 +50,61 @@ func _init(kit: DistrictKit) -> void:
 	k.box("iron",-3.45,1.15,25,0.08,2.3,0.08,true)
 	k.build("red",Vector3(-3.45,2.25,25),Vector3(0.68,0.065,0.68),false,Basis(Vector3.RIGHT,PI/2),"pipe")
 	k.box("note",-3.45,2.25,25.04,0.53,0.14,0.02)
-	k.build("green",Vector3(-6.47,0.38,4),Vector3(0.49,0.76,0.49),true,Basis.IDENTITY,"pipe")
-	k.build("dark",Vector3(-6.47,0.77,4),Vector3(0.43,0.02,0.43),false,Basis.IDENTITY,"pipe")
+	k.prop(preload("res://scenes/props/metal_trash_can.tscn"),Vector3(-6.47,0,4),-0.18)
+	k.contact(Vector3(-6.47,0.006,4),0.98,0.96)
 	for i in 14:
 		var a := i*1.42
 		var b := a+1.42
 		k.rod("dark",Vector3(a-10,7.2-1.4*sin(i*PI/14),8),Vector3(b-10,7.2-1.4*sin((i+1)*PI/14),8),0.024)
-	bench(Vector3(-5,0,4))
+	var bench_pos := Vector3(-4.6,0.034,0.9)
+	k.prop(preload("res://scenes/props/painted_wooden_bench.tscn"),bench_pos,-0.13)
+	k.contact(bench_pos+Vector3.UP*0.006,1.85,1.02)
 	bench(Vector3(8,0,12))
 	swing()
-	car(Vector3(2.45,0,17))
+	k.prop(preload("res://scenes/props/covered_car.tscn"),Vector3(2.32,0,17),-0.045)
+	k.contact(Vector3(2.32,0.018,17),3.25,6.65)
 	car(Vector3(-2.45,0,34))
+	const STICKS := preload("res://scenes/props/dry_branches_medium_01.tscn")
+	k.prop(STICKS,Vector3(-5.07,0.042,14.7),0.38)
+	k.prop(STICKS,Vector3(5.15,0.042,22.4),-1.08).scale = Vector3.ONE*0.81
+	snowbanks()
 
-	# Shallow windblown banks break the straight edge of the road.
-	for j in 96:
-		var side := 1 if j%2==0 else -1
-		var point := Vector3((3.5+rand_range()*0.43)*side,-0.05,0.41*j)
-		k.build("snow",point,Vector3(0.57+rand_range(),0.18+absf(rand_range())*0.28,1.3+rand_range()),false,Basis.IDENTITY,"round")
+# One continuous surface per roadside, with shared vertices and continuous normals.
+# World-space positions avoid nearly flat, intersecting sphere instances under the beam.
+func snowbanks() -> void:
+	var surface := SurfaceTool.new()
+	surface.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var mat := k.material("snow")
+	mat.normal_scale = 0.21
+	mat.roughness = 0.94
+	mat.metallic_specular = 0.21
+	surface.set_material(mat)
+	const WIDTH := 11
+	const LENGTH := 151
+	for edge in 2:
+		var side := 2*edge-1
+		for row in LENGTH:
+			var z := 0.35 + row*0.26
+			var x := side*(3.52+0.07*sin(2.1*z)+0.04*sin(4*z))
+			var width := 0.68+0.09*cos(1.91*z+side)
+			var height := 0.21+0.055*sin(1.59*z+side)+0.032*cos(3.2*z)
+			height *= smoothstep(0.35,1.7,z)*(1.0-smoothstep(38,39.35,z))
+			for j in WIDTH:
+				var t := j*0.2-1.0
+				var y := height*pow(1.0-t*t,2.0)*(1.0+0.07*cos(j*1.3+z*2.7))-0.015
+				var v := Vector3(x+t*width,y,z)
+				surface.set_uv(Vector2(v.x,v.z)*0.45)
+				surface.add_vertex(v)
+				if j and row:
+					var i := (edge*LENGTH+row)*WIDTH+j
+					for idx in [i-WIDTH-1,i-WIDTH,i-1,i-1,i-WIDTH,i]:
+						surface.add_index(idx)
+	surface.generate_normals()
+	surface.generate_tangents()
+	var banks := MeshInstance3D.new()
+	banks.name = "PloughedSnow"
+	banks.mesh = surface.commit()
+	k.root.add_child(banks)
 
 func rand_range() -> float:
 	return k.rng.randf_range(-0.49,0.49)
@@ -78,9 +121,11 @@ func facade(main: bool) -> void:
 		k.label3("17",Vector3(-1.32,1.72,0.03),0.68,Color("641e14"))
 		k.box("concrete",0,2.56,0.78,3.7,0.2,1.65,true)
 		k.box("snow",0,2.73,0.78,3.8,0.15,1.7)
-		k.box("bulb",0,2.36,0.38,0.34,0.11,0.2)
-		k.halo(Vector3(0,2.3,0.49),0.52)
-		k.lamp(Vector3(0,2.19,0.65),4.8,2.35)
+		var bracket := Vector3(-0.99,2.18,0.004)
+		var fixture := k.prop(preload("res://scenes/props/industrial_wall_lamp.tscn"),bracket)
+		var light := k.lamp(bracket+Vector3(0,-0.09,0.46),4.2,1.78)
+		var halo := k.halo(bracket+Vector3(0,0,0.155),0.36)
+		fixture.bind_light(light,halo)
 		k.box("brick",0,9.3,-3.18,36,12.2,6.36,true)
 	else:
 		k.box(finish,0,7.7,-3.0,41,15.4,6,true)
@@ -124,6 +169,15 @@ func facade(main: bool) -> void:
 func tree(p: Vector3,h: float) -> void:
 	k.collider(k.solids,Transform3D(Basis.IDENTITY,p+Vector3.UP*h/2),Vector3(0.28,h,0.28))
 	branch(p,Vector3.UP*h*0.48,0.24,4)
+	# Root flare and the uneven lower scaffold of dormant deciduous trees.
+	for i in 5:
+		var radial := Vector3(cos(2.4*i+p.z),0,sin(2.4*i+p.z))
+		k.rod("bark",p+radial*0.32,p+Vector3.UP*(0.3+i*.06),0.105)
+		var fork := p+Vector3.UP*h*(0.26+0.039*i)
+		var end := fork+radial*h*0.19+Vector3.UP*h*0.13
+		k.rod("bark",fork,end,0.072)
+		k.rod("bark",end,end+radial*0.52+Vector3.UP*0.82,0.035)
+		k.rod("bark",end,end+radial.rotated(Vector3.UP,0.73)*0.73+Vector3.UP*0.31,0.023)
 
 func branch(p: Vector3,v: Vector3,r: float,n: int) -> void:
 	k.rod("bark",p,p+v,r)

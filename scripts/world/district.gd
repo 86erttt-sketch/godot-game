@@ -15,6 +15,7 @@ var tape_seen := false
 var transmission: AudioStreamPlayer3D
 var lights: Array[Node]
 var preview := true
+var last_prompt := ""
 var exterior := Node3D.new()
 var landing := Node3D.new()
 var furniture := Node3D.new()
@@ -60,7 +61,10 @@ func start() -> void:
 	player.reset_physics_interpolation()
 
 func focus(obj: Fixture) -> void:
-	prompt_changed.emit(obj.prompt() if obj else "")
+	var key := obj.prompt() if obj else ""
+	if last_prompt != key:
+		last_prompt = key
+		prompt_changed.emit(key)
 
 func did_use(f: Fixture) -> void:
 	if f.id == "letter":
@@ -77,6 +81,8 @@ func did_use(f: Fixture) -> void:
 func _physics_process(_dt: float) -> void:
 	if preview:
 		return
+	if player.target is Fixture and player.target.kind=="door":
+		focus(player.target)
 	var p := player.position
 	update_visibility(p.z)
 	weather.follow(p)
