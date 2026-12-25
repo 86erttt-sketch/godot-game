@@ -11,3 +11,6 @@ dist/
 .env.*
 __pycache__/
 *.pyc
+
+# Local Godot AI add-on, fetched only for development sessions.
+/addons/godot_ai/
