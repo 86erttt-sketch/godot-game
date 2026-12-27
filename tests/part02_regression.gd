@@ -165,7 +165,7 @@ func saves() -> void:
 	var slot: Storage = game.slot
 	check(slot.save(game.world),"save current")
 	var raw := slot.load_slot()
-	check(raw.get("version")=="0.1.3" and raw.get("format")==1,"schema")
+	check(raw.get("version")==Session.VERSION and raw.get("format")==1,"schema")
 	var start := counts()
 	var memory := OS.get_static_memory_usage()
 	var resources := Performance.get_monitor(Performance.OBJECT_RESOURCE_COUNT)

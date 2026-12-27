@@ -52,6 +52,14 @@ jobs:
           sed -n '1p' "$RUNNER_TEMP/badging.txt" > dist/package.txt
           printf '%s\n' "$GITHUB_SHA" > dist/commit.txt
           (cd dist && sha256sum game-debug.apk > SHA256SUMS)
+      - name: Verify the build revision, Android metadata and packaged assets
+        run: |
+          set -euo pipefail
+          test "$(cat dist/commit.txt)" = "$(git rev-parse HEAD)"
+          grep -Fq "name='com.nowhere.belowzero' versionCode='5' versionName='0.1.4'" dist/package.txt
+          grep -Fxq "native-code: 'arm64-v8a'" "$RUNNER_TEMP/badging.txt"
+          (cd dist && sha256sum -c SHA256SUMS)
+          python3 tools/check_part3.py dist/game-debug.apk
       - uses: actions/upload-artifact@v4
         with:
           name: gudk-debug-apk
