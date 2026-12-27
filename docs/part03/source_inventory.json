@@ -1,0 +1,3653 @@
+{
+  "project": "NOWHERE: BELOW ZERO",
+  "version": "0.1.4",
+  "date": "2026-12-24",
+  "approved": 40,
+  "downloaded": 28,
+  "unavailable": 12,
+  "assets": [
+    {
+      "number": 2,
+      "id": "snow_03",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "02_snow_03/snow_03_diff_2k.jpg",
+          "bytes": 2013889,
+          "sha256": "5ea976f2bcfaebff4b725e4ca1fc02d4ffd9f5c2f972cb7ff10473991bf390f7",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_03/snow_03_diff_2k.jpg",
+          "source_md5": "ca00d0c9f972fb13531964ac1a9c1186",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              218
+            ],
+            [
+              0,
+              218
+            ],
+            [
+              0,
+              218
+            ]
+          ]
+        },
+        {
+          "path": "02_snow_03/snow_03_nor_gl_2k.jpg",
+          "bytes": 5736026,
+          "sha256": "b4db0799b1130a7b44eb9f8d24ce1768f144de953c1394ea30fcb3b69da1c9dc",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_03/snow_03_nor_gl_2k.jpg",
+          "source_md5": "63cb1530caa4d9a36dff658e3e270a0f",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              158,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "02_snow_03/snow_03_arm_2k.jpg",
+          "bytes": 1003013,
+          "sha256": "3c46bfab5849e86d9ecb018e9b3ec6ec1a0010f7636c34e94dc27a4d7de76301",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_03/snow_03_arm_2k.jpg",
+          "source_md5": "abbb04fd322461b04cb976e1264d80d2",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              170,
+              255
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        }
+      ],
+      "name": "Snow 03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/snow_03",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    },
+    {
+      "number": 6,
+      "id": "road_damaged",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "06_road_damaged/road_damaged_diff_2k.jpg",
+          "bytes": 3590993,
+          "sha256": "07e5d5424365d512a297a0610cb53d1a4ab0b66b1accfd027076baa570b72dd3",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_diff_2k.jpg",
+          "source_md5": "3a4dd0a783f4e3dd7f10462132279e33",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              20,
+              231
+            ],
+            [
+              13,
+              212
+            ],
+            [
+              7,
+              197
+            ]
+          ]
+        },
+        {
+          "path": "06_road_damaged/road_damaged_nor_gl_2k.jpg",
+          "bytes": 3867036,
+          "sha256": "78fa83e74f9f6de92eeb7badeb05aac470e88b5bb75f58da2e7a9ca54cfb80cb",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_nor_gl_2k.jpg",
+          "source_md5": "7b50f7492091f370a35da27bd79cc1a1",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              20,
+              255
+            ],
+            [
+              7,
+              235
+            ],
+            [
+              136,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "06_road_damaged/road_damaged_arm_2k.jpg",
+          "bytes": 3299640,
+          "sha256": "8fb977ce2e6d07542864c861a1c06d8a132b3828152d60b98558432e06ac2068",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged/road_damaged_arm_2k.jpg",
+          "source_md5": "b192f3b33c8fa71db76ed4b7a550c8bd",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              85,
+              255
+            ],
+            [
+              127,
+              255
+            ],
+            [
+              0,
+              37
+            ]
+          ]
+        }
+      ],
+      "name": "Road Damaged",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/road_damaged",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    },
+    {
+      "number": 8,
+      "id": "precast_concrete_wall",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "08_precast_concrete_wall/precast_concrete_wall_diff_2k.jpg",
+          "bytes": 3212562,
+          "sha256": "0558dbb8fb0ad824249069b44ac31f0ae2d31c25151d7c84b369648483cc9e7e",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_concrete_wall/precast_concrete_wall_diff_2k.jpg",
+          "source_md5": "a9b3f654e18f805f506dfd5e523d82dd",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              47,
+              255
+            ],
+            [
+              41,
+              255
+            ],
+            [
+              24,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "08_precast_concrete_wall/precast_concrete_wall_nor_gl_2k.jpg",
+          "bytes": 3789047,
+          "sha256": "cc1cde561b91259d8dcd9a8e615f4417b4939feba6bd96853ab9434a80735c84",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_concrete_wall/precast_concrete_wall_nor_gl_2k.jpg",
+          "source_md5": "f463000893c825c6f3ed86a4018358b1",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              249
+            ],
+            [
+              114,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "08_precast_concrete_wall/precast_concrete_wall_arm_2k.jpg",
+          "bytes": 2584210,
+          "sha256": "b24960a33b7df4f840cb3142e2e0fffbda7c2797da37cbc38ee4a85a47436040",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_concrete_wall/precast_concrete_wall_arm_2k.jpg",
+          "source_md5": "7b611b5c5a17f004fb9e5b793bba1521",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              48,
+              255
+            ],
+            [
+              158,
+              255
+            ],
+            [
+              0,
+              32
+            ]
+          ]
+        }
+      ],
+      "name": "Precast Concrete Wall",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/precast_concrete_wall",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 9,
+      "id": "grey_plaster_03",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "09_grey_plaster_03/grey_plaster_03_diff_1k.jpg",
+          "bytes": 486612,
+          "sha256": "b0952ccabee3f68a1962684a8bc2fe64101b92e569cfd13cf1d8c11b65f395d9",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster_03/grey_plaster_03_diff_1k.jpg",
+          "source_md5": "9c46bc51a016ff7e58769a7fdea0c0c9",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              237
+            ],
+            [
+              0,
+              227
+            ],
+            [
+              0,
+              216
+            ]
+          ]
+        },
+        {
+          "path": "09_grey_plaster_03/grey_plaster_03_nor_gl_1k.jpg",
+          "bytes": 467515,
+          "sha256": "801b002ad7a8872cc998080f9a0345b68e49708c09570050e09e1e0fb3af161d",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster_03/grey_plaster_03_nor_gl_1k.jpg",
+          "source_md5": "bd794bbe247196728af6928e68ddc314",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              15,
+              236
+            ],
+            [
+              42,
+              227
+            ],
+            [
+              180,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "09_grey_plaster_03/grey_plaster_03_arm_1k.jpg",
+          "bytes": 182473,
+          "sha256": "6a474794dc56b1906e993d550338c48864279bcc60ea3be35fd2373b64333ba9",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster_03/grey_plaster_03_arm_1k.jpg",
+          "source_md5": "aff137f058a5b176bfc0cb5a4dedb813",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              107
+            ],
+            [
+              48,
+              255
+            ],
+            [
+              0,
+              51
+            ]
+          ]
+        }
+      ],
+      "name": "Grey Plaster 03",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/grey_plaster_03",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 10,
+      "id": "red_bricks_04",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "10_red_bricks_04/red_bricks_04_diff_1k.jpg",
+          "bytes": 283965,
+          "sha256": "c3a51662fd3e859242d949843e88e8ca7ae50dd3bb57c4cad5b544d0a16111cd",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_bricks_04/red_bricks_04_diff_1k.jpg",
+          "source_md5": "c372b17ae66518decc602b7f5c98da5f",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              16,
+              181
+            ],
+            [
+              3,
+              157
+            ],
+            [
+              0,
+              133
+            ]
+          ]
+        },
+        {
+          "path": "10_red_bricks_04/red_bricks_04_nor_gl_1k.jpg",
+          "bytes": 339216,
+          "sha256": "cb9d3da93ef192ddbe5f649b15bd940fe2631bb8715002ff31a0f19294b354da",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_bricks_04/red_bricks_04_nor_gl_1k.jpg",
+          "source_md5": "3a0013fd51c1188f69d6bf4b02486814",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              15,
+              242
+            ],
+            [
+              11,
+              230
+            ],
+            [
+              138,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "10_red_bricks_04/red_bricks_04_arm_1k.jpg",
+          "bytes": 271822,
+          "sha256": "cd09ad1d86122a5eae9c18034025be95664ba031ac2739cc34371efe112fd69b",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_bricks_04/red_bricks_04_arm_1k.jpg",
+          "source_md5": "e8e2c4607721fb47b61ad9d2c17a8a73",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              1,
+              255
+            ],
+            [
+              103,
+              255
+            ],
+            [
+              0,
+              44
+            ]
+          ]
+        }
+      ],
+      "name": "Red Bricks 04",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/red_bricks_04",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 11,
+      "id": "pine_bark",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "11_pine_bark/pine_bark_diff_1k.jpg",
+          "bytes": 837641,
+          "sha256": "89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg",
+          "source_md5": "7bb38cccfc647aeaf2f5b6488c815e75",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              38,
+              233
+            ],
+            [
+              28,
+              216
+            ],
+            [
+              16,
+              198
+            ]
+          ]
+        },
+        {
+          "path": "11_pine_bark/pine_bark_nor_gl_1k.jpg",
+          "bytes": 1178440,
+          "sha256": "666e5f175a010f12577687dd8029125bff99110e6a97958afb295b34266437db",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_nor_gl_1k.jpg",
+          "source_md5": "7b971070fc986e517b5d2795cec0f4e0",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              16,
+              240
+            ],
+            [
+              17,
+              241
+            ],
+            [
+              139,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "11_pine_bark/pine_bark_arm_1k.jpg",
+          "bytes": 810100,
+          "sha256": "1ba20ec25c9f43327d6aa0ea809917854cff553ad7f21fb548e853a5b5ec701a",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_arm_1k.jpg",
+          "source_md5": "8f47278dc2643509cd1f9d9268214097",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              42,
+              255
+            ],
+            [
+              129,
+              215
+            ],
+            [
+              0,
+              27
+            ]
+          ]
+        }
+      ],
+      "name": "Pine Bark",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/pine_bark",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 12,
+      "id": "knotted_pine_bark",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "12_knotted_pine_bark/knotted_pine_bark_diff_1k.jpg",
+          "bytes": 835164,
+          "sha256": "e90289609b11ddb4741c8879e2eed96bb31889e238412ba0053ca3b8935be377",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knotted_pine_bark/knotted_pine_bark_diff_1k.jpg",
+          "source_md5": "17c1ed021dd1363b0dd0f9dbc0655063",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              6,
+              168
+            ],
+            [
+              1,
+              156
+            ],
+            [
+              0,
+              143
+            ]
+          ]
+        },
+        {
+          "path": "12_knotted_pine_bark/knotted_pine_bark_nor_gl_1k.jpg",
+          "bytes": 1374619,
+          "sha256": "f1689951fc97fe3f7aee781d6692c5aa81084cc851655450782ea34991887608",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knotted_pine_bark/knotted_pine_bark_nor_gl_1k.jpg",
+          "source_md5": "3ef7e8efda7ff66a50224d9ef0f86649",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              7,
+              244
+            ],
+            [
+              17,
+              241
+            ],
+            [
+              127,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "12_knotted_pine_bark/knotted_pine_bark_arm_1k.jpg",
+          "bytes": 863553,
+          "sha256": "fb43f5d83869fc24bdde49ea623fead064693b07e090e360558b825c8cdbdac2",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knotted_pine_bark/knotted_pine_bark_arm_1k.jpg",
+          "source_md5": "ef190a79d81dd9c823ef496d4d2d4d05",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              98,
+              255
+            ],
+            [
+              78,
+              240
+            ],
+            [
+              0,
+              24
+            ]
+          ]
+        }
+      ],
+      "name": "Knotted Pine Bark",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/knotted_pine_bark",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 14,
+      "id": "rusty_metal_05",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "14_rusty_metal_05/rusty_metal_05_diff_1k.jpg",
+          "bytes": 815155,
+          "sha256": "c48e9064ef1a1a1f745c605669adfac9391980c31a68f4f06808a2ab25aeaca8",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_05/rusty_metal_05_diff_1k.jpg",
+          "source_md5": "7662ff71242d7e11ff9aa647598d7e99",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              40,
+              157
+            ],
+            [
+              9,
+              157
+            ],
+            [
+              0,
+              159
+            ]
+          ]
+        },
+        {
+          "path": "14_rusty_metal_05/rusty_metal_05_nor_gl_1k.jpg",
+          "bytes": 594099,
+          "sha256": "065502cb4ab8f403ac59b42c081a0833277842f71032d692d387f8b3ee21ae97",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_05/rusty_metal_05_nor_gl_1k.jpg",
+          "source_md5": "2cbf5ed10583b720d243bf5fae2fd9fa",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              65,
+              186
+            ],
+            [
+              41,
+              194
+            ],
+            [
+              188,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "14_rusty_metal_05/rusty_metal_05_arm_1k.jpg",
+          "bytes": 497077,
+          "sha256": "51654e02097ad58e50f29c2b1f215603e9cb6355ea6b07e566fa50526e8a3997",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_05/rusty_metal_05_arm_1k.jpg",
+          "source_md5": "054c385462c58587652246c200c3c605",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              152,
+              255
+            ],
+            [
+              180,
+              244
+            ],
+            [
+              0,
+              13
+            ]
+          ]
+        }
+      ],
+      "name": "Rusty Metal 05",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/rusty_metal_05",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 15,
+      "id": "painted_worn_brick",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "15_painted_worn_brick/painted_worn_brick_diff_1k.jpg",
+          "bytes": 818739,
+          "sha256": "8076bf7b7129979349dfdd97a02e1ab7f8b0c51f51a2ebc0181e3af78b2278ac",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_worn_brick/painted_worn_brick_diff_1k.jpg",
+          "source_md5": "496d32a03be8d2ca45201c3316a2fe79",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              39,
+              232
+            ],
+            [
+              28,
+              219
+            ],
+            [
+              11,
+              189
+            ]
+          ]
+        },
+        {
+          "path": "15_painted_worn_brick/painted_worn_brick_nor_gl_1k.jpg",
+          "bytes": 1062458,
+          "sha256": "a79f32b0fbcd02f20a1fbc873901a84b9d68eaafd220ab333001d0285cee524c",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_worn_brick/painted_worn_brick_nor_gl_1k.jpg",
+          "source_md5": "b6aee2fd4b7a7d94acc7fef07362bb41",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              27,
+              239
+            ],
+            [
+              24,
+              232
+            ],
+            [
+              150,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "15_painted_worn_brick/painted_worn_brick_arm_1k.jpg",
+          "bytes": 846274,
+          "sha256": "30cafcf3c51b4fdeeb7375ca5a1257150a04c78b130ac61902504a297ebb378e",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_worn_brick/painted_worn_brick_arm_1k.jpg",
+          "source_md5": "7b3f5c920279e8a02ef69627b5ba5a7b",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              72,
+              239
+            ],
+            [
+              155,
+              223
+            ],
+            [
+              0,
+              24
+            ]
+          ]
+        }
+      ],
+      "name": "Painted Worn Brick",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/painted_worn_brick",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 16,
+      "id": "corrugated_iron_02",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "16_corrugated_iron_02/corrugated_iron_02_diff_1k.jpg",
+          "bytes": 568492,
+          "sha256": "7a7b43099d015c1b08ebb175da5965caeae44b86de65a727b3fffa20a7c69a93",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_diff_1k.jpg",
+          "source_md5": "0437ba7acc3a60e9a00245580ae7e10b",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              63,
+              122
+            ],
+            [
+              57,
+              118
+            ],
+            [
+              45,
+              107
+            ]
+          ]
+        },
+        {
+          "path": "16_corrugated_iron_02/corrugated_iron_02_nor_gl_1k.jpg",
+          "bytes": 489773,
+          "sha256": "9743c93668689c36a67e9c4dc8d6a0870fe91202f82dcdaf70ddc330c12f9ecb",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_nor_gl_1k.jpg",
+          "source_md5": "e3a9b41f29a5dee9f0835bddb440efbd",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              49,
+              205
+            ],
+            [
+              61,
+              197
+            ],
+            [
+              192,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "16_corrugated_iron_02/corrugated_iron_02_arm_1k.jpg",
+          "bytes": 904443,
+          "sha256": "da4197f5b3e199ef693082836ca803f9d5cad2b4998a1c1c3dc4ac384f93a890",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_arm_1k.jpg",
+          "source_md5": "58d9a11932fae9f85d4cbcde4700abb2",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              141,
+              255
+            ],
+            [
+              74,
+              200
+            ],
+            [
+              10,
+              95
+            ]
+          ]
+        }
+      ],
+      "name": "Corrugated Iron 02",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "source": "https://polyhaven.com/a/corrugated_iron_02",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 18,
+      "id": "Snow006",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "18_Snow006/Snow006_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 489185,
+          "sha256": "949466be6c4ab509e356a7aaf4cc4379189b20acf4f2029c891fab8cea183cbe",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006_1K-JPG_AmbientOcclusion.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            47,
+            255
+          ]
+        },
+        {
+          "path": "18_Snow006/Snow006_1K-JPG_Color.jpg",
+          "bytes": 668846,
+          "sha256": "bf29965ab1e05abf3fdc7f103a2338a1ad454ac49d8ba2b766023bd1b91a64ec",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              117,
+              222
+            ],
+            [
+              113,
+              223
+            ],
+            [
+              93,
+              225
+            ]
+          ]
+        },
+        {
+          "path": "18_Snow006/Snow006_1K-JPG_Displacement.jpg",
+          "bytes": 463467,
+          "sha256": "400747f78a1ccd3e5e78d2348a7c4124b3cc398cedb6322bae4cc070b39b5c40",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            28,
+            243
+          ]
+        },
+        {
+          "path": "18_Snow006/Snow006_1K-JPG_NormalGL.jpg",
+          "bytes": 2081501,
+          "sha256": "6fe9ba49ce22b243a9c26d1aa7efe73455c782a75a18cdf2cc1be435a505b018",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              4,
+              251
+            ],
+            [
+              152,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "18_Snow006/Snow006_1K-JPG_Roughness.jpg",
+          "bytes": 501335,
+          "sha256": "dc51a768a2fe83f4c52aed680edc79000bcd51c847e3c887d2a64354013388a4",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            110,
+            191
+          ]
+        },
+        {
+          "path": "18_Snow006/Snow006.png",
+          "bytes": 214025,
+          "sha256": "943a0263c4c11c11c3238b21329b3e10350685c490945e72aeb252414c4bdd48",
+          "source": "https://ambientcg.com/get?file=Snow006_1K-JPG.zip # Snow006.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Snow 006",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Snow006",
+      "type": "Material",
+      "source_archive_sha256": "442ff74e547014523aaa7a4579ba6bf3e61992644e44a8cb539dd430cda1a321",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    },
+    {
+      "number": 22,
+      "id": "Asphalt021",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "22_Asphalt021/Asphalt021_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 833437,
+          "sha256": "044d294d0e1e1925b4ba5b3a73af2b32129529e700710d88eaebe7fe9ffc7867",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021_1K-JPG_AmbientOcclusion.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            14,
+            255
+          ]
+        },
+        {
+          "path": "22_Asphalt021/Asphalt021_1K-JPG_Color.jpg",
+          "bytes": 1352932,
+          "sha256": "647e31a384276f0410e1d569a233598cfcb5542f441be10a68f38126e33b2058",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              36,
+              195
+            ],
+            [
+              31,
+              195
+            ],
+            [
+              28,
+              195
+            ]
+          ]
+        },
+        {
+          "path": "22_Asphalt021/Asphalt021_1K-JPG_Displacement.jpg",
+          "bytes": 702642,
+          "sha256": "d9c2a31e2c25e433ef70ee2223f2393c68a1fcd0eac20fb21266fe3f273eb576",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            1,
+            252
+          ]
+        },
+        {
+          "path": "22_Asphalt021/Asphalt021_1K-JPG_NormalGL.jpg",
+          "bytes": 2135214,
+          "sha256": "07414fdb68cbf7977f3e24da03e5e7bc25a681b70946b9c94eede787692c4ebc",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              20,
+              233
+            ],
+            [
+              22,
+              240
+            ],
+            [
+              165,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "22_Asphalt021/Asphalt021_1K-JPG_Roughness.jpg",
+          "bytes": 717506,
+          "sha256": "edb671e0ac9fb49e77a0bfdd9252b3826ca64aac526557d0f4501220c8051ec5",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            98,
+            230
+          ]
+        },
+        {
+          "path": "22_Asphalt021/Asphalt021.png",
+          "bytes": 429922,
+          "sha256": "ebd85f43fac677f33297e5350d042c6bf63c3301247e090e1803345217130e6d",
+          "source": "https://ambientcg.com/get?file=Asphalt021_1K-JPG.zip # Asphalt021.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Asphalt 021",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Asphalt021",
+      "type": "Material",
+      "source_archive_sha256": "fde354f78fc839a9642c68f2b1a47e4abd44a78e07889dbe8d32b007a2672ddb",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    },
+    {
+      "number": 24,
+      "id": "Concrete031",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "24_Concrete031/Concrete031_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 673783,
+          "sha256": "93a76cffb44f7a5a3cfa054dcd5ca9d204549eb5c2cb0d22d7426a49f02934cc",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031_1K-JPG_AmbientOcclusion.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            46,
+            255
+          ]
+        },
+        {
+          "path": "24_Concrete031/Concrete031_1K-JPG_Color.jpg",
+          "bytes": 916356,
+          "sha256": "d374e274b7a000304e8530ad7171d534e7eb6b766c7a0038bfe8bd7e086d717e",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              52,
+              134
+            ],
+            [
+              52,
+              130
+            ],
+            [
+              47,
+              127
+            ]
+          ]
+        },
+        {
+          "path": "24_Concrete031/Concrete031_1K-JPG_Displacement.jpg",
+          "bytes": 507847,
+          "sha256": "4eb07557e3070fab3a82416653af287c08de6c406a7b0608482eae720f4b691e",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            34,
+            244
+          ]
+        },
+        {
+          "path": "24_Concrete031/Concrete031_1K-JPG_NormalGL.jpg",
+          "bytes": 1810354,
+          "sha256": "57f18cfd67763a767db13a4fb1eac4abb9a845477264e3ff301826868e6476f3",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              17,
+              239
+            ],
+            [
+              15,
+              243
+            ],
+            [
+              140,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "24_Concrete031/Concrete031_1K-JPG_Roughness.jpg",
+          "bytes": 678183,
+          "sha256": "5abac59dab9370de6f80f659031e4d2478bffdaedc59696d37a84bcd12311ac2",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            88,
+            244
+          ]
+        },
+        {
+          "path": "24_Concrete031/Concrete031.png",
+          "bytes": 308320,
+          "sha256": "0fc5abf80d8fd4606062a0b6b781fb4204c186eb750bd3ee390597abefbdf0ad",
+          "source": "https://ambientcg.com/get?file=Concrete031_1K-JPG.zip # Concrete031.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Concrete 031",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Concrete031",
+      "type": "Material",
+      "source_archive_sha256": "3068e551435d3cdae3942017799d8871b940c88ebfaf5c2b87376972ae448fd6",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 29,
+      "id": "Ice002",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "29_Ice002/Ice002_1K-JPG_Color.jpg",
+          "bytes": 1081720,
+          "sha256": "9aa010f0fa4e01a982e593eb5b06f82671acc9023a67d9451bbc94cacd7ef44c",
+          "source": "https://ambientcg.com/get?file=Ice002_1K-JPG.zip # Ice002_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              26,
+              255
+            ],
+            [
+              36,
+              255
+            ],
+            [
+              31,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "29_Ice002/Ice002_1K-JPG_Displacement.jpg",
+          "bytes": 581195,
+          "sha256": "68be58c53d6e4238dccb0efd3a8c89a947477ff9c51b736e905cb9075e7a3a03",
+          "source": "https://ambientcg.com/get?file=Ice002_1K-JPG.zip # Ice002_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "29_Ice002/Ice002_1K-JPG_NormalGL.jpg",
+          "bytes": 1277023,
+          "sha256": "f2c190e341fede5bec99c86757529e4df387dba8a1ab8127bcc85b7ed528a018",
+          "source": "https://ambientcg.com/get?file=Ice002_1K-JPG.zip # Ice002_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              63,
+              187
+            ],
+            [
+              59,
+              187
+            ],
+            [
+              188,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "29_Ice002/Ice002_1K-JPG_Roughness.jpg",
+          "bytes": 467557,
+          "sha256": "52a806348c7ddb23f201e4c1fc677e33914f0921ba7253163533daee3c4de121",
+          "source": "https://ambientcg.com/get?file=Ice002_1K-JPG.zip # Ice002_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            5,
+            154
+          ]
+        },
+        {
+          "path": "29_Ice002/Ice002.png",
+          "bytes": 264215,
+          "sha256": "1122771f9b82df6970fc8388ee088ce774aeeb1410a54979537d8df550672330",
+          "source": "https://ambientcg.com/get?file=Ice002_1K-JPG.zip # Ice002.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Ice 002",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Ice002",
+      "type": "Material",
+      "source_archive_sha256": "acd7a8716588600efac0eff1380a9302975adc112fd25b464974a5880fdfce85",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    },
+    {
+      "number": 32,
+      "id": "winter_evening",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "32_winter_evening/winter_evening_2k.hdr",
+          "bytes": 5890947,
+          "sha256": "54decf2722b54f3b84860ae7c2880e59da26e382d69f3e3d86b5a96d2d568c02",
+          "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/winter_evening_2k.hdr",
+          "source_md5": "b6df0ea32a203d7450dfa3d2e8249e87",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "role": "HDRI"
+        }
+      ],
+      "name": "Winter Evening",
+      "authors": {
+        "Sergej Majboroda": "All"
+      },
+      "source": "https://polyhaven.com/a/winter_evening",
+      "catalog_triangles": null,
+      "type": 0,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_08",
+      "godot": {
+        "height": 1024,
+        "sampled_max": 520.0,
+        "width": 2048
+      }
+    },
+    {
+      "number": 34,
+      "id": "birchwood",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "34_birchwood/birchwood_2k.hdr",
+          "bytes": 5936696,
+          "sha256": "8eb9585ea3cddbb75f80e0f9e8a7919cd49e04bfea777861d522b184340174eb",
+          "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/birchwood_2k.hdr",
+          "source_md5": "a2e221b9a7795e6a162a05bd649c1d7e",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "role": "HDRI"
+        }
+      ],
+      "name": "Birchwood",
+      "authors": {
+        "Sergej Majboroda": "All"
+      },
+      "source": "https://polyhaven.com/a/birchwood",
+      "catalog_triangles": null,
+      "type": 0,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_08",
+      "godot": {
+        "height": 1024,
+        "sampled_max": 15.875,
+        "width": 2048
+      }
+    },
+    {
+      "number": 35,
+      "id": "Planks001",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "35_Planks001/Planks001_1K-JPG_Color.jpg",
+          "bytes": 979397,
+          "sha256": "f03e844a65a92d1902aa3b39fdfa31894a934e8deffbdeb4b25e82ff86221a38",
+          "source": "https://ambientcg.com/get?file=Planks001_1K-JPG.zip # Planks001_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            786
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              47,
+              186
+            ],
+            [
+              34,
+              209
+            ],
+            [
+              38,
+              225
+            ]
+          ]
+        },
+        {
+          "path": "35_Planks001/Planks001_1K-JPG_Displacement.jpg",
+          "bytes": 547606,
+          "sha256": "34733f6ee3d28f3b032be85198cf85d35cf474ee95ed9503ca02dfc48c8aae20",
+          "source": "https://ambientcg.com/get?file=Planks001_1K-JPG.zip # Planks001_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            786
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            251
+          ]
+        },
+        {
+          "path": "35_Planks001/Planks001_1K-JPG_NormalGL.jpg",
+          "bytes": 1561878,
+          "sha256": "b7dba9d94bfc21299521d2c86f11e09a88f674e15451abdd22e6e27983bb6671",
+          "source": "https://ambientcg.com/get?file=Planks001_1K-JPG.zip # Planks001_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            786
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              8,
+              250
+            ],
+            [
+              47,
+              224
+            ],
+            [
+              182,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "35_Planks001/Planks001_1K-JPG_Roughness.jpg",
+          "bytes": 501343,
+          "sha256": "6b8fc7431720041c0d8ac75bc993b49f3f9b7fc0ff3db68254719d3dd2499a70",
+          "source": "https://ambientcg.com/get?file=Planks001_1K-JPG.zip # Planks001_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            786
+          ],
+          "channels": "L",
+          "extrema": [
+            63,
+            234
+          ]
+        },
+        {
+          "path": "35_Planks001/Planks001.png",
+          "bytes": 320972,
+          "sha256": "592758fa8913e2cdfafedaf9ecc9f08b6059b1fa863676d5446a5a1f6eb6ec06",
+          "source": "https://ambientcg.com/get?file=Planks001_1K-JPG.zip # Planks001.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Planks 001",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Planks001",
+      "type": "Material",
+      "source_archive_sha256": "a8dc6a068e231437a58fe5e3a139016ab7b0b144ab1f99f88b025a7ace51f94d",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 37,
+      "id": "WoodSiding002",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 126907,
+          "sha256": "7720c3384141a9e62481eab78b6658f5b767f88ba48b76a82c857d7599594ab7",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_AmbientOcclusion.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            165,
+            255
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_Color.jpg",
+          "bytes": 883665,
+          "sha256": "9815c39cd7c7b4983a189ce894aa3bc2a23700c31d12c6d0fcb88b697b984477",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              30,
+              181
+            ],
+            [
+              22,
+              162
+            ],
+            [
+              7,
+              107
+            ]
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_Displacement.jpg",
+          "bytes": 285692,
+          "sha256": "ce574ffaf0a78b379696c3bcb7a089dce3c994ffaf80bf3b19644762112c9921",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_Metalness.jpg",
+          "bytes": 10199,
+          "sha256": "c4e7c04109b48d5f713cf7e1b0d28093047b2d76806838b92430394cfc6695d8",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_Metalness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            241
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_NormalGL.jpg",
+          "bytes": 1863737,
+          "sha256": "97b246f7f6581bdea73060e6d619d720611026f53fc8e9260ecdfa5c10155f96",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              18,
+              242
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              154,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002_1K-JPG_Roughness.jpg",
+          "bytes": 434349,
+          "sha256": "dd4f38ccc8c89fa916b03b2fcdbcfdd466319188bada77fb6a4fdb20d8efbff6",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            26,
+            226
+          ]
+        },
+        {
+          "path": "37_WoodSiding002/WoodSiding002.png",
+          "bytes": 294005,
+          "sha256": "e6b969c986b31bb8a06d3b034c2d31ba7fe785e262cec23b9f33a8aa5a5ae4db",
+          "source": "https://ambientcg.com/get?file=WoodSiding002_1K-JPG.zip # WoodSiding002.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Wood Siding 002",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/WoodSiding002",
+      "type": "Material",
+      "source_archive_sha256": "4bb02d2f0e525ec6c2193806f533fd03339c541fb133623156873cd8d8cb4e89",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 38,
+      "id": "dirty_concrete",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "38_dirty_concrete/dirty_concrete_diff_1k.jpg",
+          "bytes": 666452,
+          "sha256": "322c588a5e883c27743c9555833ca3c4e95fbb20796a81559bb082a94569ce2c",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_concrete/dirty_concrete_diff_1k.jpg",
+          "source_md5": "c6a8dc8bd2aa5f81e7038561f7e602a8",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              4,
+              220
+            ],
+            [
+              0,
+              214
+            ],
+            [
+              0,
+              210
+            ]
+          ]
+        },
+        {
+          "path": "38_dirty_concrete/dirty_concrete_nor_gl_1k.jpg",
+          "bytes": 350169,
+          "sha256": "9a22ecfaa7e84544790bb908e1b9cba7da69a4aebb62d992465a2f67348a865a",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_concrete/dirty_concrete_nor_gl_1k.jpg",
+          "source_md5": "bf8286fc94f90dbc117efafe5bb381c0",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              10,
+              232
+            ],
+            [
+              14,
+              224
+            ],
+            [
+              147,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "38_dirty_concrete/dirty_concrete_arm_1k.jpg",
+          "bytes": 112953,
+          "sha256": "294874a571936c86d6bd29f2f73e279be7daaa4d1f4da26c733046ad0b9dba2d",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_concrete/dirty_concrete_arm_1k.jpg",
+          "source_md5": "c0760744b70851195aa3f44c5b65d806",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              153,
+              218
+            ],
+            [
+              186,
+              254
+            ],
+            [
+              0,
+              18
+            ]
+          ]
+        }
+      ],
+      "name": "Dirty Concrete",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/dirty_concrete",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "1k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 39,
+      "id": "Leaking001",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "39_Leaking001/Leaking001_1K-PNG_Color.png",
+          "bytes": 445130,
+          "sha256": "b720bb3376fd9272bdfae928310f2a178df0b4a1666fe919f0b64a1f66f9e452",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001_1K-PNG_Color.png",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              79
+            ],
+            [
+              0,
+              76
+            ],
+            [
+              0,
+              62
+            ]
+          ]
+        },
+        {
+          "path": "39_Leaking001/Leaking001_1K-PNG_Displacement.png",
+          "bytes": 683133,
+          "sha256": "c6fa913e04011fadead829eb5dae3e9cf7d7f7de574d0d4792b74f26b6daa142",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001_1K-PNG_Displacement.png",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "channels": "I;16",
+          "extrema": [
+            0,
+            65535
+          ]
+        },
+        {
+          "path": "39_Leaking001/Leaking001_1K-PNG_NormalGL.png",
+          "bytes": 2100577,
+          "sha256": "c19cc918ad3b423b48b6544117571c5f5f8af123d05e2dd8b62ac840a65c3033",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001_1K-PNG_NormalGL.png",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              45,
+              213
+            ],
+            [
+              56,
+              207
+            ],
+            [
+              160,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "39_Leaking001/Leaking001_1K-PNG_Opacity.png",
+          "bytes": 250937,
+          "sha256": "8ff2a278e6089499341c6a93b7f7f426f5f5a4ce2c4bd652704d6d5ff2b14d8a",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001_1K-PNG_Opacity.png",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "39_Leaking001/Leaking001_1K-PNG_Roughness.png",
+          "bytes": 247428,
+          "sha256": "95eb5bc5b2671b7816673a91c8a5526c9abbec664991a13a266a121f8044dffd",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001_1K-PNG_Roughness.png",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "channels": "L",
+          "extrema": [
+            3,
+            255
+          ]
+        },
+        {
+          "path": "39_Leaking001/Leaking001.png",
+          "bytes": 276264,
+          "sha256": "5a9221de98d0492dd1bce81598ea18755b489f073e5403107af45a5e2e3adf42",
+          "source": "https://ambientcg.com/get?file=Leaking001_1K-PNG.zip # Leaking001.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Leaking 001",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Leaking001",
+      "type": "Decal",
+      "source_archive_sha256": "429640a697637d4806901b2cd7bcc8985167819def4175ec97e2acb5c70f5c3d",
+      "resolution": "1K-PNG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 40,
+      "id": "Leaking009",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "40_Leaking009/Leaking009_1K-PNG_Color.png",
+          "bytes": 124118,
+          "sha256": "0672330cd46dda9e0f67686199c9ace623b3120a6d34c0a5d73e17853ee461be",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009_1K-PNG_Color.png",
+          "dimensions": [
+            1024,
+            256
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              47,
+              97
+            ],
+            [
+              52,
+              93
+            ],
+            [
+              22,
+              68
+            ]
+          ]
+        },
+        {
+          "path": "40_Leaking009/Leaking009_1K-PNG_Displacement.png",
+          "bytes": 253230,
+          "sha256": "7ec52cf06b6a20412dda8ce53890be31e25fa15eb1020709af02e9455e0f5f32",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009_1K-PNG_Displacement.png",
+          "dimensions": [
+            1024,
+            256
+          ],
+          "channels": "I;16",
+          "extrema": [
+            0,
+            65535
+          ]
+        },
+        {
+          "path": "40_Leaking009/Leaking009_1K-PNG_NormalGL.png",
+          "bytes": 558452,
+          "sha256": "bf6de003f4f22342bbfc8f76841d964babf0b191c5a76dfe48bdb2d352e91e91",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009_1K-PNG_NormalGL.png",
+          "dimensions": [
+            1024,
+            256
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              112,
+              143
+            ],
+            [
+              116,
+              141
+            ],
+            [
+              224,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "40_Leaking009/Leaking009_1K-PNG_Opacity.png",
+          "bytes": 56454,
+          "sha256": "733b99265768a0f9403798ad7bf501608596baec38953ba69f35a95ce29ce26e",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009_1K-PNG_Opacity.png",
+          "dimensions": [
+            1024,
+            256
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            233
+          ]
+        },
+        {
+          "path": "40_Leaking009/Leaking009_1K-PNG_Roughness.png",
+          "bytes": 49548,
+          "sha256": "90f44c9f8f1a87186ef8562a531aa0b0d6daf5e48d36b0b0597f08a152e6a7f2",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009_1K-PNG_Roughness.png",
+          "dimensions": [
+            1024,
+            256
+          ],
+          "channels": "L",
+          "extrema": [
+            51,
+            230
+          ]
+        },
+        {
+          "path": "40_Leaking009/Leaking009.png",
+          "bytes": 123091,
+          "sha256": "b2c2dbf4737b9bf61cf5cf95973b58b378bbd66610f352df8e3ba8cb9300628c",
+          "source": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip # Leaking009.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              192
+            ],
+            [
+              0,
+              137
+            ],
+            [
+              0,
+              94
+            ],
+            [
+              0,
+              223
+            ]
+          ]
+        }
+      ],
+      "name": "Leaking 009",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Leaking009",
+      "type": "Decal",
+      "source_archive_sha256": "13d50d8ef189a2d5297680a80ff49a0f87e550924866227aed83c7f4362d520b",
+      "resolution": "1K-PNG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 42,
+      "id": "Bark002",
+      "provider": "ambientCG",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "42_Bark002/Bark002_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 602552,
+          "sha256": "c9eb76535ddabf3eab1f11be6d46e4866bacd5ed8229910a5e4e3471ba36db37",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002_1K-JPG_AmbientOcclusion.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "42_Bark002/Bark002_1K-JPG_Color.jpg",
+          "bytes": 1454888,
+          "sha256": "2c149035a03f1b56001ba444d5c22ad97a191a1fe3a2b90e1fdaf5a8415ca55a",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002_1K-JPG_Color.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              6,
+              252
+            ],
+            [
+              2,
+              249
+            ],
+            [
+              0,
+              230
+            ]
+          ]
+        },
+        {
+          "path": "42_Bark002/Bark002_1K-JPG_Displacement.jpg",
+          "bytes": 406525,
+          "sha256": "3310597dbbc1b3576b3e66cfd90d04837c0c8b8ae2e91a64a08384b6cd6470fa",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002_1K-JPG_Displacement.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "42_Bark002/Bark002_1K-JPG_NormalGL.jpg",
+          "bytes": 2458940,
+          "sha256": "e3a8e0b28ca156c9c4ab89343b55394bbef590b8b8f532be9a95aaebd286377e",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002_1K-JPG_NormalGL.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              141,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "42_Bark002/Bark002_1K-JPG_Roughness.jpg",
+          "bytes": 675419,
+          "sha256": "2e2e898aec606742456bb83dd6b54079cfd26b3a88c145db9cc0cde75a6e21bf",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002_1K-JPG_Roughness.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "L",
+          "extrema": [
+            135,
+            231
+          ]
+        },
+        {
+          "path": "42_Bark002/Bark002.png",
+          "bytes": 371630,
+          "sha256": "a54eecf9d3aa0e87ad3bee0285dbc948b9d7d97c164769efb2d286948f773308",
+          "source": "https://ambientcg.com/get?file=Bark002_1K-JPG.zip # Bark002.png",
+          "dimensions": [
+            512,
+            512
+          ],
+          "channels": "RGBA",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              252
+            ],
+            [
+              0,
+              233
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Bark 002",
+      "authors": {
+        "ambientCG": "publisher; individual author not specified by API"
+      },
+      "source": "https://ambientcg.com/a/Bark002",
+      "type": "Material",
+      "source_archive_sha256": "d4b0363d39df7923d6c93deec9772763b7d1512623f66d07380d4142d4825b26",
+      "resolution": "1K-JPG",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_04"
+    },
+    {
+      "number": 51,
+      "id": "4aed7a078d574e1f946a43c31ca16715",
+      "name": "leafless tree_2",
+      "provider": "Sketchfab",
+      "authors": {
+        "sambath_3d_artist": "https://sketchfab.com/sambath21052009"
+      },
+      "source": "https://sketchfab.com/3d-models/leafless-tree-2-4aed7a078d574e1f946a43c31ca16715",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 226980,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_05"
+    },
+    {
+      "number": 52,
+      "id": "grass_medium_02",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "52_grass_medium_02/grass_medium_02.gltf",
+          "bytes": 8864,
+          "sha256": "7037f8d2dfc6aeec0bf72f4eeb96cfa3f6b3a5e6c6f0bc5de537c055b2fd5d04",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_02/grass_medium_02_1k.gltf",
+          "source_md5": "dd8f166a6399238553bc3b2931677b68"
+        },
+        {
+          "path": "52_grass_medium_02/grass_medium_02.bin",
+          "bytes": 272048,
+          "sha256": "aa8493bc1544a89e08bf440c7ba361042bfe6ea48b1fefc7e4af2dfff42fdf4a",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/grass_medium_02/grass_medium_02.bin",
+          "source_md5": "145041ae03fe02783a0adbd1cdcb4988"
+        },
+        {
+          "path": "52_grass_medium_02/textures/grass_medium_02_arm_1k.jpg",
+          "bytes": 241181,
+          "sha256": "f0d57bfd95bff7710526b49d47cf2326ee3796e425639d53b983d1472480b57d",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_arm_1k.jpg",
+          "source_md5": "2b7a7e6f8b71fd2da62cf172d4784bbb",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              150,
+              255
+            ],
+            [
+              104,
+              213
+            ],
+            [
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "path": "52_grass_medium_02/textures/grass_medium_02_diff_1k.jpg",
+          "bytes": 161235,
+          "sha256": "91ae99005b449011aceb207a68a937258fd9bfd66ff367d344c50398b1df389c",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_diff_1k.jpg",
+          "source_md5": "4bb5230e09358d60dd767331685b2d36",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              252
+            ],
+            [
+              0,
+              232
+            ],
+            [
+              0,
+              207
+            ]
+          ]
+        },
+        {
+          "path": "52_grass_medium_02/textures/grass_medium_02_nor_gl_1k.jpg",
+          "bytes": 118146,
+          "sha256": "0b464550366ed72a6cad9c357e19ac4c83fc9adc87272771479138129853b300",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_medium_02/grass_medium_02_nor_gl_1k.jpg",
+          "source_md5": "90b4c27b0c0ff058bd37b88bb70784c1",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              52,
+              218
+            ],
+            [
+              102,
+              251
+            ],
+            [
+              224,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Grass Medium 02",
+      "authors": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/grass_medium_02",
+      "catalog_triangles": 1043926,
+      "type": 2,
+      "resolution": "1k",
+      "geometry_bytes": 272048,
+      "triangles": 7842,
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_05",
+      "mesh_audit": {
+        "triangles": 7842,
+        "flat_uv_faces": 0,
+        "accessors": 20,
+        "views": 20,
+        "embedded": [],
+        "blend_without_alpha": [
+          "grass_medium_02"
+        ]
+      },
+      "godot": {
+        "aabb_origin": [
+          -0.055569913238287,
+          -0.00550978910177946,
+          -0.175401955842972
+        ],
+        "aabb_size": [
+          1.31063532829285,
+          0.405314236879349,
+          0.433246552944183
+        ],
+        "affected_faces": 0,
+        "flat_uv_faces": 0,
+        "materials": [
+          "grass_medium_02"
+        ],
+        "meshes": 5,
+        "nonorthogonal": 0,
+        "surfaces": 5,
+        "triangles": 7842,
+        "vertices": 7031
+      }
+    },
+    {
+      "number": 53,
+      "id": "bush_dry_a",
+      "name": "Bush Dry A",
+      "provider": "TerrainTale (Poly Haven Props collection)",
+      "license": "CC0-1.0",
+      "authors": {
+        "Poly Haven": "as credited by TerrainTale; original individual creator not documented on this page"
+      },
+      "source": "https://terraintale.com/library/polyhaven-props/bush-dry-a",
+      "type": "GLB",
+      "triangles": 7975,
+      "files": [
+        {
+          "path": "53_bush_dry_a/bush_dry_a.glb",
+          "bytes": 465828,
+          "sha256": "2887c57a0712d34da6b1313bcf5a6e9d729a34acbc6271491edd65ee4c5fabd8",
+          "source": "https://terraintale.com/library/polyhaven-props/bush_dry_a.glb"
+        }
+      ],
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_05",
+      "mesh_audit": {
+        "triangles": 7975,
+        "flat_uv_faces": 1,
+        "accessors": 12,
+        "views": 7,
+        "embedded": [
+          {
+            "dimensions": [
+              512,
+              512
+            ],
+            "channels": "RGB",
+            "extrema": [
+              [
+                41,
+                205
+              ],
+              [
+                36,
+                213
+              ],
+              [
+                125,
+                255
+              ]
+            ],
+            "sha256": "af396d111e47cecf78676f26ed3d603d7ca910f27b57e08471751055e99c3fba",
+            "name": "wild_rooibos_bush_nor_gl"
+          },
+          {
+            "dimensions": [
+              512,
+              512
+            ],
+            "channels": "RGB",
+            "extrema": [
+              [
+                0,
+                151
+              ],
+              [
+                0,
+                131
+              ],
+              [
+                0,
+                107
+              ]
+            ],
+            "sha256": "c31578423ba1d0fb799149cf280c25e3a6e10cc7ebcd8644647a1d7f35f44310",
+            "name": "wild_rooibos_bush_diff-wild_rooibos_bush_alpha"
+          },
+          {
+            "dimensions": [
+              512,
+              512
+            ],
+            "channels": "RGB",
+            "extrema": [
+              [
+                195,
+                255
+              ],
+              [
+                149,
+                255
+              ],
+              [
+                0,
+                32
+              ]
+            ],
+            "sha256": "826ad7fb51b7e3b63293f87fbbeec7f1c75fb1f7a2e723cc56c5252f536795e8",
+            "name": "wild_rooibos_bush_rough"
+          }
+        ],
+        "blend_without_alpha": [
+          "wild_rooibos_bush_twigs"
+        ]
+      },
+      "godot": {
+        "aabb_origin": [
+          -0.228534907102585,
+          0.0,
+          -0.276579588651657
+        ],
+        "aabb_size": [
+          0.45706981420517,
+          0.353891432285309,
+          0.553295433521271
+        ],
+        "affected_faces": 11,
+        "flat_uv_faces": 1,
+        "materials": [
+          "wild_rooibos_bush_twigs",
+          "wild_rooibos_bush"
+        ],
+        "meshes": 1,
+        "nonorthogonal": 11,
+        "surfaces": 3,
+        "triangles": 7975,
+        "vertices": 11386
+      }
+    },
+    {
+      "number": 55,
+      "id": "forrest_ground_01",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "55_forrest_ground_01/forrest_ground_01_diff_2k.jpg",
+          "bytes": 3077552,
+          "sha256": "e4d557ff61a0b42712a58e8a2e91c6010738977d4e172b7af47abd7d406ae735",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_01/forrest_ground_01_diff_2k.jpg",
+          "source_md5": "18fa30c294be21805159ca6e73a5e5fa",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              36,
+              247
+            ],
+            [
+              28,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ]
+        },
+        {
+          "path": "55_forrest_ground_01/forrest_ground_01_nor_gl_2k.jpg",
+          "bytes": 5551101,
+          "sha256": "aa23fa930c6303490f842f7c016c19d838263e8e4538d42508a9332e3fd76b69",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_01/forrest_ground_01_nor_gl_2k.jpg",
+          "source_md5": "7bb5186bd63bef99f6d21316718896f2",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              80,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "55_forrest_ground_01/forrest_ground_01_arm_2k.jpg",
+          "bytes": 1160819,
+          "sha256": "abc91717bc60c831f2cd86ad06a5c575ac0e5bd11870b1e7b6dcefc122fc64db",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_01/forrest_ground_01_arm_2k.jpg",
+          "source_md5": "bb5d791e2697b0b4b8703963c42a70d4",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              199,
+              255
+            ],
+            [
+              0,
+              46
+            ]
+          ]
+        }
+      ],
+      "name": "Forest Ground 01",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/forrest_ground_01",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_05"
+    },
+    {
+      "number": 56,
+      "id": "4cd225d87c334543a34e4c6d0aadbe38",
+      "name": "Bench 1 USSR (Game ready)",
+      "provider": "Sketchfab",
+      "authors": {
+        "Nikita Filimonov": "https://sketchfab.com/nikita3dvisions"
+      },
+      "source": "https://sketchfab.com/3d-models/bench-1-ussr-game-ready-4cd225d87c334543a34e4c6d0aadbe38",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 440,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 58,
+      "id": "6881aa1e84b047d79860fa9297e05e22",
+      "name": "Street Lamp",
+      "provider": "Sketchfab",
+      "authors": {
+        "bez_glaza": "https://sketchfab.com/bez_glaza"
+      },
+      "source": "https://sketchfab.com/3d-models/street-lamp-6881aa1e84b047d79860fa9297e05e22",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 7810,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 60,
+      "id": "ec379835075b47f8a4ec8633c89578f0",
+      "name": "Street Props",
+      "provider": "Sketchfab",
+      "authors": {
+        "mikkedja": "https://sketchfab.com/mikkedja"
+      },
+      "source": "https://sketchfab.com/3d-models/street-props-ec379835075b47f8a4ec8633c89578f0",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 5753,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 62,
+      "id": "91270dab9d1a47c7ba7ffaaf8c8b0beb",
+      "name": "Old Car - VAZ 2107",
+      "provider": "Sketchfab",
+      "authors": {
+        "Arkady Gribachev": "https://sketchfab.com/prephonat"
+      },
+      "source": "https://sketchfab.com/3d-models/old-car-vaz-2107-91270dab9d1a47c7ba7ffaaf8c8b0beb",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 19909,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 65,
+      "id": "ac19841adca7495586838a0f8d52e209",
+      "name": "GAZ-24 Volga Black",
+      "provider": "Sketchfab",
+      "authors": {
+        "eightismore": "https://sketchfab.com/eightismore"
+      },
+      "source": "https://sketchfab.com/3d-models/gaz-24-volga-black-ac19841adca7495586838a0f8d52e209",
+      "license": null,
+      "license_url": null,
+      "downloadable": false,
+      "catalog_faces": 3954,
+      "status": "not_downloadable",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Модель не разрешена к скачиванию, лицензия не указана; требуется разрешение автора.",
+      "part": "PART_06"
+    },
+    {
+      "number": 66,
+      "id": "fb0a08cf22b34feaa5df2b7bfe8e5bb2",
+      "name": "LADA 2107",
+      "provider": "Sketchfab",
+      "authors": {
+        "Dr.Livsi": "https://sketchfab.com/Dr.Livsi92"
+      },
+      "source": "https://sketchfab.com/3d-models/lada-2107-fb0a08cf22b34feaa5df2b7bfe8e5bb2",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 7814,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 68,
+      "id": "658e2be775d74bc29e64f7336865013e",
+      "name": "Rusty gate",
+      "provider": "Sketchfab",
+      "authors": {
+        "axonite": "https://sketchfab.com/axonite"
+      },
+      "source": "https://sketchfab.com/3d-models/rusty-gate-658e2be775d74bc29e64f7336865013e",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 46489,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 69,
+      "id": "08b74965892941478a161ab202788aea",
+      "name": "PO2 Soviet fence",
+      "provider": "Sketchfab",
+      "authors": {
+        "Labus": "https://sketchfab.com/JLabus"
+      },
+      "source": "https://sketchfab.com/3d-models/po2-soviet-fence-08b74965892941478a161ab202788aea",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 4674,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_06"
+    },
+    {
+      "number": 71,
+      "id": "22a08dc43c1c4888ad8d33b7d2e69e81",
+      "name": "Enterable Panel House",
+      "provider": "Sketchfab",
+      "authors": {
+        "C01L3D": "https://sketchfab.com/c01l3d"
+      },
+      "source": "https://sketchfab.com/3d-models/enterable-panel-house-22a08dc43c1c4888ad8d33b7d2e69e81",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 18710,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_07"
+    },
+    {
+      "number": 72,
+      "id": "94996e8cf4a8452d91ec1e206b5b4137",
+      "name": "Soviet panel house built in the 1970s",
+      "provider": "Sketchfab",
+      "authors": {
+        "Unka II": "https://sketchfab.com/UnkaII"
+      },
+      "source": "https://sketchfab.com/3d-models/soviet-panel-house-built-in-the-1970s-94996e8cf4a8452d91ec1e206b5b4137",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 10068,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_07"
+    },
+    {
+      "number": 73,
+      "id": "deb2133873534b8ebec4c97e5c7f6c3b",
+      "name": "Soviet Panel Brutal building (Baked)",
+      "provider": "Sketchfab",
+      "authors": {
+        "Blenderust": "https://sketchfab.com/narighillya"
+      },
+      "source": "https://sketchfab.com/3d-models/soviet-panel-brutal-building-baked-deb2133873534b8ebec4c97e5c7f6c3b",
+      "license": "CC-BY-4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "downloadable": true,
+      "catalog_faces": 37024,
+      "status": "authentication_required",
+      "files": [],
+      "format": "Не проверен: файл не получен",
+      "reason": "Официальный Download API требует авторизованного пользователя; анонимная загрузка недоступна.",
+      "part": "PART_07"
+    },
+    {
+      "number": 76,
+      "id": "industrial_caged_sconce",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "76_industrial_caged_sconce/industrial_caged_sconce.gltf",
+          "bytes": 18429,
+          "sha256": "a2fa6163a5eab0e3f00815a39d0be5f75985c899ca2ed60420e8d77f9c5e086b",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_caged_sconce/industrial_caged_sconce_1k.gltf",
+          "source_md5": "c4358ee53f130fb87a1600a47ad1e039"
+        },
+        {
+          "path": "76_industrial_caged_sconce/industrial_caged_sconce.bin",
+          "bytes": 949472,
+          "sha256": "fc14f0b5210c1de70ac25e535b676fb1e74e0c10c1901f09992b038f2139ab2a",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/industrial_caged_sconce/industrial_caged_sconce.bin",
+          "source_md5": "254aeed8e53de6fa20024b275ee0cc19"
+        },
+        {
+          "path": "76_industrial_caged_sconce/textures/industrial_caged_sconce_arm_1k.jpg",
+          "bytes": 770330,
+          "sha256": "e26d1438541367d9899a56d77d5e1852dc3035222abb431bba780b721fbc7cbe",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_caged_sconce/industrial_caged_sconce_arm_1k.jpg",
+          "source_md5": "9771c281ca915ead29e9893927c10f68",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              11,
+              250
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "76_industrial_caged_sconce/textures/industrial_caged_sconce_diff_1k.jpg",
+          "bytes": 621431,
+          "sha256": "3f6e0006d15a49e144a98b679d4ba1d0af52bb578f01c5ecd4b663837a4ac08c",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_caged_sconce/industrial_caged_sconce_diff_1k.jpg",
+          "source_md5": "b6323d927f287b8f1c8f41436f5873b6",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              11,
+              212
+            ],
+            [
+              11,
+              212
+            ],
+            [
+              0,
+              214
+            ]
+          ]
+        },
+        {
+          "path": "76_industrial_caged_sconce/textures/industrial_caged_sconce_emissive_1k.jpg",
+          "bytes": 49946,
+          "sha256": "0cedf24e7ca8589b3598101ed571e8db51ae4985b45d46326adc7acd5d3ba82d",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_caged_sconce/industrial_caged_sconce_emissive_1k.jpg",
+          "source_md5": "026950d74053e67bfa01a1a5b1a8a532",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "76_industrial_caged_sconce/textures/industrial_caged_sconce_nor_gl_1k.jpg",
+          "bytes": 715927,
+          "sha256": "7253ba8d4bcca20479a8bf18e2e2b3fb47b319f5339f40eaffba3677d9886314",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/industrial_caged_sconce/industrial_caged_sconce_nor_gl_1k.jpg",
+          "source_md5": "abd7149e930c3fcfc2aa3e1bfb755256",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              102,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Industrial Caged Sconce",
+      "authors": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/industrial_caged_sconce",
+      "catalog_triangles": 26576,
+      "type": 2,
+      "resolution": "1k",
+      "geometry_bytes": 949472,
+      "triangles": 26576,
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_07",
+      "mesh_audit": {
+        "triangles": 26576,
+        "flat_uv_faces": 0,
+        "accessors": 44,
+        "views": 44,
+        "embedded": [],
+        "blend_without_alpha": []
+      },
+      "godot": {
+        "aabb_origin": [
+          -0.60509067773819,
+          -0.105090610682964,
+          -0.0625089555978775
+        ],
+        "aabb_size": [
+          1.21018123626709,
+          0.912842273712158,
+          0.389434576034546
+        ],
+        "affected_faces": 0,
+        "flat_uv_faces": 0,
+        "materials": [
+          "industrial_caged_sconce"
+        ],
+        "meshes": 11,
+        "nonorthogonal": 0,
+        "surfaces": 11,
+        "triangles": 26576,
+        "vertices": 24688
+      }
+    },
+    {
+      "number": 77,
+      "id": "modular_pipes",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "77_modular_pipes/modular_pipes.gltf",
+          "bytes": 107409,
+          "sha256": "29d55a79397c42309075143336c016f19d731b4ff4b724446ef177fce90878de",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_pipes/modular_pipes_1k.gltf",
+          "source_md5": "993502b4d8c371bc38a03cba6d6f4008"
+        },
+        {
+          "path": "77_modular_pipes/modular_pipes.bin",
+          "bytes": 1465048,
+          "sha256": "7ebd9cd06e30f55ec78cc5cf2b89a45907ef919c36817e26f1d0544c6c7d54eb",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_pipes/modular_pipes.bin",
+          "source_md5": "4e7c0df1fa2fa412cd145ae4907eea52"
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_metal_arm_1k.jpg",
+          "bytes": 746872,
+          "sha256": "6074f1f6bc7ee8d6322d72cecef3527e5640ec39a586c430236bec56adbc3437",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_arm_1k.jpg",
+          "source_md5": "d6ef54a2189f1deacc20b32207b9b4ba",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              13,
+              255
+            ],
+            [
+              0,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_metal_diff_1k.jpg",
+          "bytes": 765956,
+          "sha256": "251194bac04df52465296b213e5926ac46a26ecf85ddbba8b6777bbbca625a38",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_diff_1k.jpg",
+          "source_md5": "034a812f97e22b51d3d37209ef33c2dc",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              26,
+              219
+            ],
+            [
+              16,
+              218
+            ],
+            [
+              7,
+              219
+            ]
+          ]
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_metal_nor_gl_1k.jpg",
+          "bytes": 703461,
+          "sha256": "ddcbd7c584f7e08ff4f292f6e25c10a4d2990cadf8b75a30e618791d78d66a00",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_metal_nor_gl_1k.jpg",
+          "source_md5": "1d46c84cbca6c4be7c8a051e99598aac",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              12,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_pvc_arm_1k.jpg",
+          "bytes": 776291,
+          "sha256": "52b09a5020b1e3dee4d4d808dfd7c8a0d64b1da9b29054b7a143159fac04b39b",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_arm_1k.jpg",
+          "source_md5": "a1215f352bf91515a1a26b5c9313a35d",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              13,
+              255
+            ],
+            [
+              0,
+              254
+            ]
+          ]
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_pvc_diff_1k.jpg",
+          "bytes": 704052,
+          "sha256": "ac43e8c9ae46c406f10308a8bbc5925bf31c21f41895adea637b3963b573f174",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_diff_1k.jpg",
+          "source_md5": "231fad0cdebb1cd8ac3538132d22aa20",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              26,
+              233
+            ],
+            [
+              16,
+              231
+            ],
+            [
+              7,
+              230
+            ]
+          ]
+        },
+        {
+          "path": "77_modular_pipes/textures/modular_pipes_pvc_nor_gl_1k.jpg",
+          "bytes": 546139,
+          "sha256": "c34c5ba542b46d45e6bebaafd54d19e3bf74855ba769215ebac754943757cc2f",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_pipes/modular_pipes_pvc_nor_gl_1k.jpg",
+          "source_md5": "51bbd10b74e72e32e8b115aaee09c423",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              14,
+              255
+            ]
+          ]
+        }
+      ],
+      "name": "Modular Pipes",
+      "authors": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_pipes",
+      "catalog_triangles": 47428,
+      "type": 2,
+      "resolution": "1k",
+      "geometry_bytes": 1465048,
+      "triangles": 94856,
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_07",
+      "mesh_audit": {
+        "triangles": 94856,
+        "flat_uv_faces": 0,
+        "accessors": 207,
+        "views": 207,
+        "embedded": [],
+        "blend_without_alpha": []
+      },
+      "godot": {
+        "aabb_origin": [
+          -2.05561137199402,
+          -2.22761812551653e-07,
+          -0.1146025583148
+        ],
+        "aabb_size": [
+          4.18744087219238,
+          2.43494868278503,
+          0.457765817642212
+        ],
+        "affected_faces": 0,
+        "flat_uv_faces": 2,
+        "materials": [
+          "modular_pipes_metal",
+          "modular_pipes_pvc"
+        ],
+        "meshes": 106,
+        "nonorthogonal": 0,
+        "surfaces": 106,
+        "triangles": 94856,
+        "vertices": 73890
+      }
+    },
+    {
+      "number": 78,
+      "id": "snow_04",
+      "provider": "Poly Haven",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "path": "78_snow_04/snow_04_diff_2k.jpg",
+          "bytes": 2095101,
+          "sha256": "55c177721e73bce85642115034f51c9116e2ed99911b465433fb55f07cc3e91f",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_04/snow_04_diff_2k.jpg",
+          "source_md5": "cca04c60449814b8a9ef301a84535e20",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "diff",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              234
+            ],
+            [
+              0,
+              234
+            ],
+            [
+              0,
+              234
+            ]
+          ]
+        },
+        {
+          "path": "78_snow_04/snow_04_nor_gl_2k.jpg",
+          "bytes": 5815506,
+          "sha256": "099a0d76d4fca6dc49c297ff4b5d8e3128a3c2660fe901022070683e41550772",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_04/snow_04_nor_gl_2k.jpg",
+          "source_md5": "b79ca684d4eebd0035bced4e40bde153",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "nor_gl",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              255
+            ],
+            [
+              0,
+              255
+            ],
+            [
+              153,
+              255
+            ]
+          ]
+        },
+        {
+          "path": "78_snow_04/snow_04_arm_2k.jpg",
+          "bytes": 1014080,
+          "sha256": "de4199707ddae414d345f4e18c5a88e222edcdbb5db7d1acc3f5be7cc7d60627",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_04/snow_04_arm_2k.jpg",
+          "source_md5": "f5ad5ba7d90310cf2f698b8bb3ffe25f",
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "role": "arm",
+          "channels": "RGB",
+          "extrema": [
+            [
+              0,
+              246
+            ],
+            [
+              167,
+              255
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        }
+      ],
+      "name": "Snow 04",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/snow_04",
+      "catalog_triangles": null,
+      "type": 1,
+      "resolution": "2k",
+      "status": "downloaded",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "part": "PART_03"
+    }
+  ],
+  "procedural_numbers": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+  ],
+  "archives": [
+    {
+      "part": "PART_03",
+      "name": "NOWHERE_BELOW_ZERO_v0.1.4_PART_03_SNOW_ROADS_ICE.zip",
+      "bytes": 42716981,
+      "sha256": "8ed1df542348d76477f2ae143a114f3d98d3a961c5aece9ea984d8ef670aa2ec",
+      "entries": 35,
+      "uncompressed_bytes": 42806103,
+      "documents": {
+        "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "LICENSES/LICENSES.txt": "c9aa79e044282927c9d2fd6a6cdf8db2a8f7b8614b9b582264b9361c7acfbad0",
+        "MANIFEST.json": "22cd1602c5b56faa9c511893c584093ac1328f3b6fe111ffc988fc01943879fb",
+        "MASTER_MANIFEST.json": "7e16d5a9d5cc951903afd96eb1f1ea55817d900862c153e7d9942cbd146f5ffa",
+        "PROCEDURAL_79-85_RU.txt": "dbf0728c813c1837d38a990c5d753765378d2932ddae72ca99fcde6e068a13d8",
+        "QA_GODOT.txt": "b7abd82612e3e6235d82c120b7fb0e924844e047c09f038ba30f2decd79afa32",
+        "README_RU.txt": "97ac9be9c450fa11d2b5db0e4538c77a3da93750a3279bf3518136b50630a65f",
+        "SHA256SUMS.txt": "f803e1c799e3ac85a97c26140322b6b5997b0a4c6419643f540c72d40bb394cc",
+        "SOURCES.txt": "b77d556b31fb3dba94bd80258d84986cc484e0232bad30b54b984fcaf26e11cc"
+      }
+    },
+    {
+      "part": "PART_04",
+      "name": "NOWHERE_BELOW_ZERO_v0.1.4_PART_04_ARCHITECTURE_PBR.zip",
+      "bytes": 49088684,
+      "sha256": "95618d389a4fbc081ab33c1e28b79aeea9ffc75dcd66dff6fba19eab5a2d6a36",
+      "entries": 72,
+      "uncompressed_bytes": 49222811,
+      "documents": {
+        "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "LICENSES/LICENSES.txt": "c9aa79e044282927c9d2fd6a6cdf8db2a8f7b8614b9b582264b9361c7acfbad0",
+        "MANIFEST.json": "1dc993b727450a625a24637e9f410a8d5929561726039fc9d778bf9ecf7eec82",
+        "MASTER_MANIFEST.json": "7e16d5a9d5cc951903afd96eb1f1ea55817d900862c153e7d9942cbd146f5ffa",
+        "PROCEDURAL_79-85_RU.txt": "dbf0728c813c1837d38a990c5d753765378d2932ddae72ca99fcde6e068a13d8",
+        "QA_GODOT.txt": "b7abd82612e3e6235d82c120b7fb0e924844e047c09f038ba30f2decd79afa32",
+        "README_RU.txt": "97ac9be9c450fa11d2b5db0e4538c77a3da93750a3279bf3518136b50630a65f",
+        "SHA256SUMS.txt": "1a3ab3143adc8497152cc7ce35984e449bfe7451c4a273545c2d1a442f6bb19d",
+        "SOURCES.txt": "ed3820934cd04856568aae9c81135dd8cb5757677bd7092397446bd46569a7ea"
+      }
+    },
+    {
+      "part": "PART_05",
+      "name": "NOWHERE_BELOW_ZERO_v0.1.4_PART_05_VEGETATION_FOREST.zip",
+      "bytes": 10805186,
+      "sha256": "b252dd63367094d3ac18ea214bc6a49ebdce1b24526150b5b8850d33bf01aa38",
+      "entries": 18,
+      "uncompressed_bytes": 11156665,
+      "documents": {
+        "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "LICENSES/LICENSES.txt": "c9aa79e044282927c9d2fd6a6cdf8db2a8f7b8614b9b582264b9361c7acfbad0",
+        "MANIFEST.json": "92cb9fe5594eaa21f6ec8620522d85378a3df5d748f5d042b77bfa9b65c89d51",
+        "MASTER_MANIFEST.json": "7e16d5a9d5cc951903afd96eb1f1ea55817d900862c153e7d9942cbd146f5ffa",
+        "PROCEDURAL_79-85_RU.txt": "dbf0728c813c1837d38a990c5d753765378d2932ddae72ca99fcde6e068a13d8",
+        "QA_GODOT.txt": "b7abd82612e3e6235d82c120b7fb0e924844e047c09f038ba30f2decd79afa32",
+        "README_RU.txt": "97ac9be9c450fa11d2b5db0e4538c77a3da93750a3279bf3518136b50630a65f",
+        "SHA256SUMS.txt": "d8fa42fd9c2df9a9fb99c9f0707dc7de507880fdc85109c3c9c0e4c56ba102e5",
+        "SOURCES.txt": "b1a49b1fd6e18b6a25df3adab5b5cf3f2606dba58786ea4c6a67ce4944d6e63a"
+      }
+    },
+    {
+      "part": "PART_07",
+      "name": "NOWHERE_BELOW_ZERO_v0.1.4_PART_07_BUILDINGS_UTILITIES.zip",
+      "bytes": 7660840,
+      "sha256": "13495a370170a20da4fc40420b9bbb132ec6a9cdd02e3cb6065b4b74a1d00f84",
+      "entries": 23,
+      "uncompressed_bytes": 9045667,
+      "documents": {
+        "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "LICENSES/LICENSES.txt": "c9aa79e044282927c9d2fd6a6cdf8db2a8f7b8614b9b582264b9361c7acfbad0",
+        "MANIFEST.json": "9f74a41c5fe9afd0a374d24399a094ffb91b9a7a53de91ff289cc8159ba88f79",
+        "MASTER_MANIFEST.json": "7e16d5a9d5cc951903afd96eb1f1ea55817d900862c153e7d9942cbd146f5ffa",
+        "PROCEDURAL_79-85_RU.txt": "dbf0728c813c1837d38a990c5d753765378d2932ddae72ca99fcde6e068a13d8",
+        "QA_GODOT.txt": "b7abd82612e3e6235d82c120b7fb0e924844e047c09f038ba30f2decd79afa32",
+        "README_RU.txt": "97ac9be9c450fa11d2b5db0e4538c77a3da93750a3279bf3518136b50630a65f",
+        "SHA256SUMS.txt": "d52eb33fdbf60f2dcfbf9cc70d9b1ad74b730e061769d4227972165d502c1947",
+        "SOURCES.txt": "65338a1fd37e11f2d4426969bbe4c72b9730a27a59a370cb902e2a2d4890891f"
+      }
+    },
+    {
+      "part": "PART_08",
+      "name": "NOWHERE_BELOW_ZERO_v0.1.4_PART_08_HDRI_PROCEDURAL.zip",
+      "bytes": 8467139,
+      "sha256": "8c88fd4c94b4f32ebaf79dc05e12b4905fb797e793b4e501c8124a1bdf42ad15",
+      "entries": 11,
+      "uncompressed_bytes": 11921535,
+      "documents": {
+        "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "LICENSES/LICENSES.txt": "c9aa79e044282927c9d2fd6a6cdf8db2a8f7b8614b9b582264b9361c7acfbad0",
+        "MANIFEST.json": "9bf3f405db1932b9779d0259bdaf66b6a84933db20c11903d4d811f1c407a122",
+        "MASTER_MANIFEST.json": "7e16d5a9d5cc951903afd96eb1f1ea55817d900862c153e7d9942cbd146f5ffa",
+        "PROCEDURAL_79-85_RU.txt": "dbf0728c813c1837d38a990c5d753765378d2932ddae72ca99fcde6e068a13d8",
+        "QA_GODOT.txt": "b7abd82612e3e6235d82c120b7fb0e924844e047c09f038ba30f2decd79afa32",
+        "README_RU.txt": "97ac9be9c450fa11d2b5db0e4538c77a3da93750a3279bf3518136b50630a65f",
+        "SHA256SUMS.txt": "46c07f841e7f36e433ebc852d8bcf1882cb6e4c97f494b4a6df8caca0a093d8b",
+        "SOURCES.txt": "215e4ff431d9bf01e981ec6e53527722b0b2458c48b6be056df31f3af7dd69d7"
+      }
+    }
+  ],
+  "engine": "4.8.stable.official.6b1d9928d"
+}
