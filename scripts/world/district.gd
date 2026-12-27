@@ -16,6 +16,7 @@ var transmission: AudioStreamPlayer3D
 var lights: Array[Node]
 var preview := true
 var last_prompt := ""
+var surfaces := ExteriorPalette.new()
 var exterior := Node3D.new()
 var landing := Node3D.new()
 var furniture := Node3D.new()
@@ -25,7 +26,7 @@ func _ready() -> void:
 	add_child(landing)
 	add_child(furniture)
 	var kit := DistrictKit.new(exterior,player)
-	Street.new(kit)
+	Street.new(kit,surfaces)
 	Apartment.new(kit,landing,furniture)
 	kit.flush()
 	fixtures = kit.fixtures
@@ -49,6 +50,7 @@ func update_visibility(z: float) -> void:
 	# Leave shared walls and the two moving door leaves visible from either side.
 	var entry_open := fixtures.entry.on or fixtures.entry.moving
 	var flat_open := fixtures.flat.on or fixtures.flat.moving
+	surfaces.view_from_flat(z < -6.94)
 	exterior.visible = z > -6.5 or (flat_open and entry_open)
 	landing.visible = z < 0.1 or entry_open
 	furniture.visible = z < -6.4 or (landing.visible and flat_open)
@@ -105,6 +107,7 @@ func _physics_process(_dt: float) -> void:
 
 func apply(p: Dictionary) -> void:
 	weather.apply(p)
+	surfaces.apply(p.profile)
 	player.eye.fov = p.fov
 	player.eye.far = [42,60,82][p.profile]
 	player.beam.shadow_enabled = p.shadows == 2
