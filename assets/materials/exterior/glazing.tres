@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/materials/exterior/glazing/glass.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://assets/materials/exterior/glazing/glow.jpg" id="2"]
+
+[resource]
+resource_name = "ext_glazing"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+metallic_specular = 0.21
+roughness = 0.48
+emission_enabled = true
+emission_texture = ExtResource("2")
+emission_energy_multiplier = 1.03

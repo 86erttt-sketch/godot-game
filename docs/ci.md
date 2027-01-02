@@ -24,7 +24,7 @@ gh secret set DEBUG_KEY_PASSWORD
 До первого push можно настроить секреты после создания репозитория; первый Android run без секретов закономерно завершится ошибкой. После настройки запусти gbuild.
 
 ## Параметры экспорта
-Пакет com.nowhere.belowzero, версия 0.1.3, код 4, ARM64. Сохраняйте идентификатор и ключ для обновлений.
+Пакет com.nowhere.belowzero, версия 0.1.4 Stage 01 Preview, код 5, ARM64. Сохраняйте идентификатор и ключ для обновлений.
 Секреты не должны появляться в export_presets.cfg; Godot использует переменные окружения при экспорте.
 
 ## Смена версии движка
@@ -37,3 +37,7 @@ gh secret set DEBUG_KEY_PASSWORD
 - https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html
 - https://github.com/godotengine/godot-builds/releases
 - https://cli.github.com/manual/gh_run_download
+
+## Проверка кандидата
+
+После экспорта и проверки подписи Android workflow сравнивает `commit.txt` с ревизией checkout, сверяет пакет, код, версию и единственную ABI по `aapt2`, проверяет `SHA256SUMS` и запускает `python3 tools/check_part3.py dist/game-debug.apk`. При смене версии обновляйте значения также в этом шаге и в `tools/validate_kit.py`. Экспорт остаётся доступен через ручной запуск на доверенной ветке и после push в main.

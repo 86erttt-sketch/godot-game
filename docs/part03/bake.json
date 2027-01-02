@@ -1,0 +1,758 @@
+{
+  "ruts": {
+    "size": [
+      1536,
+      2048
+    ],
+    "metres": [
+      7.2,
+      10
+    ],
+    "normal": 0.59,
+    "specular": 0.34,
+    "inputs": {
+      "18_Snow006/Snow006_1K-JPG_Color.jpg": [
+        18,
+        "color",
+        "bf29965ab1e05abf3fdc7f103a2338a1ad454ac49d8ba2b766023bd1b91a64ec"
+      ],
+      "18_Snow006/Snow006_1K-JPG_NormalGL.jpg": [
+        18,
+        "gl",
+        "6fe9ba49ce22b243a9c26d1aa7efe73455c782a75a18cdf2cc1be435a505b018"
+      ],
+      "18_Snow006/Snow006_1K-JPG_Roughness.jpg": [
+        18,
+        "r",
+        "dc51a768a2fe83f4c52aed680edc79000bcd51c847e3c887d2a64354013388a4"
+      ],
+      "18_Snow006/Snow006_1K-JPG_AmbientOcclusion.jpg": [
+        18,
+        "ao",
+        "949466be6c4ab509e356a7aaf4cc4379189b20acf4f2029c891fab8cea183cbe"
+      ],
+      "78_snow_04/snow_04_diff_2k.jpg": [
+        78,
+        "color",
+        "55c177721e73bce85642115034f51c9116e2ed99911b465433fb55f07cc3e91f"
+      ],
+      "78_snow_04/snow_04_nor_gl_2k.jpg": [
+        78,
+        "gl",
+        "099a0d76d4fca6dc49c297ff4b5d8e3128a3c2660fe901022070683e41550772"
+      ],
+      "78_snow_04/snow_04_arm_2k.jpg": [
+        78,
+        "arm",
+        "de4199707ddae414d345f4e18c5a88e222edcdbb5db7d1acc3f5be7cc7d60627"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_Color.jpg": [
+        22,
+        "color",
+        "647e31a384276f0410e1d569a233598cfcb5542f441be10a68f38126e33b2058"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_NormalGL.jpg": [
+        22,
+        "gl",
+        "07414fdb68cbf7977f3e24da03e5e7bc25a681b70946b9c94eede787692c4ebc"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_Roughness.jpg": [
+        22,
+        "r",
+        "edb671e0ac9fb49e77a0bfdd9252b3826ca64aac526557d0f4501220c8051ec5"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_AmbientOcclusion.jpg": [
+        22,
+        "ao",
+        "044d294d0e1e1925b4ba5b3a73af2b32129529e700710d88eaebe7fe9ffc7867"
+      ],
+      "06_road_damaged/road_damaged_diff_2k.jpg": [
+        6,
+        "color",
+        "07e5d5424365d512a297a0610cb53d1a4ab0b66b1accfd027076baa570b72dd3"
+      ],
+      "06_road_damaged/road_damaged_nor_gl_2k.jpg": [
+        6,
+        "gl",
+        "78fa83e74f9f6de92eeb7badeb05aac470e88b5bb75f58da2e7a9ca54cfb80cb"
+      ],
+      "06_road_damaged/road_damaged_arm_2k.jpg": [
+        6,
+        "arm",
+        "8fb977ce2e6d07542864c861a1c06d8a132b3828152d60b98558432e06ac2068"
+      ],
+      "29_Ice002/Ice002_1K-JPG_Color.jpg": [
+        29,
+        "color",
+        "9aa010f0fa4e01a982e593eb5b06f82671acc9023a67d9451bbc94cacd7ef44c"
+      ],
+      "29_Ice002/Ice002_1K-JPG_NormalGL.jpg": [
+        29,
+        "gl",
+        "f2c190e341fede5bec99c86757529e4df387dba8a1ab8127bcc85b7ed528a018"
+      ],
+      "29_Ice002/Ice002_1K-JPG_Roughness.jpg": [
+        29,
+        "r",
+        "52a806348c7ddb23f201e4c1fc677e33914f0921ba7253163533daee3c4de121"
+      ],
+      "02_snow_03/snow_03_diff_2k.jpg": [
+        2,
+        "color",
+        "5ea976f2bcfaebff4b725e4ca1fc02d4ffd9f5c2f972cb7ff10473991bf390f7"
+      ],
+      "02_snow_03/snow_03_nor_gl_2k.jpg": [
+        2,
+        "gl",
+        "b4db0799b1130a7b44eb9f8d24ce1768f144de953c1394ea30fcb3b69da1c9dc"
+      ],
+      "02_snow_03/snow_03_arm_2k.jpg": [
+        2,
+        "arm",
+        "3c46bfab5849e86d9ecb018e9b3ec6ec1a0010f7636c34e94dc27a4d7de76301"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/ruts/ruts_color.jpg",
+        "sha256": "ade7b0ba01da32f6bdd48fe4822489d13d9c986f51e6bfb776254f891b5b7026"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/ruts/ruts_nor_gl.jpg",
+        "sha256": "70ab22fd4d0fbaa41df6e26b77b0b28de91f4931b5b7882597c27c1f0b7fd1a4"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/ruts/ruts_arm.jpg",
+        "sha256": "1cf3055650cb2141fe69085a1bc602c687668e389372acfc63743d8c2a631c03"
+      }
+    }
+  },
+  "pavement": {
+    "size": [
+      1024,
+      1536
+    ],
+    "metres": [
+      4.2,
+      6.15
+    ],
+    "normal": 0.38,
+    "specular": 0.3,
+    "inputs": {
+      "18_Snow006/Snow006_1K-JPG_Color.jpg": [
+        18,
+        "color",
+        "bf29965ab1e05abf3fdc7f103a2338a1ad454ac49d8ba2b766023bd1b91a64ec"
+      ],
+      "18_Snow006/Snow006_1K-JPG_NormalGL.jpg": [
+        18,
+        "gl",
+        "6fe9ba49ce22b243a9c26d1aa7efe73455c782a75a18cdf2cc1be435a505b018"
+      ],
+      "18_Snow006/Snow006_1K-JPG_Roughness.jpg": [
+        18,
+        "r",
+        "dc51a768a2fe83f4c52aed680edc79000bcd51c847e3c887d2a64354013388a4"
+      ],
+      "18_Snow006/Snow006_1K-JPG_AmbientOcclusion.jpg": [
+        18,
+        "ao",
+        "949466be6c4ab509e356a7aaf4cc4379189b20acf4f2029c891fab8cea183cbe"
+      ],
+      "29_Ice002/Ice002_1K-JPG_Color.jpg": [
+        29,
+        "color",
+        "9aa010f0fa4e01a982e593eb5b06f82671acc9023a67d9451bbc94cacd7ef44c"
+      ],
+      "29_Ice002/Ice002_1K-JPG_NormalGL.jpg": [
+        29,
+        "gl",
+        "f2c190e341fede5bec99c86757529e4df387dba8a1ab8127bcc85b7ed528a018"
+      ],
+      "29_Ice002/Ice002_1K-JPG_Roughness.jpg": [
+        29,
+        "r",
+        "52a806348c7ddb23f201e4c1fc677e33914f0921ba7253163533daee3c4de121"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_Color.jpg": [
+        24,
+        "color",
+        "d374e274b7a000304e8530ad7171d534e7eb6b766c7a0038bfe8bd7e086d717e"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_NormalGL.jpg": [
+        24,
+        "gl",
+        "57f18cfd67763a767db13a4fb1eac4abb9a845477264e3ff301826868e6476f3"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_Roughness.jpg": [
+        24,
+        "r",
+        "5abac59dab9370de6f80f659031e4d2478bffdaedc59696d37a84bcd12311ac2"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_AmbientOcclusion.jpg": [
+        24,
+        "ao",
+        "93a76cffb44f7a5a3cfa054dcd5ca9d204549eb5c2cb0d22d7426a49f02934cc"
+      ],
+      "02_snow_03/snow_03_diff_2k.jpg": [
+        2,
+        "color",
+        "5ea976f2bcfaebff4b725e4ca1fc02d4ffd9f5c2f972cb7ff10473991bf390f7"
+      ],
+      "02_snow_03/snow_03_nor_gl_2k.jpg": [
+        2,
+        "gl",
+        "b4db0799b1130a7b44eb9f8d24ce1768f144de953c1394ea30fcb3b69da1c9dc"
+      ],
+      "02_snow_03/snow_03_arm_2k.jpg": [
+        2,
+        "arm",
+        "3c46bfab5849e86d9ecb018e9b3ec6ec1a0010f7636c34e94dc27a4d7de76301"
+      ],
+      "78_snow_04/snow_04_diff_2k.jpg": [
+        78,
+        "color",
+        "55c177721e73bce85642115034f51c9116e2ed99911b465433fb55f07cc3e91f"
+      ],
+      "78_snow_04/snow_04_nor_gl_2k.jpg": [
+        78,
+        "gl",
+        "099a0d76d4fca6dc49c297ff4b5d8e3128a3c2660fe901022070683e41550772"
+      ],
+      "78_snow_04/snow_04_arm_2k.jpg": [
+        78,
+        "arm",
+        "de4199707ddae414d345f4e18c5a88e222edcdbb5db7d1acc3f5be7cc7d60627"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_Color.jpg": [
+        22,
+        "color",
+        "647e31a384276f0410e1d569a233598cfcb5542f441be10a68f38126e33b2058"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_NormalGL.jpg": [
+        22,
+        "gl",
+        "07414fdb68cbf7977f3e24da03e5e7bc25a681b70946b9c94eede787692c4ebc"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_Roughness.jpg": [
+        22,
+        "r",
+        "edb671e0ac9fb49e77a0bfdd9252b3826ca64aac526557d0f4501220c8051ec5"
+      ],
+      "22_Asphalt021/Asphalt021_1K-JPG_AmbientOcclusion.jpg": [
+        22,
+        "ao",
+        "044d294d0e1e1925b4ba5b3a73af2b32129529e700710d88eaebe7fe9ffc7867"
+      ],
+      "06_road_damaged/road_damaged_diff_2k.jpg": [
+        6,
+        "color",
+        "07e5d5424365d512a297a0610cb53d1a4ab0b66b1accfd027076baa570b72dd3"
+      ],
+      "06_road_damaged/road_damaged_nor_gl_2k.jpg": [
+        6,
+        "gl",
+        "78fa83e74f9f6de92eeb7badeb05aac470e88b5bb75f58da2e7a9ca54cfb80cb"
+      ],
+      "06_road_damaged/road_damaged_arm_2k.jpg": [
+        6,
+        "arm",
+        "8fb977ce2e6d07542864c861a1c06d8a132b3828152d60b98558432e06ac2068"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/pavement/pavement_color.jpg",
+        "sha256": "1bff19ea17573e0a427c7f264ebfc87cbbcfd62940720dd80a7b95104625db46"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/pavement/pavement_nor_gl.jpg",
+        "sha256": "7e4913e5191cdc8df6119087709ec1f39413b12c71a544ad5d20cbc0ea2bf0d2"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/pavement/pavement_arm.jpg",
+        "sha256": "0d4950b8ea60ff406c327ba3741172004309b36aa3c2b7750d2484e025b4b425"
+      }
+    }
+  },
+  "powder": {
+    "size": [
+      1024,
+      1024
+    ],
+    "metres": [
+      2.78,
+      2.78
+    ],
+    "normal": 0.23,
+    "specular": 0.18,
+    "inputs": {
+      "02_snow_03/snow_03_diff_2k.jpg": [
+        2,
+        "color",
+        "5ea976f2bcfaebff4b725e4ca1fc02d4ffd9f5c2f972cb7ff10473991bf390f7"
+      ],
+      "02_snow_03/snow_03_nor_gl_2k.jpg": [
+        2,
+        "gl",
+        "b4db0799b1130a7b44eb9f8d24ce1768f144de953c1394ea30fcb3b69da1c9dc"
+      ],
+      "02_snow_03/snow_03_arm_2k.jpg": [
+        2,
+        "arm",
+        "3c46bfab5849e86d9ecb018e9b3ec6ec1a0010f7636c34e94dc27a4d7de76301"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/powder/powder_color.jpg",
+        "sha256": "057229a8c371819d552936d6451530100eb35f87005a0d8f479c25d7e482a51c"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/powder/powder_nor_gl.jpg",
+        "sha256": "18805b44969f515a9e1f9539e1ab2e4ff1745b66f8c739accdb73ae135a7e932"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/powder/powder_arm.jpg",
+        "sha256": "9b7ddc114961cbc55ff18eea1444b3e147c7caa29056e83b6dad59cca84fc3ac"
+      }
+    }
+  },
+  "panels": {
+    "size": [
+      2048,
+      1536
+    ],
+    "metres": [
+      8,
+      6
+    ],
+    "normal": 0.61,
+    "specular": 0.21,
+    "inputs": {
+      "08_precast_concrete_wall/precast_concrete_wall_diff_2k.jpg": [
+        8,
+        "color",
+        "0558dbb8fb0ad824249069b44ac31f0ae2d31c25151d7c84b369648483cc9e7e"
+      ],
+      "08_precast_concrete_wall/precast_concrete_wall_nor_gl_2k.jpg": [
+        8,
+        "gl",
+        "cc1cde561b91259d8dcd9a8e615f4417b4939feba6bd96853ab9434a80735c84"
+      ],
+      "08_precast_concrete_wall/precast_concrete_wall_arm_2k.jpg": [
+        8,
+        "arm",
+        "b24960a33b7df4f840cb3142e2e0fffbda7c2797da37cbc38ee4a85a47436040"
+      ],
+      "38_dirty_concrete/dirty_concrete_diff_1k.jpg": [
+        38,
+        "color",
+        "322c588a5e883c27743c9555833ca3c4e95fbb20796a81559bb082a94569ce2c"
+      ],
+      "38_dirty_concrete/dirty_concrete_nor_gl_1k.jpg": [
+        38,
+        "gl",
+        "9a22ecfaa7e84544790bb908e1b9cba7da69a4aebb62d992465a2f67348a865a"
+      ],
+      "38_dirty_concrete/dirty_concrete_arm_1k.jpg": [
+        38,
+        "arm",
+        "294874a571936c86d6bd29f2f73e279be7daaa4d1f4da26c733046ad0b9dba2d"
+      ],
+      "09_grey_plaster_03/grey_plaster_03_diff_1k.jpg": [
+        9,
+        "color",
+        "b0952ccabee3f68a1962684a8bc2fe64101b92e569cfd13cf1d8c11b65f395d9"
+      ],
+      "09_grey_plaster_03/grey_plaster_03_nor_gl_1k.jpg": [
+        9,
+        "gl",
+        "801b002ad7a8872cc998080f9a0345b68e49708c09570050e09e1e0fb3af161d"
+      ],
+      "09_grey_plaster_03/grey_plaster_03_arm_1k.jpg": [
+        9,
+        "arm",
+        "6a474794dc56b1906e993d550338c48864279bcc60ea3be35fd2373b64333ba9"
+      ],
+      "39_Leaking001/Leaking001_1K-PNG_Opacity.png": [
+        39,
+        "mask",
+        "8ff2a278e6089499341c6a93b7f7f426f5f5a4ce2c4bd652704d6d5ff2b14d8a"
+      ],
+      "40_Leaking009/Leaking009_1K-PNG_Opacity.png": [
+        40,
+        "mask",
+        "733b99265768a0f9403798ad7bf501608596baec38953ba69f35a95ce29ce26e"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/panels/panels_color.jpg",
+        "sha256": "faa1d2e9a2b52fc6cf621812cda7848c4609f4b510b83435ef28ed51422e748c"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/panels/panels_nor_gl.jpg",
+        "sha256": "1f5fc1489ae97431c8bb2a010c29ff6fde3b1d86bc196dd71a0d2b63bfb26f48"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/panels/panels_arm.jpg",
+        "sha256": "bf22c2e400b92d18b1e4f2e84812d20dd8128160f10b8868eafbf3638ce094a2"
+      }
+    }
+  },
+  "base": {
+    "size": [
+      1024,
+      512
+    ],
+    "metres": [
+      3.6,
+      1.8
+    ],
+    "normal": 0.44,
+    "specular": 0.27,
+    "inputs": {
+      "38_dirty_concrete/dirty_concrete_diff_1k.jpg": [
+        38,
+        "color",
+        "322c588a5e883c27743c9555833ca3c4e95fbb20796a81559bb082a94569ce2c"
+      ],
+      "38_dirty_concrete/dirty_concrete_nor_gl_1k.jpg": [
+        38,
+        "gl",
+        "9a22ecfaa7e84544790bb908e1b9cba7da69a4aebb62d992465a2f67348a865a"
+      ],
+      "38_dirty_concrete/dirty_concrete_arm_1k.jpg": [
+        38,
+        "arm",
+        "294874a571936c86d6bd29f2f73e279be7daaa4d1f4da26c733046ad0b9dba2d"
+      ],
+      "40_Leaking009/Leaking009_1K-PNG_Opacity.png": [
+        40,
+        "mask",
+        "733b99265768a0f9403798ad7bf501608596baec38953ba69f35a95ce29ce26e"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/base/base_color.jpg",
+        "sha256": "b07618d4c87b789b89c20a61602f4526c3a2682989f67291e943ffab05f4e450"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/base/base_nor_gl.jpg",
+        "sha256": "bee713e4d77f4b14838b8033dba76560e8c24151cb19c78ca4276134b66b5d40"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/base/base_arm.jpg",
+        "sha256": "72a9a6bca12076c70915738ceb5dacff4e9f2c5b588c6075ceb34005c0ff87d3"
+      }
+    }
+  },
+  "render": {
+    "size": [
+      1024,
+      1024
+    ],
+    "metres": [
+      2.75,
+      2.75
+    ],
+    "normal": 0.49,
+    "specular": 0.26,
+    "inputs": {
+      "09_grey_plaster_03/grey_plaster_03_diff_1k.jpg": [
+        9,
+        "color",
+        "b0952ccabee3f68a1962684a8bc2fe64101b92e569cfd13cf1d8c11b65f395d9"
+      ],
+      "09_grey_plaster_03/grey_plaster_03_nor_gl_1k.jpg": [
+        9,
+        "gl",
+        "801b002ad7a8872cc998080f9a0345b68e49708c09570050e09e1e0fb3af161d"
+      ],
+      "09_grey_plaster_03/grey_plaster_03_arm_1k.jpg": [
+        9,
+        "arm",
+        "6a474794dc56b1906e993d550338c48864279bcc60ea3be35fd2373b64333ba9"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/render/render_color.jpg",
+        "sha256": "4035c08f513b6ac98218bb9ca53ec76e8f1e06ca32f1803a55f34722fe76e096"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/render/render_nor_gl.jpg",
+        "sha256": "d9052ee82379fdb9de6a5e2360eb9bb01dc283643576844719ce09412b99adf7"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/render/render_arm.jpg",
+        "sha256": "76c59009ef7097d293e79d5172a2d3f9c9099ab7e29bd5d183b69fde32fb9ef6"
+      }
+    }
+  },
+  "redbrick": {
+    "size": [
+      512,
+      512
+    ],
+    "metres": [
+      2.96,
+      3.15
+    ],
+    "normal": 0.49,
+    "specular": 0.24,
+    "inputs": {
+      "10_red_bricks_04/red_bricks_04_diff_1k.jpg": [
+        10,
+        "color",
+        "c3a51662fd3e859242d949843e88e8ca7ae50dd3bb57c4cad5b544d0a16111cd"
+      ],
+      "10_red_bricks_04/red_bricks_04_nor_gl_1k.jpg": [
+        10,
+        "gl",
+        "cb9d3da93ef192ddbe5f649b15bd940fe2631bb8715002ff31a0f19294b354da"
+      ],
+      "10_red_bricks_04/red_bricks_04_arm_1k.jpg": [
+        10,
+        "arm",
+        "cd09ad1d86122a5eae9c18034025be95664ba031ac2739cc34371efe112fd69b"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/redbrick/redbrick_color.jpg",
+        "sha256": "8574c89d513666b12205042c9fe9a296de12a6b11c65b2a26836af12dcffd16e"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/redbrick/redbrick_nor_gl.jpg",
+        "sha256": "49d9c1297c665ff1a9591ebdf14077a313e57908ac72d77d742c1665c08411ab"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/redbrick/redbrick_arm.jpg",
+        "sha256": "634701f11176d58bab1199fb291e74602d897393f5bb35300a309d0613b865b7"
+      }
+    }
+  },
+  "wear": {
+    "size": [
+      512,
+      512
+    ],
+    "metres": [
+      1.1,
+      1.1
+    ],
+    "normal": 0.62,
+    "specular": 0.31,
+    "inputs": {
+      "14_rusty_metal_05/rusty_metal_05_diff_1k.jpg": [
+        14,
+        "color",
+        "c48e9064ef1a1a1f745c605669adfac9391980c31a68f4f06808a2ab25aeaca8"
+      ],
+      "14_rusty_metal_05/rusty_metal_05_nor_gl_1k.jpg": [
+        14,
+        "gl",
+        "065502cb4ab8f403ac59b42c081a0833277842f71032d692d387f8b3ee21ae97"
+      ],
+      "14_rusty_metal_05/rusty_metal_05_arm_1k.jpg": [
+        14,
+        "arm",
+        "51654e02097ad58e50f29c2b1f215603e9cb6355ea6b07e566fa50526e8a3997"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/wear/wear_color.jpg",
+        "sha256": "3a6a13f13ab3ed405e814e1909abb7013ff99868680d6fa46e5a12e382022ca9"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/wear/wear_nor_gl.jpg",
+        "sha256": "fd70db48f335bab6a4692ddf93ddc63e9abd8291d5b17ecfc04c662ab4fb76ff"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/wear/wear_arm.jpg",
+        "sha256": "36af7a7dca4f2eb755adfc11ab51ac9bb57500d915f42fce5055a7a7fd4c0cf6"
+      }
+    }
+  },
+  "paintbrick": {
+    "size": [
+      512,
+      512
+    ],
+    "metres": [
+      1.9,
+      1.49
+    ],
+    "normal": 0.46,
+    "specular": 0.22,
+    "inputs": {
+      "15_painted_worn_brick/painted_worn_brick_diff_1k.jpg": [
+        15,
+        "color",
+        "8076bf7b7129979349dfdd97a02e1ab7f8b0c51f51a2ebc0181e3af78b2278ac"
+      ],
+      "15_painted_worn_brick/painted_worn_brick_nor_gl_1k.jpg": [
+        15,
+        "gl",
+        "a79f32b0fbcd02f20a1fbc873901a84b9d68eaafd220ab333001d0285cee524c"
+      ],
+      "15_painted_worn_brick/painted_worn_brick_arm_1k.jpg": [
+        15,
+        "arm",
+        "30cafcf3c51b4fdeeb7375ca5a1257150a04c78b130ac61902504a297ebb378e"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/paintbrick/paintbrick_color.jpg",
+        "sha256": "19fa9f747899071ff577baf4e26fed16a80bbdc2c65d003a4adb03f009aa0b85"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/paintbrick/paintbrick_nor_gl.jpg",
+        "sha256": "63a0d3f04fc9ee45c9217a588dd9f29364f2a68816c6bba06db3e2c64f98e15f"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/paintbrick/paintbrick_arm.jpg",
+        "sha256": "af20aaa417b4db837a0fe315be21539d32f6f80b663025f1b2af01fbe3186a6a"
+      }
+    }
+  },
+  "sheet": {
+    "size": [
+      512,
+      512
+    ],
+    "metres": [
+      2.15,
+      2.15
+    ],
+    "normal": 0.73,
+    "specular": 0.33,
+    "inputs": {
+      "16_corrugated_iron_02/corrugated_iron_02_diff_1k.jpg": [
+        16,
+        "color",
+        "7a7b43099d015c1b08ebb175da5965caeae44b86de65a727b3fffa20a7c69a93"
+      ],
+      "16_corrugated_iron_02/corrugated_iron_02_nor_gl_1k.jpg": [
+        16,
+        "gl",
+        "9743c93668689c36a67e9c4dc8d6a0870fe91202f82dcdaf70ddc330c12f9ecb"
+      ],
+      "16_corrugated_iron_02/corrugated_iron_02_arm_1k.jpg": [
+        16,
+        "arm",
+        "da4197f5b3e199ef693082836ca803f9d5cad2b4998a1c1c3dc4ac384f93a890"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/sheet/sheet_color.jpg",
+        "sha256": "0ba57d944f8d89f6d82dca1d3d7115c9c38a292a431161bbf5c02b5a7c5f27c9"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/sheet/sheet_nor_gl.jpg",
+        "sha256": "205493ebad5a2f49f5c614e119ae02861f2a09b810bd820ffdd2e6b21f80a638"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/sheet/sheet_arm.jpg",
+        "sha256": "8462d696134e3168d7ab22cb294764aa7c5f9c4d732e4060814b67cd180f2295"
+      }
+    }
+  },
+  "cement": {
+    "size": [
+      512,
+      512
+    ],
+    "metres": [
+      1.6,
+      1.6
+    ],
+    "normal": 0.4,
+    "specular": 0.28,
+    "inputs": {
+      "24_Concrete031/Concrete031_1K-JPG_Color.jpg": [
+        24,
+        "color",
+        "d374e274b7a000304e8530ad7171d534e7eb6b766c7a0038bfe8bd7e086d717e"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_NormalGL.jpg": [
+        24,
+        "gl",
+        "57f18cfd67763a767db13a4fb1eac4abb9a845477264e3ff301826868e6476f3"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_Roughness.jpg": [
+        24,
+        "r",
+        "5abac59dab9370de6f80f659031e4d2478bffdaedc59696d37a84bcd12311ac2"
+      ],
+      "24_Concrete031/Concrete031_1K-JPG_AmbientOcclusion.jpg": [
+        24,
+        "ao",
+        "93a76cffb44f7a5a3cfa054dcd5ca9d204549eb5c2cb0d22d7426a49f02934cc"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/cement/cement_color.jpg",
+        "sha256": "3024fa620b34b6e83e893da2139b93e182a894eadaa0167a8bf666915becee99"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/cement/cement_nor_gl.jpg",
+        "sha256": "5f15039a90272150c716783d97b401e835008b943064d76d5eeb477b5a6c33e1"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/cement/cement_arm.jpg",
+        "sha256": "bae46a24f224dd35ca6a8701cd2ea3a32864151f7620e828fccec984a111c10c"
+      }
+    }
+  },
+  "boards": {
+    "size": [
+      392,
+      512
+    ],
+    "metres": [
+      1.3,
+      1.7
+    ],
+    "normal": 0.44,
+    "specular": 0.26,
+    "inputs": {
+      "35_Planks001/Planks001_1K-JPG_Color.jpg": [
+        35,
+        "color",
+        "f03e844a65a92d1902aa3b39fdfa31894a934e8deffbdeb4b25e82ff86221a38"
+      ],
+      "35_Planks001/Planks001_1K-JPG_NormalGL.jpg": [
+        35,
+        "gl",
+        "b7dba9d94bfc21299521d2c86f11e09a88f674e15451abdd22e6e27983bb6671"
+      ],
+      "35_Planks001/Planks001_1K-JPG_Roughness.jpg": [
+        35,
+        "r",
+        "6b8fc7431720041c0d8ac75bc993b49f3f9b7fc0ff3db68254719d3dd2499a70"
+      ]
+    },
+    "maps": {
+      "color": {
+        "file": "assets/materials/exterior/boards/boards_color.jpg",
+        "sha256": "712d5e4530adb49917292c65887ef071ec9bdbc708706024999f121e3afccaff"
+      },
+      "nor_gl": {
+        "file": "assets/materials/exterior/boards/boards_nor_gl.jpg",
+        "sha256": "444dba576eda00b523470cab493b50b0c00bdf2f7fbb0186e6e436fe929283d5"
+      },
+      "arm": {
+        "file": "assets/materials/exterior/boards/boards_arm.jpg",
+        "sha256": "2f5520bd6e18ebde52fe8b79340ebeb3ae4139edd4d9f4dba50af571545b0d78"
+      }
+    }
+  }
+}

@@ -65,7 +65,13 @@ def main():
         return 1
     if not run(base + ["--script", "res://tests/part02_regression.gd"], marker="NBZ_PART02_PASS"):
         return 1
-    print("PASS: import, GDScript, boot, smoke, Part 01 and Part 02. GPU/Android not tested.")
+    if not run([sys.executable, "tools/check_part3.py"], marker="NBZ_PART03_SOURCES_PASS"):
+        return 1
+    if not run(base + ["--script", "res://tests/part03_exterior_resources.gd"], marker="NBZ_PART03_RESOURCES_PASS"):
+        return 1
+    if not run(base + ["--fixed-fps", "60", "--script", "res://tests/part03_exterior_regression.gd"], marker="NBZ_PART03_REGRESSION_PASS"):
+        return 1
+    print("PASS: import, GDScript, boot, smoke and Parts 01–03. GPU/Android not tested.")
     return 0
 
 if __name__ == "__main__":
