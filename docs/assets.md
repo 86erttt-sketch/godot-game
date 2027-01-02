@@ -36,3 +36,31 @@
 | [wooden_table_02](https://polyhaven.com/a/wooden_table_02) | Serhii Khromov | 196 | В игре |
 | [cassette_player](https://polyhaven.com/a/cassette_player) | Oday Abuzaeed | 4830 | Только проверка |
 | [vintage_radio_transceiver](https://polyhaven.com/a/vintage_radio_transceiver) | Mateusz Sadek | 42350 | Только проверка |
+
+## Северный-17 · v0.1.4 Stage 01 Preview
+
+Поставка проверена 27 декабря 2026 г. Из 28 полученных позиций 17 участвуют в материалах. Для них действует [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Реестр с хешами и лицензиями](part03/manifest.json) связывает номера со списком [исходных файлов](part03/source_inventory.json) и [производными картами](part03/bake.json). В таблице приведены имена материалов из `assets/materials/exterior/`.
+
+| № | Источник | Автор или издатель | Материалы |
+|---|---|---|---|
+| 02 | [Snow 03](https://polyhaven.com/a/snow_03) | Rob Tuytel | ruts, pavement, powder |
+| 06 | [Road Damaged](https://polyhaven.com/a/road_damaged) | Dimitrios Savva | ruts, pavement |
+| 08 | [Precast Concrete Wall](https://polyhaven.com/a/precast_concrete_wall) | Dimitrios Savva | panels |
+| 09 | [Grey Plaster 03](https://polyhaven.com/a/grey_plaster_03) | Rob Tuytel | panels, render |
+| 10 | [Red Bricks 04](https://polyhaven.com/a/red_bricks_04) | Rob Tuytel | redbrick |
+| 14 | [Rusty Metal 05](https://polyhaven.com/a/rusty_metal_05) | Amal Kumar | wear |
+| 15 | [Painted Worn Brick](https://polyhaven.com/a/painted_worn_brick) | Dimitrios Savva | paintbrick |
+| 16 | [Corrugated Iron 02](https://polyhaven.com/a/corrugated_iron_02) | Jenelle van Heerden, Sergej Majboroda | sheet |
+| 18 | [Snow 006](https://ambientcg.com/a/Snow006) | ambientCG | ruts, pavement |
+| 22 | [Asphalt 021](https://ambientcg.com/a/Asphalt021) | ambientCG | ruts, pavement |
+| 24 | [Concrete 031](https://ambientcg.com/a/Concrete031) | ambientCG | pavement, cement |
+| 29 | [Ice 002](https://ambientcg.com/a/Ice002) | ambientCG | ruts, pavement |
+| 35 | [Planks 001](https://ambientcg.com/a/Planks001) | ambientCG | boards |
+| 38 | [Dirty Concrete](https://polyhaven.com/a/dirty_concrete) | Rob Tuytel | panels, base |
+| 39 | [Leaking 001](https://ambientcg.com/a/Leaking001) | ambientCG | panels |
+| 40 | [Leaking 009](https://ambientcg.com/a/Leaking009) | ambientCG | panels, base |
+| 78 | [Snow 04](https://polyhaven.com/a/snow_04) | Rob Tuytel | ruts, pavement |
+
+У ambientCG в поставке указан издатель. Личного авторства архивы не сообщают. Две текстуры окон созданы специально для игры с помощью `tools/bake_glazing.py`. Остальные игровые карты этапа запекаются из проверенных исходников через `tools/bake_exterior.py`. Оригинальные файлы и промежуточные каталоги в сборку не входят.
+
+Ресурсы 11, 12, 32, 34, 37, 42, 52, 53, 55, 76 и 77 остались в поставке. [Аудит моделей и HDRI](part03/source_audit.md) описывает замечания к материалам и геометрии. Для 12 недоступных позиций хранятся только метаданные.
