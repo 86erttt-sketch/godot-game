@@ -115,15 +115,15 @@
     "maps": {
       "color": {
         "file": "assets/materials/exterior/ruts/ruts_color.jpg",
-        "sha256": "2c599d54a89935db348de9cbb28640c45b62721edaaf0f8b860969b87cb98c96"
+        "sha256": "ade7b0ba01da32f6bdd48fe4822489d13d9c986f51e6bfb776254f891b5b7026"
       },
       "nor_gl": {
         "file": "assets/materials/exterior/ruts/ruts_nor_gl.jpg",
-        "sha256": "b88aedc4f6f9a2f555f15df320bce5a32bff62e327d490181820359fb219433a"
+        "sha256": "70ab22fd4d0fbaa41df6e26b77b0b28de91f4931b5b7882597c27c1f0b7fd1a4"
       },
       "arm": {
         "file": "assets/materials/exterior/ruts/ruts_arm.jpg",
-        "sha256": "0d927babb330ec2427b810f56c9ea3a85f060d298ac18d111975f98968fe7a39"
+        "sha256": "1cf3055650cb2141fe69085a1bc602c687668e389372acfc63743d8c2a631c03"
       }
     }
   },
@@ -263,15 +263,15 @@
     "maps": {
       "color": {
         "file": "assets/materials/exterior/pavement/pavement_color.jpg",
-        "sha256": "eaea7d1f40fd1461a0d3eeb6be731e9f3e2a128c304df56e1b7956d672f6d69a"
+        "sha256": "1bff19ea17573e0a427c7f264ebfc87cbbcfd62940720dd80a7b95104625db46"
       },
       "nor_gl": {
         "file": "assets/materials/exterior/pavement/pavement_nor_gl.jpg",
-        "sha256": "dcd9879453538c5241a67e2d4cd25077ef47c22fb85d5dec978606dcd3f30c5a"
+        "sha256": "7e4913e5191cdc8df6119087709ec1f39413b12c71a544ad5d20cbc0ea2bf0d2"
       },
       "arm": {
         "file": "assets/materials/exterior/pavement/pavement_arm.jpg",
-        "sha256": "ca8b98a971af06b0c1ee94374993236ef3edff0daa036f5882aa533dfea4e5de"
+        "sha256": "0d4950b8ea60ff406c327ba3741172004309b36aa3c2b7750d2484e025b4b425"
       }
     }
   },
@@ -498,7 +498,7 @@
       512
     ],
     "metres": [
-      3.64,
+      2.96,
       3.15
     ],
     "normal": 0.49,
@@ -584,7 +584,7 @@
       512
     ],
     "metres": [
-      1.56,
+      1.9,
       1.49
     ],
     "normal": 0.46,

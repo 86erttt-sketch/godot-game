@@ -18,4 +18,4 @@ normal_texture = ExtResource("2")
 ao_enabled = true
 ao_texture = ExtResource("3")
 ao_texture_channel = 0
-uv1_scale = Vector3(0.641025641, 0.671140940, 1)
+uv1_scale = Vector3(0.526315789, 0.671140940, 1)

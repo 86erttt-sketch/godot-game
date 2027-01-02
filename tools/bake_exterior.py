@@ -157,6 +157,14 @@ def powder(t):
     return t.write(*loose_snow(t, (1,1)))
 
 
+def fracture(field):
+    # One texel = 4.7–4.9 mm on the road. The local gradient estimates
+    # distance to a repair joint, keeping the groove narrow on slow slopes.
+    grad = slope(field)
+    distance = 2*np.abs(field) / np.maximum(.001, np.hypot(grad[:,:,:1],grad[:,:,1:2]))
+    return smooth(1.7,.26,distance)
+
+
 def road(t):
     x = (t.u-.5)*t.metres[0]
     z = t.v*t.metres[1]
@@ -181,22 +189,31 @@ def road(t):
     wheel = np.maximum(track, old)
     shoulder = smooth(2.16,3.28,np.abs(x)+ridge)
     rubbed = smooth(.45,-.17,d-width+.08)*.62+.36*wheel
-    tread = smooth(.3,.82,np.cos(TAU*(z*9.3+np.abs(tyre)*3.4+q*.6)))
-    tread *= smooth(.14,.075,d)*(.5+.34*t.noise(8,18))
+    # Intermittent chevrons and grooves in the compressed snow. Patterns
+    # dissolve into coarse ice away from the latest pair of tracks.
+    tread = smooth(.1,.74,np.cos(TAU*(z*13+np.abs(tyre)*5.3+q*1.35+.057*fine)))
+    groove = smooth(.013,.005,np.abs(np.abs(tyre)-.06+.0019*grain))
+    tread = np.maximum(tread,groove)*smooth(.144,.079,d)*(.64+.36*t.noise(8,18))
     wet = clip(rubbed + .57*old + .05) * (.923+.075*t.noise(5,7))
-    cover = smooth(.08,.58,churn*.36+.26+ridge + .52*shoulder-.43*wet + .06*tread)
+    cover = smooth(.08,.58,churn*.36+.26+ridge + .52*shoulder-.43*wet + .13*tread)
     asphalt, an, aa, ar, _ = t.source(22,(2,3))
     damage, dn, da, dr, _ = t.source(6,(2,3))
-    patch = smooth(.32,.48,t.noise(3,4)+.24*mottled)
+    boundary = t.noise(3,4)-.39+.061*t.noise(24,22)+.024*t.noise(73,107)+.009*fine
+    patch = smooth(-.017,.017,boundary)
+    joint = fracture(boundary)
+    stress = t.noise(7,10)+.14*t.noise(32,44)+.05*t.noise(111,157)+.019*fine
+    cracked = np.maximum(joint,fracture(stress)*patch*.86)
     asphalt = mix(asphalt, gray(damage)*rgb([1.12,1.12,1.14]), patch)
     iced, ice_n, _, ir, _ = t.source(29,(4,6))
     ice = smooth(.26,.69,wet*.72+ridge-.06+old*.11)*.82
     stone = mix(asphalt*.94+.046, .32+gray(iced)*rgb([.39,.43,.47]),ice)
-    c = mix(stone, packed, cover)+.016*grain-.045*tread
+    reveal = smooth(.11,.84,wet)*(1.-cover)*(.94-.43*ice)
+    damage_depth = cracked*reveal
+    c = mix(stone, packed, cover)+.016*grain+.064*tread-.24*damage_depth
     n = mix(mix(an,dn,patch),ice_n,ice)
     n = mix(n,mix(kn,sn,.48),cover)
-    n += slope(cover*.35-.34*tread-.20*track+churn*.17)
-    ao = mix(mix(aa,da,patch),mix(sa,ka,.35),cover)
+    n += slope(cover*.35+.46*tread-.20*track+churn*.17-.66*damage_depth)
+    ao = mix(mix(aa,da,patch),mix(sa,ka,.35),cover)*(1-.44*damage_depth)
     r = mix(mix(.25+.64*ar,.25+.65*dr,patch), .23+.57*ir, ice)
     # Drifted dust at the outer edge is made from the same material as
     # the bank. Mask, roughness and normal are baked, including on Low.
@@ -325,9 +342,9 @@ def bake(src):
             ("panels",panels,(2048,1536),(8,6),.61,.21),
             ("base",plinth,(1024,512),(3.6,1.8),.44,.27),
             ("render",9,(1024,1024),(2.75,2.75),.49,.26),
-            ("redbrick",10,(512,512),(3.64,3.15),.49,.24),
+            ("redbrick",10,(512,512),(2.96,3.15),.49,.24),
             ("wear",14,(512,512),(1.1,1.1),.62,.31),
-            ("paintbrick",15,(512,512),(1.56,1.49),.46,.22),
+            ("paintbrick",15,(512,512),(1.9,1.49),.46,.22),
             ("sheet",16,(512,512),(2.15,2.15),.73,.33),
             ("cement",24,(512,512),(1.6,1.6),.40,.28),
             ("boards",35,(512,392),(1.3,1.7),.44,.26)):

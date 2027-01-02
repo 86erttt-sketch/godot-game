@@ -3,7 +3,7 @@
   "stage": "0.1.4 Stage 01 Preview",
   "delivery": "d4863eb1f52724b47ce3df69e6265953b27e1e5c",
   "source_inventory_sha256": "61a4f8a9702a9421ec19fd94656f8439d85e1ba290a41e1e428d2efa7b91cb4f",
-  "bake_sha256": "981e4b2f08418d18bc01421b970809ea9df51482b5f4bef4759eda8862bd501c",
+  "bake_sha256": "ef878d1de85f59ceb3fc54e8f32f85b0d1b4a2e16881c367a2feee13f16e89ee",
   "join": {
     "source": "source_inventory.json / assets.number, files.path",
     "runtime": "bake.json / inputs[path] = [number, role, sha256] -> maps",
